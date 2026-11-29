@@ -61,6 +61,8 @@ El instalador:
 |---|---|
 | `QlikSenseAgent` | Diseña dashboards de Qlik Sense: mockups/prototipos, sistema de diseño con la paleta corporativa del cliente y especificación para Qlik Sense |
 | `cardmarket-onepiece` | Extrae datos de cartas de One Piece de URLs de Cardmarket y los acumula en un Excel (modelo `sonnet`) |
+| `mh-content-creator` | Investigador de Monster Hunter: fichas enciclopédicas en español con fuentes contrastadas (modelo `opus`) |
+| `scribus-expert` | Experto en Scribus y maquetación: crea y modifica documentos .sla y PDFs de impresión (modelo `opus`) |
 
 ## Skills
 
