@@ -22,13 +22,13 @@ metadata:
 - Para un monstruo nuevo, decide el rango por su peligrosidad en el lore, contrastando con los ya maquetados. Si dudas entre dos niveles, o entre 5 estrellas y una banda, pregunta al usuario.
 
 ## Títulos (imagen)
-- Todos los títulos están en `C:\Users\jofre\Desktop\Monster Hunter\Frames\` (`Titulo_<Nombre>.png`).
+- Todos los títulos están en `%USERPROFILE%\Desktop\Monster Hunter\Frames\` (`Titulo_<Nombre>.png`).
 - Si no existe el título de un monstruo, usa por defecto **`Frames\Titulo_Agnaktor.png`** y anótalo en el informe de entrega como pendiente. (Confirmado de nuevo el 26/11/2026: el usuario propuso cambiarlo a Titulo_Rathalos.png y lo retiró enseguida. El valor por defecto sigue siendo Agnaktor.)
 - Si no existe el icono o la imagen de un monstruo (regla del 26/11/2026, para todas las generaciones futuras), usa **`Monstruos\MH4U-Icono_Interrogante.webp`** y anótalo en el informe.
 - No crees títulos nuevos desde el .psd.
 
 ## Iconos de monstruos
-- Busca los iconos en `C:\Users\jofre\Desktop\Monster Hunter\Monstruos\` **y en todas sus subcarpetas** (búsqueda recursiva). Ahí deberían estar casi todos o todos.
+- Busca los iconos en `%USERPROFILE%\Desktop\Monster Hunter\Monstruos\` **y en todas sus subcarpetas** (búsqueda recursiva). Ahí deberían estar casi todos o todos.
 - La resolución baja de algunos iconos **se ignora**. No hay que avisar de ello.
 - Los iconos «Interrogante» de Fatalis Carmesí, Fatalis blanco y Laviente se **dejan como están**.
 

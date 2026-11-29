@@ -1,11 +1,11 @@
 # Formato de intercambio: mh-content-creator → scribus-expert
 
-Versión 1 (24/11/2026). Describe lo que entregará mh-content-creator por cada monstruo nuevo (Gen3 en adelante) para que scribus-expert lo maquete con `C:\Users\jofre\.claude\scribus-expert\scripts\generar_paginas_mh.py`.
+Versión 1 (24/11/2026). Describe lo que entregará mh-content-creator por cada monstruo nuevo (Gen3 en adelante) para que scribus-expert lo maquete con `%USERPROFILE%\.claude\scribus-expert\scripts\generar_paginas_mh.py`.
 
 ## 1. Carpetas y archivos
 
 ```
-C:\Users\jofre\Documents\MH_Fichas\
+%USERPROFILE%\Documents\MH_Fichas\
   FORMATO_INTERCAMBIO.md          (este documento)
   Gen3\
     Lagiacrus.json                (datos para el generador)
@@ -14,7 +14,7 @@ C:\Users\jofre\Documents\MH_Fichas\
   Gen4\ ...
 ```
 
-- Una carpeta por generación: `C:\Users\jofre\Documents\MH_Fichas\GenN\`.
+- Una carpeta por generación: `%USERPROFILE%\Documents\MH_Fichas\GenN\`.
 - Nombre de archivo: nombre del monstruo sin tildes y con `_` en lugar de espacios (`Gran_Jaggi.json`, `Lagiacrus_Abisal.json`).
 - Codificación UTF-8 sin BOM, sangría de 1 espacio (igual que `ejemplo_datos.json`), `ensure_ascii=False` (tildes reales, no `\u00e1`).
 

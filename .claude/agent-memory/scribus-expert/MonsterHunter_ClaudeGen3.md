@@ -1,13 +1,13 @@
 ---
 name: monsterhunter-claudegen3
-description: Estado de C:\Users\jofre\Desktop\ClaudeGen3.sla (Gen3 nuevo, 57 fichas, 25/11/2026) y decisiones por defecto que el usuario aun debe revisar.
+description: Estado de %USERPROFILE%\Desktop\ClaudeGen3.sla (Gen3 nuevo, 57 fichas, 25/11/2026) y decisiones por defecto que el usuario aun debe revisar.
 metadata:
   type: project
 ---
 
 # ClaudeGen3.sla (generado el 25/11/2026)
 
-- `C:\Users\jofre\Desktop\ClaudeGen3.sla`: documento NUEVO de la 3.ª generacion, **57 paginas**, una por monstruo, en el orden de `C:\Users\jofre\Documents\MH_Fichas\Gen3\ORDEN_Gen3.json` (15 pequeños, 20 grandes, 5 dragones ancianos, 17 variantes). No incluye las p.1–5 copiadas de Gen1 del Gen3 antiguo. El `MonsterHunterScribus Gen3.sla` original NO se ha tocado.
+- `%USERPROFILE%\Desktop\ClaudeGen3.sla`: documento NUEVO de la 3.ª generacion, **57 paginas**, una por monstruo, en el orden de `%USERPROFILE%\Documents\MH_Fichas\Gen3\ORDEN_Gen3.json` (15 pequeños, 20 grandes, 5 dragones ancianos, 17 variantes). No incluye las p.1–5 copiadas de Gen1 del Gen3 antiguo. El `MonsterHunterScribus Gen3.sla` original NO se ha tocado.
 - Hecho con `generar_paginas_mh.py generar` (plantilla Gen1, modelo p.1 Rathalos) + `ajustar_maquetacion_mh.py` dentro de Scribus (0 desbordamientos, 0 imagenes rotas). Para regenerar: `scripts\combinar_fichas_gen3.py` (concatena las fichas en orden, intro en verso de Lagiacrus del Abismo en 46/104,5/92 centrada 11 pt y clase «Wyvern de\ncolmillos» para los Zinogre; escribe datos_Gen3.json junto a si) -> generar `--sobrescribir` -> ajustar.
 - Cuerpos: ~25 paginas a 11 pt (textos de 430-490 car.), como las paginas largas de Gen1/Gen2. Lagiacrus del Abismo (p.48) queda a 10 pt por la intro en verso de 6 lineas; Lagiacrus (p.28) habitat a 10,5.
 - Algunos titulos PNG estan rotulados en ingles (Dire Miralis, Royal Ludroth, Lucent Nargacuga, Goldbeard Ceadeus, Baleful Gigginox).

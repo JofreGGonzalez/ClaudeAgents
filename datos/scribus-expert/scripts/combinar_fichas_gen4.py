@@ -12,7 +12,7 @@ Ajustes que aplica (los mismos criterios que en Gen3):
 """
 import json, os, re, sys
 
-D = r"C:\Users\jofre\Documents\MH_Fichas\Gen4"
+D = r"%USERPROFILE%\Documents\MH_Fichas\Gen4"
 PARTIR = {'Wyvern de colmillos': 'Wyvern de\ncolmillos'}
 solo_nuevas = '--nuevas' in sys.argv
 

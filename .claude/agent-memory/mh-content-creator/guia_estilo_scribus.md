@@ -7,8 +7,8 @@ metadata:
 
 # Guía de estilo: fichas del bestiario Scribus de Monster Hunter
 
-Fuente del análisis (24/11/2026): `C:\Users\jofre\.claude\scribus-expert\analisis\Gen1_datos.json` (44 p.) y `Gen2_datos.json` (40 p.), plantilla `MonsterHunter_plantilla.md` y reglas `agent-memory\scribus-expert\MonsterHunter_reglas.md`.
-Verificación contra las wikis: ver [[comparativa-fuentes]], [[comparativa-gen1]] y [[comparativa-gen2]]. Formato de entrega: `C:\Users\jofre\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md`.
+Fuente del análisis (24/11/2026): `%USERPROFILE%\.claude\scribus-expert\analisis\Gen1_datos.json` (44 p.) y `Gen2_datos.json` (40 p.), plantilla `MonsterHunter_plantilla.md` y reglas `agent-memory\scribus-expert\MonsterHunter_reglas.md`.
+Verificación contra las wikis: ver [[comparativa-fuentes]], [[comparativa-gen1]] y [[comparativa-gen2]]. Formato de entrega: `%USERPROFILE%\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md`.
 
 **Para este proyecto, la estructura de 5 apartados de mi prompt (DESCRIPCIÓN / FISIOLOGÍA / TALENTO / HÁBITAT / COMPORTAMIENTO) se sustituye por la de la página Scribus:**
 Intro (≈ Descripción) → Fisiología → Talento → (ficha lateral) → Hábitat → Comportamiento.

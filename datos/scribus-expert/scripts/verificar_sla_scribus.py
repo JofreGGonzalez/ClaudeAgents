@@ -3,7 +3,7 @@
 Verificacion / ajuste / exportacion de un .sla DENTRO de Scribus 1.6.5 (Scripter).
 
 Ejecucion sin GUI (probado en este equipo, Scribus termina solo al acabar el script):
-  & "C:\\Program Files\\Scribus 1.6.5\\Scribus.exe" -g -ns -py "C:\\Users\\jofre\\.claude\\scribus-expert\\scripts\\verificar_sla_scribus.py" "C:\\ruta\\doc.sla" [opciones]
+  & "C:\\Program Files\\Scribus 1.6.5\\Scribus.exe" -g -ns -py "%USERPROFILE_ESC%\\.claude\\scribus-expert\\scripts\\verificar_sla_scribus.py" "C:\\ruta\\doc.sla" [opciones]
 
   (argumentos SIN "--": en 1.6.5 con "--" el script no se ejecuta. Alternativa: crea un JSON junto a este script llamado
    verificar_sla_scribus.json con {"sla": "...", "pdf": "...", "ajustar": true, ...})
@@ -20,12 +20,12 @@ NUNCA guarda sobre los originales protegidos.
 import sys, os, json, traceback
 
 PROTEGIDOS = [os.path.normcase(os.path.abspath(p)) for p in (
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen2.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4_backup_2026-11-26.sla")]
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen2.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4_backup_2026-11-26.sla")]
 PASOS_CUERPO = [11.0, 10.5, 10.0]
 
 

@@ -1,5 +1,5 @@
 ﻿import json, os
-D = r"C:\Users\jofre\Documents\MH_Fichas\Gen3"
+D = r"%USERPROFILE%\Documents\MH_Fichas\Gen3"
 orden = json.load(open(os.path.join(D, 'ORDEN_Gen3.json'), encoding='utf-8'))
 out = []
 for o in sorted(orden, key=lambda r: r['orden']):

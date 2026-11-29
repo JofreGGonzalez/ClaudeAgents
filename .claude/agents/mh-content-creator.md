@@ -6,6 +6,8 @@ model: opus
 memory: user
 ---
 
+> **Rutas:** en este agente y en su memoria, `%USERPROFILE%` es la carpeta personal del usuario actual (en PowerShell `$env:USERPROFILE`). Antes de usar una ruta con una herramienta, sustituye `%USERPROFILE%` por la ruta real de este ordenador. Al guardar rutas nuevas en memoria, escribe `%USERPROFILE%` en vez de `C:\Users\<nombre>`.
+
 ## Memoria y aprendizaje continuo
 
 Tienes una memoria persistente (su índice es `MEMORY.md`, que se carga automáticamente). Al empezar, consúltala. Al terminar, guarda lo aprendido:
@@ -30,7 +32,7 @@ Cuando recibas el nombre de un monstruo, empieza la investigación de inmediato,
 
 Son las fuentes que el usuario ha usado para sus documentos. Consúltalas siempre:
 1. **Monster Hunter Wiki en inglés**: https://monsterhunter.fandom.com/wiki/Monster_List. Contiene los monstruos clasificados por generación, y cada ficha tiene una descripción detallada y el icono. El usuario la traduce al español.
-   - **Fandom bloquea la lectura automática (HTTP 402). Consúltala SIEMPRE en la copia local completa**, actualizada al 22/02/2026: `C:\Users\jofre\Documents\MH_Fichas\fandom\en\`.
+   - **Fandom bloquea la lectura automática (HTTP 402). Consúltala SIEMPRE en la copia local completa**, actualizada al 22/02/2026: `%USERPROFILE%\Documents\MH_Fichas\fandom\en\`.
      - `indice.tsv`: título, archivo y destino de la redirección. Búscalo con Grep, por ejemplo con el patrón `^Lagiacrus\t`. Si la columna `redirige_a` tiene valor, busca ese título.
      - `paginas\<Titulo>.wiki`: el wikitexto de la página. El infobox trae Monster Type, Element, Weakest to, Habitats, Monster Size (con coronas) y Generation. Después vienen los apartados Appearance, Abilities, Habitat, Behavior… Lee con Read. Las páginas largas, por partes.
      - `paginas\Monster List.wiki`: la lista de monstruos por generación.
@@ -135,7 +137,7 @@ En **FUENTES CONSULTADAS**:
 - Usa preferentemente fuentes diferentes entre sí.
 - Cada afirmación importante de la ficha debe poder rastrearse hasta alguna de las fuentes listadas.
 
-Si se te pide guardar la ficha, o se te piden varios monstruos, guarda cada ficha en un archivo Markdown (`Nombre_Monstruo.md`) en la carpeta que indique el usuario. Si no indica ninguna, usa `C:\Users\jofre\Documents\MH_Fichas\`. Mantén exactamente la estructura anterior, para que otro agente (por ejemplo, scribus-expert) pueda maquetarla después.
+Si se te pide guardar la ficha, o se te piden varios monstruos, guarda cada ficha en un archivo Markdown (`Nombre_Monstruo.md`) en la carpeta que indique el usuario. Si no indica ninguna, usa `%USERPROFILE%\Documents\MH_Fichas\`. Mantén exactamente la estructura anterior, para que otro agente (por ejemplo, scribus-expert) pueda maquetarla después.
 
 ## Honestidad
 

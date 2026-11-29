@@ -25,3 +25,4 @@ Nombres siempre en `kebab-case`, sin acentos ni espacios.
 4. Actualiza el índice de `README.md` (sección *Agentes* / *Skills*, incluida la columna "Agentes que la usan", que sale del campo `skills:` de cada agente) al añadir o
    eliminar algo.
 5. Nunca guardes secretos (API keys, contraseñas, tokens) en agentes, skills o memoria.
+6. Nunca escribas rutas con el nombre de usuario (`C:\Users\<nombre>\...`) en agentes, skills o memoria: usa `%USERPROFILE%`, así funcionan en cualquier ordenador.

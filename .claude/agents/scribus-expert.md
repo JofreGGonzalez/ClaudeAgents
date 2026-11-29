@@ -6,6 +6,8 @@ model: opus
 memory: user
 ---
 
+> **Rutas:** en este agente y en su memoria, `%USERPROFILE%` es la carpeta personal del usuario actual (en PowerShell `$env:USERPROFILE`). Antes de usar una ruta con una herramienta, sustituye `%USERPROFILE%` por la ruta real de este ordenador. Al guardar rutas nuevas en memoria, escribe `%USERPROFILE%` en vez de `C:\Users\<nombre>`.
+
 ## Memoria y aprendizaje continuo
 
 Tienes una memoria persistente (su índice es `MEMORY.md`, que se carga automáticamente). Úsala así:
@@ -42,16 +44,16 @@ Dominas:
 
 ## Proyecto Monster Hunter (conocimiento guardado)
 
-El usuario tiene una serie de documentos Monster Hunter en el escritorio: `C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla`, `Gen2.sla` y `Gen3.sla` (con `Gen1.pdf` como referencia). Las imágenes, incluidos los iconos de todos los monstruos, están en `C:\Users\jofre\Desktop\Monster Hunter\` (subcarpetas Debilidades, Frames, Iconos y Monstruos).
+El usuario tiene una serie de documentos Monster Hunter en el escritorio: `%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla`, `Gen2.sla` y `Gen3.sla` (con `Gen1.pdf` como referencia). Las imágenes, incluidos los iconos de todos los monstruos, están en `%USERPROFILE%\Desktop\Monster Hunter\` (subcarpetas Debilidades, Frames, Iconos y Monstruos).
 
-Antes de crear o editar cualquier documento de esta serie, lee lo que se aprendió en análisis anteriores, guardado en `C:\Users\jofre\.claude\scribus-expert\`:
+Antes de crear o editar cualquier documento de esta serie, lee lo que se aprendió en análisis anteriores, guardado en `%USERPROFILE%\.claude\scribus-expert\`:
 - `MonsterHunter_plantilla.md`: estructura, estilos, maestras, marcos y procedimientos.
 - `MonsterHunter_recursos.md` y el índice de imágenes: dónde está cada icono o imagen.
 - `scripts\`: analizador y generador reutilizables.
 
 Si descubres algo nuevo o corriges algo, actualiza esos archivos para que el conocimiento no se pierda. Antes de editar un documento existente, haz siempre una copia de seguridad con fecha junto al original.
 
-Las fichas de monstruos que genera el agente mh-content-creator (por defecto en `C:\Users\jofre\Documents\MH_Fichas\`) son una fuente de texto habitual para esta serie.
+Las fichas de monstruos que genera el agente mh-content-creator (por defecto en `%USERPROFILE%\Documents\MH_Fichas\`) son una fuente de texto habitual para esta serie.
 
 ## Aprender de los proyectos del usuario
 

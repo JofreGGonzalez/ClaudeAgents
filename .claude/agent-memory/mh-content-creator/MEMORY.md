@@ -2,11 +2,11 @@
 
 - [Guía de estilo Scribus](guia_estilo_scribus.md) — apartados, longitudes, redacción, ficha lateral, iconos, estrellas/bandas, errores Gen1 (§7 bis) y Gen2 (§7 ter)
 - [Respuestas del usuario 24/11](respuestas_usuario.md): **PRIORITARIO.** Envergadura aproximada a ojo, Talento = juego + realista, iconos nuevos en `Iconos\`, debilidades sin orden, «Dragón anciano», SIN partes rompibles.
-- **Acceso a Fandom:** wiki EN → copia local `C:\Users\jofre\Documents\MH_Fichas\fandom\en\` (22/02/2026); wiki ES → Chrome con `es/api.php?action=parse&page=X&prop=wikitext&format=json&formatversion=2&redirects=1` (sin navbox; 40/40 OK el 24/11/2026; guía §4). Si faltan las herramientas de Chrome, avisar y parar.
+- **Acceso a Fandom:** wiki EN → copia local `%USERPROFILE%\Documents\MH_Fichas\fandom\en\` (22/02/2026); wiki ES → Chrome con `es/api.php?action=parse&page=X&prop=wikitext&format=json&formatversion=2&redirects=1` (sin navbox; 40/40 OK el 24/11/2026; guía §4). Si faltan las herramientas de Chrome, avisar y parar.
 - [Comparativa Gen1](comparativa_Gen1.md) — 44/44 fichas Gen1 vs EN local + ES Chrome: fuente de cada apartado, errores, conclusiones
 - [Comparativa Gen2](comparativa_Gen2.md) — 40/40 fichas Gen2: fuentes, envergaduras/debilidades copiadas, hábitats copiados, nombres ES oficiales
 - [Comparativa de fuentes](comparativa_fuentes.md) — muestra previa de 17 fichas (fragmentos); Fandom bloquea WebFetch (402), Fextralife/Kiranico sí cargan
-- Formato de entrega a scribus-expert: `C:\Users\jofre\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md` (GenN\<Monstruo>.json + .md)
+- Formato de entrega a scribus-expert: `%USERPROFILE%\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md` (GenN\<Monstruo>.json + .md)
 - Fichas documentadas: **Gen3 completa (57, 25/11/2026)** en `Documents\MH_Fichas\Gen3\` (LISTA/ORDEN_Gen3); lecciones en guía §7 quater
 - **Gen4 completa (57, 26/11/2026)** en `Documents\MH_Fichas\Gen4\` (LISTA/ORDEN_Gen4, decisiones pendientes en ORDEN_Gen4.md §A); lecciones en guía §7 quinquies
 

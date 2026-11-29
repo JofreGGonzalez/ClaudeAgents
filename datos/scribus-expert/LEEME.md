@@ -4,7 +4,7 @@ Leer al empezar cualquier tarea de Scribus en este equipo.
 
 ## Proyecto «MonsterHunterScribus» (bestiario A4, una ficha por monstruo)
 - `MonsterHunter_plantilla.md` — ficha de plantilla completa: configuración, fuentes, colores, anatomía de la página (coordenadas en mm), variantes, diferencias Gen1/2/3, cómo editar sin romper y procedimiento para documentos nuevos. **Empezar por aquí.**
-- `MonsterHunter_recursos.md` — carpeta `C:\Users\jofre\Desktop\Monster Hunter`: estructura, convención de nombres, resolución, huecos.
+- `MonsterHunter_recursos.md` — carpeta `%USERPROFILE%\Desktop\Monster Hunter`: estructura, convención de nombres, resolución, huecos.
 - `MonsterHunter_imagenes.json` / `.csv` — índice monstruo → título, icono preferido y alternativas, partes rompibles, datos de `monsters.json` y uso actual.
 - `analisis\Gen{1,2,3}_analisis.json` — volcado de todos los marcos con rol (salida de `analizar_sla.py --json`).
 - `analisis\Gen{1,2,3}_datos.json` — contenido de cada ficha en formato de datos del generador.

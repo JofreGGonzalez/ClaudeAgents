@@ -10,15 +10,15 @@
 - Valores por defecto si faltan imágenes (26/11/2026): título → `Titulo_Agnaktor.png` (NO Rathalos: el cambio se propuso y se retiró); icono → `MH4U-Icono_Interrogante.webp`.
 - Para añadir páginas a un .sla ya ajustado: genera aparte, ajusta y anexa con `scripts\anexar_paginas_sla.py`, más `ajustar_maquetacion_mh.py --desde N` si hace falta (no uses `--modo anexar` con una página modelo ya recolocada).
 - [Plantilla MH](../../scribus-expert/MonsterHunter_plantilla.md): estructura técnica completa. Una página por monstruo, unos 53 marcos, sin estilos (formato manual), A4 sin sangrado.
-- [Recursos MH](../../scribus-expert/MonsterHunter_recursos.md): carpeta `C:\Users\jofre\Desktop\Monster Hunter` y convención de nombres.
-- Índice de imágenes: `C:\Users\jofre\.claude\scribus-expert\MonsterHunter_imagenes.json` (.csv), con 550 monstruos. Puede faltar algún icono que sí está en las subcarpetas de `Monstruos\`: búscalo antes de darlo por inexistente y regenera el índice con `indexar_imagenes.py` si hace falta.
-- Datos extraídos de las 98 fichas existentes: `C:\Users\jofre\.claude\scribus-expert\analisis\Gen{1,2,3}_datos.json`.
-- Scripts: `C:\Users\jofre\.claude\scribus-expert\scripts\` (`generar_paginas_mh.py` con los modos extraer, generar y anexar; `ajustar_maquetacion_mh.py` (tras generar, dentro de Scribus: recoloca bloques según el texto real); `verificar_sla_scribus.py`; `analizar_sla.py`; `indexar_imagenes.py`; `regenerar_parte.ps1 -Gen N [-Parte K]` = todo el proceso en un comando, con copia fechada). ClaudeGen3, ClaudeGen4 y su backup están en PROTEGIDOS.
-- Índice general de la carpeta: `C:\Users\jofre\.claude\scribus-expert\LEEME.md`.
+- [Recursos MH](../../scribus-expert/MonsterHunter_recursos.md): carpeta `%USERPROFILE%\Desktop\Monster Hunter` y convención de nombres.
+- Índice de imágenes: `%USERPROFILE%\.claude\scribus-expert\MonsterHunter_imagenes.json` (.csv), con 550 monstruos. Puede faltar algún icono que sí está en las subcarpetas de `Monstruos\`: búscalo antes de darlo por inexistente y regenera el índice con `indexar_imagenes.py` si hace falta.
+- Datos extraídos de las 98 fichas existentes: `%USERPROFILE%\.claude\scribus-expert\analisis\Gen{1,2,3}_datos.json`.
+- Scripts: `%USERPROFILE%\.claude\scribus-expert\scripts\` (`generar_paginas_mh.py` con los modos extraer, generar y anexar; `ajustar_maquetacion_mh.py` (tras generar, dentro de Scribus: recoloca bloques según el texto real); `verificar_sla_scribus.py`; `analizar_sla.py`; `indexar_imagenes.py`; `regenerar_parte.ps1 -Gen N [-Parte K]` = todo el proceso en un comando, con copia fechada). ClaudeGen3, ClaudeGen4 y su backup están en PROTEGIDOS.
+- Índice general de la carpeta: `%USERPROFILE%\.claude\scribus-expert\LEEME.md`.
 
 ## Colaboración con mh-content-creator
-- mh-content-creator investiga los monstruos (wikis Fandom en inglés y en español, y Fextralife para los iconos) y entrega **un JSON por monstruo**, compatible con `generar_paginas_mh.py`, en `C:\Users\jofre\Documents\MH_Fichas\GenN\`, junto con un .md de fuentes y avisos.
-- El formato acordado está en `C:\Users\jofre\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md`. Revisa los avisos del .md antes de maquetar (estrellas por confirmar, icono o título no encontrados).
+- mh-content-creator investiga los monstruos (wikis Fandom en inglés y en español, y Fextralife para los iconos) y entrega **un JSON por monstruo**, compatible con `generar_paginas_mh.py`, en `%USERPROFILE%\Documents\MH_Fichas\GenN\`, junto con un .md de fuentes y avisos.
+- El formato acordado está en `%USERPROFILE%\Documents\MH_Fichas\FORMATO_INTERCAMBIO.md`. Revisa los avisos del .md antes de maquetar (estrellas por confirmar, icono o título no encontrados).
 - Si cambias el formato que consume el generador, actualiza también ese archivo para que mh-content-creator lo sepa.
 
 ## Lecciones técnicas verificadas (23/11/2026)
@@ -29,7 +29,7 @@
 - Los textos usan justificación forzada, con espacios de relleno al final del párrafo.
 
 ## Pendiente
-- Erratas detectadas (24/11/2026). **Las corrige el usuario a mano: NO las corrijas tú.** Están documentadas en `C:\Users\jofre\Desktop\Monster Hunter\Erratas_pendientes.txt`. Si detectas erratas nuevas, añádelas a ese archivo sin tocar los .sla. En las páginas NUEVAS que generes, escribe siempre bien estas palabras:
+- Erratas detectadas (24/11/2026). **Las corrige el usuario a mano: NO las corrijas tú.** Están documentadas en `%USERPROFILE%\Desktop\Monster Hunter\Erratas_pendientes.txt`. Si detectas erratas nuevas, añádelas a ese archivo sin tocar los .sla. En las páginas NUEVAS que generes, escribe siempre bien estas palabras:
   - «Sn grandes» → «Son grandes» (Rathalos: Gen1 p.1 y Gen3 p.1).
   - «Levan» → «Llevan» (Felyne: Gen1 p.6).
   - «Dragon» → «Dragón» (ficha lateral de los dragones ancianos: Gen1 p.28, 29, 42 y 43; Gen2 p.21–26; Gen3 p.3 y 4).

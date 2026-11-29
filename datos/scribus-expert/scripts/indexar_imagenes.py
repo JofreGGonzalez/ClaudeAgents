@@ -3,9 +3,9 @@
 Indexa la carpeta de recursos "Monster Hunter" y construye un indice monstruo -> archivos.
 
 Uso:
-    python indexar_imagenes.py [--recursos "C:\\Users\\jofre\\Desktop\\Monster Hunter"]
+    python indexar_imagenes.py [--recursos "%USERPROFILE_ESC%\\Desktop\\Monster Hunter"]
                                [--sla Gen1.sla Gen2.sla Gen3.sla]
-                               [--salida C:\\Users\\jofre\\.claude\\scribus-expert\\MonsterHunter_imagenes]
+                               [--salida %USERPROFILE_ESC%\\.claude\\scribus-expert\\MonsterHunter_imagenes]
 Genera <salida>.json y <salida>.csv (UTF-8 con BOM para Excel, separador ';').
 
 Las rutas se guardan RELATIVAS a la carpeta que contiene "Monster Hunter" (el Escritorio), igual que en los .sla
@@ -14,9 +14,9 @@ Las rutas se guardan RELATIVAS a la carpeta que contiene "Monster Hunter" (el Es
 import os, re, sys, json, csv, argparse, unicodedata, collections
 import xml.etree.ElementTree as ET
 
-DEF_RECURSOS = r"C:\Users\jofre\Desktop\Monster Hunter"
-DEF_SLAS = [r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen%d.sla" % i for i in (1, 2, 3)]
-DEF_SALIDA = r"C:\Users\jofre\.claude\scribus-expert\MonsterHunter_imagenes"
+DEF_RECURSOS = r"%USERPROFILE%\Desktop\Monster Hunter"
+DEF_SLAS = [r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen%d.sla" % i for i in (1, 2, 3)]
+DEF_SALIDA = r"%USERPROFILE%\.claude\scribus-expert\MonsterHunter_imagenes"
 IMG_EXT = ('.png', '.webp', '.jpg', '.jpeg', '.jfif')
 
 # Adjetivos de variante ES -> EN (en espanol van detras, en ingles delante: "Rathalos Celeste" -> "Azure Rathalos")

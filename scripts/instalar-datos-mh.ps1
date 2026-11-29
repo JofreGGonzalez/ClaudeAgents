@@ -6,6 +6,23 @@ $Repo = (Resolve-Path "$PSScriptRoot\..").Path
 $Datos = Join-Path $Repo "datos"
 $ClaudeHome = if ($env:CLAUDE_CONFIG_DIR) { $env:CLAUDE_CONFIG_DIR } else { "$HOME\.claude" }
 
+# Sustituye %USERPROFILE% por la carpeta personal real en los ficheros de texto copiados
+# (los .sla usan rutas relativas y no hacen falta).
+function ExpandirRutas($carpeta) {
+  $real = $HOME
+  $esc  = $HOME -replace '\\', '\\'
+  $ext  = '.md', '.py', '.ps1', '.json', '.csv', '.txt'
+  Get-ChildItem $carpeta -Recurse -File | Where-Object { $ext -contains $_.Extension.ToLower() } | ForEach-Object {
+    $b = [IO.File]::ReadAllBytes($_.FullName)
+    $bom = ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF)
+    $enc = New-Object System.Text.UTF8Encoding($bom)
+    $txt = $enc.GetString($b); if ($bom) { $txt = $txt.Substring(1) }
+    if ($txt.Contains('%USERPROFILE')) {
+      $txt = $txt.Replace('%USERPROFILE_ESC%', $esc).Replace('%USERPROFILE%', $real)
+      [IO.File]::WriteAllText($_.FullName, $txt, $enc)
+    }
+  }
+}
 function Copiar($origen, $destino) {
   New-Item -ItemType Directory -Force -Path $destino | Out-Null
   robocopy $origen $destino /E /XO /NFL /NDL /NJH /NJS | Out-Null
@@ -22,6 +39,12 @@ Copiar "$Datos\sla" "$HOME\Desktop"
 $Proy = ($HOME -replace '[:\\/]', '-')
 $MemDir = Join-Path $ClaudeHome "projects\$Proy\memory"
 Copiar "$Datos\memoria-usuario" $MemDir
+# 4b) Poner la ruta real de este usuario en los scripts y documentos copiados
+ExpandirRutas "$ClaudeHome\scribus-expert"
+ExpandirRutas "$HOME\Documents\MH_Fichas"
+ExpandirRutas $MemDir
+Write-Host "  OK rutas adaptadas a $HOME"
+
 # 5) Recursos pesados (imagenes ~1 GB y copia de la wiki EN) desde la Release privada.
 #    Requiere GitHub CLI con sesion iniciada (gh auth login).
 $gh = (Get-Command gh -ErrorAction SilentlyContinue).Source

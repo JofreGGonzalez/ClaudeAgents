@@ -21,14 +21,14 @@ Log: <sla>.ajuste.log
 import sys, os, traceback
 
 PROTEGIDOS = [os.path.normcase(os.path.abspath(p)) for p in (
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen2.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4_backup_2026-11-26.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen5_Parte1.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen5_Parte2.sla")]
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen2.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4_backup_2026-11-26.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen5_Parte1.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen5_Parte2.sla")]
 
 LIM_SUP = 209.0          # fin del texto 2 (a 210,5 la ultima linea pisa la greca inferior derecha)
 LIM_COMP = 269.0         # fin del texto de Comportamiento

@@ -1,8 +1,8 @@
-# Guía de recursos gráficos: `C:\Users\jofre\Desktop\Monster Hunter`
+# Guía de recursos gráficos: `%USERPROFILE%\Desktop\Monster Hunter`
 
 Analizado el 23/11/2026 (solo lectura). ≈1630 archivos. Índice reutilizable monstruo → archivos:
-`C:\Users\jofre\.claude\scribus-expert\MonsterHunter_imagenes.json` (completo) y `MonsterHunter_imagenes.csv` (UTF-8 con BOM, separador `;`, para Excel). Se regenera con:
-`python C:\Users\jofre\.claude\scribus-expert\scripts\indexar_imagenes.py` (Pillow opcional para anotar píxeles; el Python del sistema no lo tiene).
+`%USERPROFILE%\.claude\scribus-expert\MonsterHunter_imagenes.json` (completo) y `MonsterHunter_imagenes.csv` (UTF-8 con BOM, separador `;`, para Excel). Se regenera con:
+`python %USERPROFILE%\.claude\scribus-expert\scripts\indexar_imagenes.py` (Pillow opcional para anotar píxeles; el Python del sistema no lo tiene).
 
 ## Cómo se referencian desde los .sla
 

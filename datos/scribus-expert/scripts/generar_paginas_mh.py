@@ -51,17 +51,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from analizar_sla import classify, story_text  # noqa: E402
 
 PT = 72.0 / 25.4
-BASE_DEF = r"C:\Users\jofre\Desktop"
+BASE_DEF = r"%USERPROFILE%\Desktop"
 PROTEGIDOS = [os.path.normcase(os.path.abspath(p)) for p in (
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen2.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4_backup_2026-11-26.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen5_Parte1.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen5_Parte2.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.pdf")]
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen2.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4_backup_2026-11-26.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen5_Parte1.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen5_Parte2.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.pdf")]
 
 # --- Geometria de la plantilla (mm, relativa a la pagina) -------------------------------------
 ESTRELLA_X = [147.2, 155.2, 163.2, 171.2, 179.2]

@@ -4,12 +4,12 @@ Análisis hecho el 23/11/2026 sobre (solo lectura, sin modificar):
 
 | Documento | Páginas | Marcos | Última modificación | Notas |
 |---|---|---|---|---|
-| `C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla` | 44 | 2034 | 07/02/2026 | Existe PDF `...Gen1.pdf` (67 MB, 03/02/2026, **anterior** al .sla: puede no coincidir al 100 %) |
-| `C:\Users\jofre\Desktop\MonsterHunterScribus Gen2.sla` | 40 | 1811 | 09/02/2026 | Sin PDF |
-| `C:\Users\jofre\Desktop\MonsterHunterScribus Gen3.sla` | 14 | 616 | 22/02/2026 | En curso. Ignorar `Gen3_autosave_*.sla` |
+| `%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla` | 44 | 2034 | 07/02/2026 | Existe PDF `...Gen1.pdf` (67 MB, 03/02/2026, **anterior** al .sla: puede no coincidir al 100 %) |
+| `%USERPROFILE%\Desktop\MonsterHunterScribus Gen2.sla` | 40 | 1811 | 09/02/2026 | Sin PDF |
+| `%USERPROFILE%\Desktop\MonsterHunterScribus Gen3.sla` | 14 | 616 | 22/02/2026 | En curso. Ignorar `Gen3_autosave_*.sla` |
 
 Todo es **Scribus 1.6.5** (`<SCRIBUSUTF8NEW Version="1.6.5">`).
-Datos completos por página y marco: `C:\Users\jofre\.claude\scribus-expert\analisis\Gen{1,2,3}_analisis.json`; contenido de cada ficha ya extraído en formato de datos del generador: `analisis\Gen{1,2,3}_datos.json`. Referencia visual: `analisis\referencia_Gen1_todas.png` (hoja de contactos de las 44 páginas) y `analisis\referencia_Gen1_p06_Felyne.png`.
+Datos completos por página y marco: `%USERPROFILE%\.claude\scribus-expert\analisis\Gen{1,2,3}_analisis.json`; contenido de cada ficha ya extraído en formato de datos del generador: `analisis\Gen{1,2,3}_datos.json`. Referencia visual: `analisis\referencia_Gen1_todas.png` (hoja de contactos de las 44 páginas) y `analisis\referencia_Gen1_p06_Felyne.png`.
 
 ---
 
@@ -80,7 +80,7 @@ El color real del diseño viene de las **imágenes** (pergamino, orla, adornos r
 | Fuente (nombre Scribus) | Uso | Archivo | Estado |
 |---|---|---|---|
 | Coronet Regular | Cuerpo y valores de la ficha | `C:\Program Files\Scribus 1.6.5\share\fonts\URWFonts-1.41\Coronet.ttf` | Disponible **solo dentro de Scribus** (fuente URW que trae Scribus; no está instalada en Windows) |
-| HP-Coronet Bold Italic | Títulos de sección, encabezados de ficha | `C:\Users\jofre\AppData\Local\Microsoft\Windows\Fonts\HP-Coronet-Bold-Italic.ttf` | Instalada (usuario) |
+| HP-Coronet Bold Italic | Títulos de sección, encabezados de ficha | `%USERPROFILE%\AppData\Local\Microsoft\Windows\Fonts\HP-Coronet-Bold-Italic.ttf` | Instalada (usuario) |
 | Blackadder ITC Regular | Intro y número de página | `C:\Windows\Fonts\ITCBLKAD.TTF` | Instalada (sistema) |
 | Arial Regular | Solo el marco vacío del fondo del nº de página | `arial.ttf` | Instalada |
 
@@ -193,7 +193,7 @@ Las rutas de imagen son **relativas al .sla** en los tres (`Monster Hunter/...`)
 ## 5. Cómo editar un documento existente sin romperlo
 
 1. **Nunca** abrir/guardar los originales directamente desde un script. Trabajar sobre una copia: `Copy-Item` del .sla a la carpeta de trabajo.
-2. **Rutas relativas:** si la copia se pone en otra carpeta, las imágenes dejan de encontrarse (Scribus busca `<carpeta del .sla>\Monster Hunter\...`). Soluciones: (a) poner la copia en el Escritorio con otro nombre; (b) crear en la carpeta temporal una unión de directorio: `New-Item -ItemType Junction -Path "<tmp>\Monster Hunter" -Target "C:\Users\jofre\Desktop\Monster Hunter"` (probado; no copia nada); (c) usar el generador, que reescribe los `PFILE` relativos a la carpeta de salida.
+2. **Rutas relativas:** si la copia se pone en otra carpeta, las imágenes dejan de encontrarse (Scribus busca `<carpeta del .sla>\Monster Hunter\...`). Soluciones: (a) poner la copia en el Escritorio con otro nombre; (b) crear en la carpeta temporal una unión de directorio: `New-Item -ItemType Junction -Path "<tmp>\Monster Hunter" -Target "%USERPROFILE%\Desktop\Monster Hunter"` (probado; no copia nada); (c) usar el generador, que reescribe los `PFILE` relativos a la carpeta de salida.
 3. Los marcos **no tienen nombre** en el XML (`ANNAME` vacío); Scribus les pone al abrir nombres automáticos según el idioma de la interfaz («Imagen17», «Texto18», «Polígono25»…) que **no son estables**. Para localizar un marco usar su rol por posición (`analizar_sla.py --roles`) o `getPosition`/`getSize` en Scribus con tolerancia de ±4 mm.
 4. Al cambiar un texto conservar el formato: en Scribus usar `setText` y después reaplicar fuente/cuerpo, o mejor editar a nivel XML sustituyendo los `CH` de los `ITEXT` (como hace `generar_paginas_mh.py`). Mantener los 3 espacios iniciales en la ficha y el relleno de espacios finales en los cuerpos justificados.
 5. Si se alarga un texto: comprobar `textOverflows()`; el usuario resuelve reduciendo a 11 pt o alargando el marco (comportamiento hasta 46–53 mm). No bajar la ficha lateral de 12 pt (se descuadran los iconos): mejor alargar el marco o sacar el valor sin sangría.
@@ -206,18 +206,18 @@ Las rutas de imagen son **relativas al .sla** en los tres (`Monster Hunter/...`)
 
 ## 6. Procedimiento recomendado para crear un documento nuevo (probado el 23/11/2026)
 
-Herramientas en `C:\Users\jofre\.claude\scribus-expert\scripts\` (detalle en la cabecera de cada script):
+Herramientas en `%USERPROFILE%\.claude\scribus-expert\scripts\` (detalle en la cabecera de cada script):
 
 1. **Datos**: preparar un JSON con una entrada por monstruo (formato en la cabecera de `generar_paginas_mh.py`; ejemplo en `scripts\ejemplo_datos.json`). Para localizar título, icono y partes rompibles usar `MonsterHunter_imagenes.json/.csv` (campo `titulo_png`, `icono_preferido`, `partes_rompibles`; `db` trae tipo, elementos y debilidades en inglés de `monsters.json`). Textos que falten → el generador pone «[PENDIENTE: …]» visible.
    - Para editar o reutilizar una ficha existente: `python generar_paginas_mh.py extraer --sla "<.sla>" --paginas 0,5 --salida datos.json` (incluye la `maquetacion` propia de cada página para reproducirla fielmente). Ya están extraídas todas: `analisis\Gen{1,2,3}_datos.json`.
 2. **Generar** (Python normal, sin Scribus):
-   `python generar_paginas_mh.py generar --plantilla "C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla" --modelo 0 --datos datos.json --salida "<ruta nueva>.sla" [--modo nuevo|anexar]`
+   `python generar_paginas_mh.py generar --plantilla "%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla" --modelo 0 --datos datos.json --salida "<ruta nueva>.sla" [--modo nuevo|anexar]`
    - `nuevo`: documento solo con las páginas generadas (misma configuración, colores, PDF…).
    - `anexar`: copia de la plantilla + páginas nuevas al final (p. ej. continuar Gen3 en un archivo nuevo).
    - Clona la página modelo completa (adornos, texturas recortadas, transparencias idénticas) y sustituye: título, icono, intro, 2 secciones, ficha + iconos alineados, coronas, estrellas o banda especial, partes rompibles, hábitat + iconos, comportamiento y nº de página.
    - Se niega a escribir sobre los originales o sobre un archivo existente (salvo `--sobrescribir`).
 3. **Verificar, ajustar y exportar** dentro de Scribus (sin GUI):
-   `& "C:\Program Files\Scribus 1.6.5\Scribus.exe" -g -ns -py "C:\Users\jofre\.claude\scribus-expert\scripts\verificar_sla_scribus.py" "<.sla>" --ajustar --guardar "<.sla ajustado>" --pdf "<.pdf>"`
+   `& "C:\Program Files\Scribus 1.6.5\Scribus.exe" -g -ns -py "%USERPROFILE%\.claude\scribus-expert\scripts\verificar_sla_scribus.py" "<.sla>" --ajustar --guardar "<.sla ajustado>" --pdf "<.pdf>"`
    - Detecta desbordamientos y los corrige bajando el cuerpo 12 → 11 → 10,5 → 10 (no toca la ficha lateral); detecta imágenes no encontradas; detecta el solape texto de hábitat/iconos y baja los iconos si hay sitio. Log en `<.sla>.verificacion.log`.
 4. **Revisión visual**: renderizar el PDF a PNG (PyMuPDF; el Python del sistema no lo tiene — se instaló en un venv temporal) y revisar página a página. Revisar sobre todo la intro (su caja varía mucho entre páginas) y la posición de los iconos de hábitat.
 5. Entregar .sla + PDF + JSON de datos; listar marcadores pendientes.
@@ -241,7 +241,7 @@ Posible (todas las medidas están arriba), pero no recomendable: las bandas de r
 - Ejecutable: `C:\Program Files\Scribus 1.6.5\Scribus.exe` (no hay `scribus.exe` en minúsculas; Windows no distingue).
 - **Modo sin GUI funciona**: `Scribus.exe -g -ns -py "script.py" arg1 arg2 ...` — abre, ejecuta y **se cierra solo** al terminar el script (código 0). Tarda ~20–60 s según el documento.
 - **Los argumentos del script van directamente tras la ruta del .py, SIN `--`**: con `--` el script **no se ejecuta** (probado). Los argumentos que empiezan por `--` sí llegan a `sys.argv`.
-- El directorio de trabajo del script es `C:\Users\jofre`; usar rutas absolutas y escribir log a archivo (no hay consola).
+- El directorio de trabajo del script es `%USERPROFILE%`; usar rutas absolutas y escribir log a archivo (no hay consola).
 - API confirmada en 1.6.5: `openDoc, saveDocAs, closeDoc, pageCount, gotoPage, getPageItems, getPosition, getSize, textOverflows, getFont, getFontSize, setFontSize, layoutText, getTextLines, getAllText, getImageFile, moveObjectAbs, PDFfile, duplicateObjects, copyObjects, pasteObjects, createTable…` (lista completa: ver `dir(scribus)`).
 - `PDFfile()` toma la configuración PDF guardada en el documento; atributos disponibles: `file, pages, resolution, version, outdst, useDocBleeds, bleedt/b/l/r, cropMarks, bleedMarks, registrationMarks, colorMarks, fontEmbedding, compress, quality, downsample, …`.
 - Rendimiento/tamaño: el PDF de Gen1 pesa 67 MB porque los títulos son PNG de 4675 × 4675 px (≈1550 ppp efectivos) y la textura roja de 5000 × 5000. Para un PDF digital ligero bajar `pdf.resolution`/`downsample` (p. ej. 150–200 ppp).

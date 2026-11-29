@@ -1,6 +1,6 @@
 {
  "meta": {
-  "base_dir": "C:\\Users\\jofre\\Desktop",
+  "base_dir": "%USERPROFILE_ESC%\\Desktop",
   "nota": "Rutas relativas a base_dir, como en los .sla. Generado por indexar_imagenes.py",
   "n_monstruos": 550,
   "n_con_titulo": 334,

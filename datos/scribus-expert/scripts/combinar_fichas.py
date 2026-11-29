@@ -10,7 +10,7 @@ REGLA DEL USUARIO (26/11/2026): si una generacion tiene MAS DE 50 monstruos se m
 (valores aceptados: 1/2, "1"/"2", "parte1"/"parte2"). Si ORDEN no trae "parte", se divide por la mitad
 del orden (Parte1 = primera mitad, redondeo hacia arriba). Con 50 o menos: un solo ClaudeGenN.sla.
 Despues, para cada parte: generar_paginas_mh.py generar --datos datos_GenN_ParteK.json
---salida "C:\\Users\\jofre\\Desktop\\ClaudeGenN_ParteK.sla" -> ajustar_maquetacion_mh.py -> verificar_sla_scribus.py.
+--salida "%USERPROFILE_ESC%\\Desktop\\ClaudeGenN_ParteK.sla" -> ajustar_maquetacion_mh.py -> verificar_sla_scribus.py.
 
 Ajustes (criterios de Gen3/Gen4): clase larga en 2 lineas, «Dragón anciano», Dragón con tilde,
 sin partes rompibles, aviso de erratas conocidas.
@@ -32,7 +32,7 @@ def main():
     ap.add_argument('--nuevas', action='store_true')
     ap.add_argument('--dir', help='carpeta de fichas (por defecto Documents\\MH_Fichas\\GenN)')
     a = ap.parse_args()
-    D = a.dir or r"C:\Users\jofre\Documents\MH_Fichas\Gen%d" % a.gen
+    D = a.dir or r"%USERPROFILE%\Documents\MH_Fichas\Gen%d" % a.gen
     orden = sorted(json.load(open(os.path.join(D, 'ORDEN_Gen%d.json' % a.gen), encoding='utf-8')),
                    key=lambda r: r['orden'])
     total = len(orden)

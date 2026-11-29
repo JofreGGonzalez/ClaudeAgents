@@ -14,12 +14,12 @@ import argparse, copy, os, sys
 import xml.etree.ElementTree as ET
 
 PROTEGIDOS = [os.path.normcase(os.path.abspath(p)) for p in (
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen1.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen2.sla",
-    r"C:\Users\jofre\Desktop\MonsterHunterScribus Gen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen3.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4.sla",
-    r"C:\Users\jofre\Desktop\ClaudeGen4_backup_2026-11-26.sla")]
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen1.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen2.sla",
+    r"%USERPROFILE%\Desktop\MonsterHunterScribus Gen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen3.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4.sla",
+    r"%USERPROFILE%\Desktop\ClaudeGen4_backup_2026-11-26.sla")]
 
 
 def main():
