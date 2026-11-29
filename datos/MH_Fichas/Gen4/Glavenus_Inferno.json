@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Glavenus Inferno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus Espada infernal.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Hellblade_Glavenus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Glavenus cuyo intenso calor es comparable al de un volcán en activo. Es capaz de derretir rocas con su aliento e incinerar montañas con un solo latigazo de su cola al rojo vivo. La caza del Glavenus Inferno requiere una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Glavenus común, aunque se parece a un ejemplar grande y enfurecido. Su color es rojo intenso, y sus cuernos y placas dorsales, de un rojo sangre, son mayores; los de la cabeza son más retorcidos y uno es más grande que el otro. Su cola, también mayor, y el saco de fuego de la garganta brillan de calor o tienen una textura de magma. Sus ojos brillan siempre en rojo. Todos los ejemplares conocidos son machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su metabolismo acelerado hace que su cuerpo emane un calor intenso y que su cabeza y su cola estén siempre al rojo, sin necesidad de calentarlas. Además, produce un polvo muy explosivo, parecido al del Teostra, con el que potencia sus escupitajos, recubre su cola y acompaña algunos ataques, de modo que alterna entre golpes de fuego y explosiones. Es capaz de encadenar dos tajos giratorios con su cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.727,22 cm",
+    "±3.409,02 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las mismas selvas, desiertos y zonas volcánicas que el Glavenus común, como la Fronda Arcaica, las Dunas, el Volcán o la Isla Ingel.",
+   "iconos": [
+    "travelRedondo",
+    "desertRound",
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es un mutante extremadamente peligroso: cuando se enfurece reduce a cenizas todo lo que le rodea. Por ello el Gremio exige una licencia especial para cazarlo y solo la concede a cazadores de gran experiencia."
+ }
+]

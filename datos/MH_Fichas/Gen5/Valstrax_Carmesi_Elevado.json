@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Valstrax Carmesí Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax Carmesí elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Crimson_Glow_Valstrax_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Valstrax Carmesí que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: su abundante energía dracónica le da más agilidad y un poder explosivo aún más devastador. Muy pocos pueden resistir sus feroces ataques.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Valstrax Carmesí, pero con la mayor parte del cuerpo oscurecida; solo la cabeza y el torso conservan su color gris metálico. En la punta de las púas y en las toberas de las alas presenta heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción, su fuerza y su velocidad han aumentado, y su energía dracónica se ha vuelto aún más inestable: desata violentas explosiones de mayor alcance, golpea con las alas dejando más energía explosiva tras de sí y concentra todo su poder en una sola ala para asestar un golpe devastador. En su estado elevado, antes de caer en picado bombardea a su objetivo desde el aire con ráfagas de energía."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.836,88 cm",
+    "±2.408,35 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Valstrax Carmesí, aparece en casi cualquier región de Kamura y Elgado, desde las Islas Heladas hasta las Grutas de Lava y el Bastión.",
+   "iconos": [
+    "mountains",
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Ya violento de por sí, se vuelve más agresivo que nunca al potenciarse su energía desbocada con la de los Qurio. Se le considera una amenaza mayor aún que el Valstrax Carmesí y uno de los dragones ancianos elevados más fuertes, junto al Shagaru Magala Elevado."
+ }
+]

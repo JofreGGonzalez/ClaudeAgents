@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Seltas Sílice Reina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ReinaSeltasDesierto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Desert_Seltas_Queen_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un gran neopterón que utiliza las pinzas de la punta de su larga cola para atrapar a los Seltas macho... o a cualquier cosa que considere una amenaza. Cuando captura a un macho, esta subespecie del desierto puede llegar a arrojarlo con violencia contra sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Seltas Reina, por lo tanto, comparte casi todas sus características. Es más grande y poderosa que ella, y su coraza es de un tono amarillo, marrón y verde oliva con marcas naranjas, en lugar de verde con rayas claras. Sus ojos brillan de color verde, como los del Seltas Sílice. Su cola es mucho más larga y articulada, y sus pinzas, anaranjadas, son larguísimas y más estrechas que las de la especie común."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques de cola tienen un enorme alcance: con las pinzas sujeta a sus enemigos y saca de la arena al Seltas Sílice cuando excava para obligarlo a quedarse a su lado. Puede cargar dos cañonazos de agua a la vez y, unida al macho, lo dispara como si fuera una bala de cañón junto con un proyectil de agua, con una puntería y una potencia tales que lo hace pedazos. Como su pariente, atrae a los machos con feromonas pestilentes."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.760,16 cm",
+    "±2.291,87 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las Dunas, donde los Seltas Sílice excavan sus galerías bajo la arena, y también se ha visto en el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es aún más feroz que la Seltas Reina común y domina con mayor habilidad a los machos, a los que somete y usa sin miramientos. No duda en sacrificarlos como proyectiles: cuando uno muere, simplemente saca otro de debajo de la arena."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Tetsucabra Toro",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tetsucabra Colmillo de Taladro.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Drilltusk_Tetsucabra_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un Tetsucabra enorme con unos colmillos capaces de perforar la tierra e incluso el metal. Si no estuviera tan empeñado en reventar rocas sobre sus enemigos o aplastarlos con su peso, uno casi podría admirar su maestría al excavar. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Tetsucabra común, aunque de un tamaño excepcional y colores mucho más oscuros. Sus garras, espinas y cuernos están más desarrollados, y estos últimos son más largos y puntiagudos. Sus colmillos, mucho más largos que los de su pariente, son desiguales: el derecho siempre es mayor que el izquierdo. Tiene más marcas y escamas azules en la parte delantera, y las de sus patas forman una espiral hasta los hombros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus enormes colmillos le permiten excavar con maestría y arrancar del suelo rocas mucho más grandes que las del Tetsucabra común: unas alargadas, que al triturarlas lanzan metralla a gran distancia, y otras gigantescas, cuyo estallido aturde. También las blande a su alrededor al moverse. Su ataque más temible consiste en fijar a su objetivo, saltar y caer de plancha con todo su peso como un meteoro. En las zonas frías sus ataques causan plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.437,26 cm",
+    "±1.649,07 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado sobre todo en la Isla Desierta, pero también en la Fronda Arcaica, el Hoyo Volcán, la Isla Ingel, el Canal Helado y la Zona Polar.",
+   "iconos": [
+    "beach",
+    "travelRedondo",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Le encanta arrasar con todo: está obsesionado con aplastar a sus enemigos y destroza el terreno a su paso. Es un monstruo muy peligroso, por lo que el Gremio solo permite cazarlo a los cazadores de élite con una licencia especial."
+ }
+]

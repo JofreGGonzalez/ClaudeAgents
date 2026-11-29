@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Kirin Boreal",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Oroshi Kirin.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Oroshi_Kirin_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "No existen avistamientos fiables de estas huidizas criaturas. Los pocos informes que hay dicen que la temperatura cae en picado cada vez que aparecen y que toda la humedad del aire se congela de forma espontánea.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Kirin, por lo tanto, comparte casi todas sus características. A diferencia de su pariente blanco, su cuerpo es de un azul marino oscuro con rayas violetas, y su crin es negra con las puntas moradas. Sus ojos tienen un brillo rojo y su cuerno, rosado, es más grande que el del Kirin común y está recorrido por una cresta en espiral de la base a la punta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En lugar de los rayos de su pariente, domina el hielo: congela al instante la humedad del aire para hacer brotar púas y fragmentos de hielo a su alrededor, que hieren y provocan la plaga de hielo a quien los toca. Va envuelto en un aura de niebla helada. Cuando se enfurece, su piel se endurece aún más. Se desconoce el origen de sus habilidades."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±494,8 cm",
+    "±676,3 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en el Vergel Eterno y en la cima de la Torre, lugares donde su presencia hace caer la temperatura por debajo de cero.",
+   "iconos": [
+    "lakeRound",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es todavía más agresivo y territorial que el Kirin común y no duda en congelar a cualquier amenaza. Como su pariente, es una criatura casi mítica de la que apenas existen avistamientos, por lo que su ecología es prácticamente desconocida."
+ }
+]

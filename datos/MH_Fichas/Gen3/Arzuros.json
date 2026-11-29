@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Arzuros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Arzuros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Arzuros_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Bestias que vagan por bosques húmedos y regiones montañosas. Aunque se les conoce más por pescar y por ponerse de pie para recoger miel, sus fuertes garras y la coraza de sus patas delanteras les permiten propinar fuertes golpes al agresor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda a un gran oso de pelaje azul verdoso, con una cresta de pelo erizado sobre el hocico. La piel del lomo es gruesa y dura, como un caparazón, y un largo pelaje claro le recorre las mejillas y los costados. Sus antebrazos están protegidos por una dura concha con espinas y armados con largas garras rojas. Tiene patas traseras robustas, pies pequeños y una cola corta y ancha. Carece de glándulas sudoríparas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus garras le sirven tanto para pescar como para luchar: ataca con varios zarpazos seguidos y aprovecha su gran cuerpo y una agilidad sorprendente para embestir o abalanzarse y aplastar a su presa. Puede moverse a cuatro patas o erguirse sobre las traseras para alcanzar la miel. Como no suda, jadea con la lengua fuera para refrescarse. Si detecta miel en un cazador, intenta agarrarlo y sacudirlo para quitársela."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±501,34 cm",
+    "±854,55 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefiere los entornos frondosos y húmedos, como la Isla Desierta y las Cumbres Borrascosas, donde abundan los peces de río y la miel.",
+   "iconos": [
+    "lakeRound",
+    "beach",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es omnívoro y se alimenta sobre todo de peces y miel. Mientras come miel apenas presta atención a lo que le rodea, y también la usa para recuperar fuerzas. Aunque es agresivo, ante monstruos mucho mayores, como el Zinogre, intenta intimidarlos con su tamaño y sus garras o huye aprovechando su agilidad."
+ }
+]

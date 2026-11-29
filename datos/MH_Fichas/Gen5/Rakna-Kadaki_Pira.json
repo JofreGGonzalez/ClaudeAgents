@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Rakna-Kadaki Pira",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rakna-Kadaki Pira.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Pyre_Rakna-Kadaki_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Rakna-Kadaki repleta de material explosivo, cubierta de una tela rojo oscuro resistente a las explosiones. Dirige a su prole con un órgano sonoro especial, golpea sus patas delanteras como pedernales para provocar estallidos y extiende la explosión a sus crías mediante hilos detonadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Rakna-Kadaki, por lo tanto, comparte casi todas sus características. Se diferencia de ella por su exoesqueleto gris claro con marcas rojas, sus ganchos y espinas de un naranja intenso como el fuego y su tela de seda negra como el carbón, con bordes rojizos y resistente a las explosiones. Sus cuernos son mucho más largos, lo que le da un aspecto demoníaco. Su cuerpo está cargado de material explosivo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como la Rakna-Kadaki común, atrapa a sus presas con telas, pero ahora explosivas, y combina el fuego con la plaga explosiva. Usa a sus crías, las Pyrantula, en muchos más ataques: las une a ella con hilos que actúan como mechas y los prende para hacerlas estallar como minas vivientes (ellas resisten las explosiones), y las deja sobre el terreno para que ataquen o se coloquen en posición. Un órgano sonoro le permite darles órdenes muy elaboradas."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, habita zonas volcánicas: las Grutas de Lava y las Fuentes Infernales de Kamura y el Bastión de Elgado, donde prospera su prole.",
+   "iconos": [
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Comparte la ecología de la Rakna-Kadaki común, pero es mucho más agresiva y peligrosa. Es astuta: usa a sus Pyrantula como cebo para atraer a sus presas a una emboscada, ordena a sus crías que las rodeen y las sometan y las remata con sus llamas. Entre sus presas conocidas está el Volvidon."
+ }
+]

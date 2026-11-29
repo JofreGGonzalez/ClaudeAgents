@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Diablos Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_DiablosApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Diablos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Diablos tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Sus cuernos increíblemente desarrollados hacen sus cargas aún más mortíferas, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Diablos común, pero, como todos los Apex, mucho más grande, con una coloración más oscura y sanguinolenta, con cierto brillo azulado. Se parece mucho al Diablos Sanguinario: tiene los ojos rojos y el cuerpo surcado de cicatrices que se iluminan cuando se enfurece o ataca. Sus cuernos son mucho más grandes y desarrollados que los de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques son mucho más potentes que los de un Diablos común. Como el Diablos Sanguinario, excava en espiral bajo la arena, encadena varias embestidas seguidas y puede cargar en mitad de su rugido. Golpea el suelo con la cola y, enfurecido, lanza una carga masiva rematada con un giro devastador; su ataque final consiste en enterrarse y salir disparado destrozando todo a su paso. Su rugido enfurece a los monstruos cercanos y atrae a otros."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.157,39 cm",
+    "±2.838,67 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita los Llanos Arenosos de Kamura y las Fuentes Infernales, y encabeza las hordas del Frenesí que asaltan la Fortaleza.",
+   "iconos": [
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es tan brutal y agresivo como el Diablos Sanguinario o más, y ataca sin piedad todo lo que ve, en un estado de furia constante. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y vive dominado por la rabia y el terror hacia él, lo que le lleva a liderar las hordas del Frenesí. Al igual que los Diablos comunes, los Apex luchan entre sí."
+ }
+]

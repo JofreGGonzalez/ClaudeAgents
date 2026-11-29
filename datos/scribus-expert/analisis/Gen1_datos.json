@@ -1,0 +1,5258 @@
+[
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.1",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathalos.png",
+  "nombre": "Rathalos",
+  "icono": "Monster Hunter/Monstruos/mhw-rathalos_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Terribles wyverns llamados \"Reyes de los Cielos\". Junto con los Rathians , conquistan amplios territorios alrededor de sus nidos. Los Rathalos descienden sobre los invasores desde el cielo, atacando con garras venenosas y aliento de fuego.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Sn grandes wyverns bípedos con una piel espinosa y acorazada que les cubre el cuerpo. Es principalmente de un rojo brillante, con marcas negras por toda la superficie. Poseen un saco de fuego que utilizan para producir proyectiles llameantes mortales desde la boca. Las garras de sus patas son altamente venenosas y su cola larga y gruesa presenta una pesada maza con púas en el extremo. "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Rathalos son expertos voladores, por lo que suelen cazar desde el cielo. Pueden infligir heridas venenosas con sus garras o quemar a sus presas con proyectiles llameantes. En tierra pueden perseguir a sus presas, infligir daño contundente con su cola y usar sus afilados dientes para morder a sus enemigos. Algunos Rathalos son capaces de mantenerse en el aire y lanzar bolas de fuego antes de aterrizar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.140,6 cm",
+    "±2.248,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.140,6 cm \n   ±2.248,6 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado Rathalos en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán . Como maestros del vuelo, viajan a lo largo y ancho del planeta en busca de presas.            ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Son monstruos muy territoriales. Ahuyentarán o intentarán matar a cualquier monstruo que pueda suponer una amenaza para su territorio. Durante la caza, los Rathalos acechan a sus presas desde el aire antes de lanzarse en picado para matarlas. Una vez que las han abatido, se las llevan para comerlas en privado",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     43.0,
+     255.08
+    ],
+    [
+     56.0,
+     255.08
+    ],
+    [
+     69.0,
+     255.08
+    ],
+    [
+     81.0,
+     255.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.2",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Apceros.png",
+  "nombre": "Apceros",
+  "icono": "Monster Hunter/Monstruos/mhw-apceros_icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros revestidos de placas robustas similares a armaduras. Son territoriales por naturaleza y tienen un temperamento agresivo. Acérquese con precaución para evitar una persecución feroz y persistente. Se encuentran a menudo en climas cálidos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son reptiles herbívoros que frecuentan zonas desérticas y volcánicas. Tienen una estructura corporal similar a la de los Aptonoth , sus primos evolutivos. Poseen muchas características de las tortugas, como la forma de la cabeza y un caparazón protector. Su cola tiene una estructura desarrollada similar a una maza en el extremo, cubierta de púas afiladas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Normalmente, los Apceros atacan con cabezazos y azotando a sus enemigos con sus colas puntiagudas. Son famosos por su táctica de acechar lentamente al cazador, rodeándolo con fuerza, impidiéndole moverse.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±988,42 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±988,42 cm \n\nDebilidades\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El duro caparazón y la gruesa piel de los apceros los protegen del calor. Normalmente, solo se encuentran en zonas cálidas como desiertos y volcanes.     ",
+   "iconos": [
+    "canyon",
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son monstruos territoriales y atacarán a cualquier intruso al verlos. No cejarán en la lucha hasta que el enemigo haya caído o ellos mismos estén muertos. Curiosamente, trabajan en pequeñas manadas para eliminar cualquier amenaza. Parecen no importarles si hay un monstruo grande en la zona.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.3",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Aptonoth.png",
+  "nombre": "Aptonoth",
+  "icono": "Monster Hunter/Monstruos/mhw-aptonoth_icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Son herbívoros dóciles que pastan en manadas. Su carne se considera un manjar y es rica en nutrientes. Si un miembro de la manada es atacado, los demás huirán de inmediato.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son criaturas parecidas a vacas, con piel grisácea y correosa. Presentan rayas negras a lo largo del lomo. Tienen una gran cresta que sobresale de la cabeza y una cola plana y puntiaguda. Los machos son más grandes y tienen cuatro cuernos en la cresta, mientras que las hembras son más pequeñas y solo tienen dos.     "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ningún talento aparente, al mínimo peligro huyen aunque a veces el macho alfa intenta contraatacar antes de huir.         "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±1.002,25 cm"
+   ],
+   "debilidades": [
+    "Ninguna"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±1.002,25 cm \n\nDebilidades\n   Ninguna"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentran en una amplia gama de hábitats, desde densas selvas hasta pantanos húmedos e incluso islas tropicales. ",
+   "iconos": [
+    "lakeRound",
+    "rain",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Siempre viajan en grupos. Cuando un Aptonoth se ve amenazado, otros huyen en busca de refugio, pero a veces el macho alfa de la manada intenta contraatacar antes de huir.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.4",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bullfango.png",
+  "nombre": "Bullfango",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Bullfango.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Jabalíes grandes y de mal carácter. Fértiles y de amplia distribución, se sabe que forman grandes manadas. Son agresivos y poderosos, quienes no tengan un motivo particular para cazarlos deberían mantener la distancia.            ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son grandes cuadrúpedos parecidos a los jabalíes. Cubiertos principalmente de pelaje marrón, presentan vientres blanquecinos y mechones grisáceos más oscuros en la cabeza y el lomo. De su espalda sobresalen dos filas de púas óseas. Sus cabezas tienen un par de orejas pequeñas y puntiagudas, un hocico largo y puntiagudo, y un par de grandes colmillos que se extienden hacia adelante y se curvan hacia arriba en la punta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Bullfango son bastante rápidos; embestir al objetivo es su principal (y único) método de ataque.              "
+   }
+  ],
+  "ficha": {
+   "clase": "colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±367 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Bestia con\n    colmillos\n\nEnvergadura\n   ±367 cm \n\nDebilidades\n   Fuego\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "sSn muy adaptables y territoriales, se encuentran en una gran variedad de ecosistemas siendo comunes en junglas, bosques, pantanos, volcanes y zonas frías.",
+   "iconos": [
+    "lakeRound",
+    "volcanic",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Estas bestias a veces se encuentran en grupos y embisten contra todo lo que se les cruce en el camino. Son muy territoriales y han sido una molestia para muchos cazadores.\nSuelen agruparse en manadas, frecuentemente lideradas por un Bulldrome, y se alimentan de setas y raíces que encuentran bajo tierra.              ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 133.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 141.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 182.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.5",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Cephalos.png",
+  "nombre": "Cephalos",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Cephalos.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns nadadores que se adaptan bien a los desiertos que habitan. Excelentes excavadores, nadan por la arena en grupos y rara vez emergen. Sus orejas están muy desarrolladas; cualquier impacto al golpear el suelo los obliga a salir de su escondite.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Su cuerpo es aerodinámico y plano, lo que les permite nadar en la arena. Su cabeza tiene forma de martillo, con ojos que miran hacia arriba. Su coloración marrón y beige les ayuda a camuflarse entre las arenas del desierto."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Estos monstruos son sorprendentemente sociables, nadan por la arena suelta y cazan en manadas. Son depredadores y pueden colaborar para derrotar a criaturas mucho más grandes que ellos.                  "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±908,7 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern nadador\n\nElemento\n   Agua\n\nEnvergadura\n   ±908,7 cm \n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan exclusivamente en zonas desérticas y arenosas.           ",
+   "iconos": [
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Ligeramente agresivos, pueden convertirse en una molestia cuando luchan contra otros monstruos.  Son más activos durante la noche.         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 133.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 168.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 141.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 176.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     242.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.6",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Felyne.png",
+  "nombre": "Felyne",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Felyne.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Criaturas bípedas parecidas a gatos, conocidas por su pelaje claro. Aunque suelen ser dóciles, atacan si se les provoca. Curiosos por naturaleza, algunos intentan integrarse en la sociedad humana y a menudo son contratados por el Gremio para cocinar y ayudar a los cazadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Los Felyne se parecen a los gatos bípedos y pueden comunicarse con los humanos. Suelen tener un pelaje claro. Levan un pequeño pico hecho con un diente o garra de wyvern, que utilizan para coger cosas, y una bellota donde almacenan lo que obtienen."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Realizan una pequeña variedad de trabajos en las aldeas, desde la tienda hasta el mantenimiento de granjas, pero lo más notable es que pueden trabajar bajo las órdenes de un cazador como Chefs Felyne o Camaradas Felyne. Los Chefs Felyne cocinan para sus cazadores y los apoyan en sus aventuras, otorgándoles temporalmente efectos beneficiosos, mientras que los Camaradas Felyne, ayudan a sus cazadores en sus misiones usando diversas habilidades y ataques. También proporcionan una recompensa adicional al finalizar cada misión.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±103,37 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Lynian\n\nEnvergadura\n   ±103,37 cm \n\nDebilidades\n   Fuego\n   Agua\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Forman aldeas junto a los Melynx en cualquier lugar. Algunos Felynes se han adentrado en la sociedad humana y habitan en aldeas o ciudades.     ",
+   "iconos": [
+    "lakeRound",
+    "volcano",
+    "canyon1",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son dóciles y no atacarán a no ser que se les provoque, o si aparece un monstruo grande en la misma área, en ese caso atacarán con sus picos o lanzando bombas. Suelen aparecer en diferentes zonas buscando materiales valiosos. ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 43.0,
+    "y": 106.0,
+    "w": 100.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 25.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 158.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 40.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     250.08
+    ],
+    [
+     54.0,
+     250.08
+    ],
+    [
+     66.0,
+     250.08
+    ],
+    [
+     78.0,
+     250.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.7",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Genprey.png",
+  "nombre": "Genprey",
+  "icono": "Monster Hunter/Monstruos/MHFU-Icono_Genprey.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Una especie de pequeños carnívoros con rayas anaranjadas y verdes que se encuentra principalmente en zonas desérticas. Se desplazan en manadas y sus grandes colmillos y garras contienen una neurotoxina que paraliza a sus presas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Sus cuerpos están cubiertos de una piel colorida de color amarillo y verde, con un par de crestas amarillas sobre sus ojos.            "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Genprey son capaces de infligir parálisis con sus colmillos y, al igual que otros terópodos Wyverns, pueden saltar grandes distancias hacia sus enemigos.      "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±635,71 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±635,71 cm \n\nDebilidades\n   Agua\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A pesar de ser conocidos por habitar en desiertos, los Genprey pueden encontrarse en muchos otros hábitats como pantanos y selvas.    ",
+   "iconos": [
+    "desertRound",
+    "creature",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Los Genprey operan bajo el liderazgo de su líder, el Gendrome . Responden agresivamente a los intrusos y se unen al llamado del Gendrome para unirse contra un enemigo mayor.              \nAtacarán a los cazadores en cuanto los vean, y pueden ser muy molestos por su capacidad de paralizar.\n               ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.03,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 133.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.8",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Hornetaur.png",
+  "nombre": "Hornetaur",
+  "icono": "Monster Hunter/Monstruos/mhw-hornetaur_icon2.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Pequeños neopterones que se encuentran principalmente en tierra, con dos cuernos desarrollados y patas repletas de espinas afiladas. Se daña fácilmente y rara vez quedan materiales útiles para recolectar una vez muerto. ¡Reúne esos materiales con cuidado!",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son parecidos a los escarabajos, con élitros cubriéndoles las alas y un exoesqueleto brillante de color negro. Poseen un gran cuerno frontal, ojos compuestos como las moscas y potentes patas traseras como los saltamontes.                  \nA pesar de estar bien protegidos por su concha, ésta es muy frágil y se romperán en pedazos al matarlos con armas fuertes.                    "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Hornetauros suelen atacar al cazador en grupos, lo que dificulta el combate contra otros monstruos de la zona.            "
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±185,56 cm"
+   ],
+   "debilidades": [
+    "Veneno"
+   ],
+   "_texto": "Clase Monstruo\n   Neopterón\n\nEnvergadura\n   ±185,56 cm \n\nDebilidades\n   Veneno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en pequeños grupos sobre todo en selvas y zonas cálidas.     ",
+   "iconos": [
+    "rain"
+   ]
+  },
+  "comportamiento": "Principalmente terrestres, los Hornetaur rara vez vuelan. A pesar de estar bien protegidos por su concha, ésta es muy frágil y se romperán en pedazos al matarlos con arma. La mejor forma de obtener sus materiales es envenenándolos ya que así no saltarán en pedazos al morir. Sus materiales son preciados por su rareza y permiten hacer armas afiladas y buenas armaduras.        ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 183.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.9",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ioprey.png",
+  "nombre": "Ioprey",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Ioprey.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Una especie de pequeños carnívoros de color rojo intenso, frecuente en zonas subtropicales. Las bolsas de sus gargantas contienen un potente veneno que debilita lentamente la salud de sus presas.                ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Los Ioprey tienen cuerpos ágiles, similares a los de las aves rapaces. Su piel es de un rojo intenso, con algunas marcas negras y una coloración lavanda violácea en las extremidades.\nTienen crestas craneales muy distintivas, grandes y redondeadas. Su mandíbula inferior se curva significativamente hacia afuera."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se distinguen fácilmente de otras especies de aves wyvern por su mayor tamaño y su bulboso saco gástrico. Esta garganta agrandada alberga el potente saco venenoso que le permite escupir toxinas a sus enemigos. El hecho de que los Ioprey cacen en manada puede convertirlos en una amenaza peligrosa para un cazador que no lleve provisiones de antídotos. La duración y la toxicidad del veneno puede varriar según el individuo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±639,17 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±639,17 cm \n\nDebilidades\n   Agua"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su piel permeable necesita humedad constante. Por esta razón, los Ioprey tienden a vivir en regiones más húmedas, cpantanos , bosques y ljunglas; donde pueden evitar la deshidratación. Sin embargo, también se han visto en voclanes y fortalezas.   ",
+   "iconos": [
+    "rain"
+   ]
+  },
+  "comportamiento": "Actúan de forma territorial, patrullando en grupos numerosos dirigidos por un Iodrome. Utilizan su veneno para atacar, siendo capaces de cazar presas grandes como Aptonoth y representar una amenaza por su capacidad de drenar la vida de sus víctimas.         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 42.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 170.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 178.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     260.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.10",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kelbi.png",
+  "nombre": "Kelbi",
+  "icono": "Monster Hunter/Monstruos/mhw-kelbi_icon2.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Pequeños herbívoros conocidos por su comportamiento apacible y las propiedades medicinales de sus cuernos. Quienes deseen cosechar un cuerno deben atacarlos a la cabeza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeñas criaturas parecidas a ciervos que representan una amenaza mínima, aunque tienen colas más largas. Suelen ser verdes (machos) o azules (hembras o ejemplares jóvenes). Los machos tienen cuernos grandes y prominentes, y algunos ejemplares presentan cuernos enormes y curvados. Estos grandes ejemplares suelen denominarse kelbidrome. Las hembras son más pequeñas y tienen cuernos atrofiados. "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus cuernos se utilizan en medicina y se dice que curan muchas enfermedades. \nEvitan el peligro huyendo al  detectar el mínimo peligro.        "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±236,15 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±236,15 cm \n\nDebilidades\n   Fuego\n   Agua\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prosperan donde hay pasto, habitan principalmente zonas boscosas, junglas y pantanos.     ",
+   "iconos": [
+    "thicket",
+    "lakeRound",
+    "travelRedondo"
+   ]
+  },
+  "comportamiento": "Suelen correr por zonas, generalmente en grupos de cuatro. Saltan cuatro veces, se detienen unos segundos y siguen saltando. Mientras están detenidos, pueden ser golpeados fácilmente.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 26.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 178.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 41.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 187.08,
+     "w": 98.0,
+     "h": 15.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.11",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mosswine.png",
+  "nombre": "Mosswine",
+  "icono": "Monster Hunter/Monstruos/mhw-mosswine_icon2.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Jabalíes cubiertos de musgo y hongos. A veces incluso se les encuentran setas. Su carne es un manjar, y aunque normalmente son dóciles, atacan si se les provoca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños cerdos cubiertos de musgo. Tienen una placa en la cabeza gris y puntiaguda. Son conocidos por su gran apetito por los hongos. Cazadores y comerciantes los observan comúnmente para identificar una zona de hongos especiales."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son tranquilos y no atacarán a no ser que se les provoque, en caso de haber un monstruo grande en el área, se volverán agresivos y cargarán contra el cazador.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±212,44 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±212,44 cm \n\nDebilidades\n   Fuego\n   Agua\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Los Mosswine pueden encontrarse en cualquier lugar con humedad, donde puedan encontrarse hongos.   ",
+   "iconos": [
+    "rain"
+   ]
+  },
+  "comportamiento": "Los Mosswine son generalmente dóciles por naturaleza, pero atacan si son provocados, ya sea por otros monstruos o cazadores. Pueden resultar mortales en presencia de un wyvern, ya que incluso ser alcanzados por un efecto de viento los vuelve hostiles. Se les caza principalmente por su capacidad para rastrear hongos y su carne.         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 27.02,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     247.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.12",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Melynx.png",
+  "nombre": "Melynx",
+  "icono": "Monster Hunter/Monstruos/MHFU-Icono_Melynx.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Criaturas bípedas parecidas a gatos, conocidas por su pelo oscuro. Más curiosas que los felynes y cleptomanías, las melinces se llevan lo que roban a sus guaridas.                 ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Los Melynx están caracterizados por su pelaje oscuro. Suelen llevar un pañuelo y una bolsa hechas de mimbre verde donde guardan objetos, también portan un arma llamada \"Zarpa de Gato\" con la que roban objetos.                "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aunque rara vez se ven en aldeas humanas, a diferencia de Felynes, los melynx a veces aceptan empleos, principalmente como chefs o camaradas Felyne.  Los chefs Felyne cocinan para sus clientes   y los camaradas Felyne asisten a sus maestros en las misiones con habilidades que facilitan la caza y recolectar más objetos. Los melynx salvajes aparecen en grupos y, al avistar a un cazador en su zona, intentan robar objetos. Una vez que consiguen un objeto, huyen y excavan bajo tierra, para no volver a ser encontrados.                   "
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±103,37 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Lynian\n\nEnvergadura\n   ±103,37 cm \n\nDebilidades\n   Fuego\n   Agua\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Forman aldeas junto a los Felyne en cualquier lugar. En muchas aldeas se pueden encontrar Melynx junto con Felynes.  ",
+   "iconos": [
+    "lakeRound",
+    "volcano",
+    "canyon1",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Viven en armonía con los Felynes , la especie de Lynian de tonos más claros . Los Melynx y los Felynes parecen ser hostiles hacia la otra especie de Lynian, los Shakalaka , ya que nunca se les ve conviviendo en la misma zona, a pesar de que las tres especies comparten entornos. ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 45.0,
+    "y": 106.0,
+    "w": 94.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 25.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 130.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 159.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 167.08,
+     "w": 98.0,
+     "h": 40.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     250.08
+    ],
+    [
+     54.0,
+     250.08
+    ],
+    [
+     66.0,
+     250.08
+    ],
+    [
+     78.0,
+     250.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.13",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Velociprey.png",
+  "nombre": "Velociprey",
+  "icono": "Monster Hunter/Monstruos/MHFU-Icono_Velociprey.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos agresivos y carnívoros que suelen viajar y cazar en manadas; incluso los cazadores expertos se cuidan de no verse rodeados por estos depredadores.           ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Parecidos a pequeños raptores de color azul con rayas negras, poseen pequeñas crestas anaranjadas en la cabeza y un hocico amarillento. Sus patas traseras poseen una garra afilada para atacar a sus presas.            "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Velocipreyes son capaces de saltar grandes distancias, lo que dificulta huir de ellos. Pueden dan saltos rápidos hacia atrás y hacia los lados para reposicionarse.            "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±635,71 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±635,71 cm \n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pueden encontrarse en numerosas regiones boscosas tanto templadas como tropicales, también pueden encontrarse en desiertos.    ",
+   "iconos": [
+    "creature",
+    "lakeRound",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Suelen aparecer en grupos no muy numerosos, vigilando zonas cercanas a su nido o buscando posibles presas, que acechan con sigilo. Están liderados por un macho alfa, el Velocidrome, que les puede dar órdenes de ataque mediante sus gritos.         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 26.31,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.14",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Vespoid.png",
+  "nombre": "Vespoid",
+  "icono": "Monster Hunter/Monstruos/mhw-vespoid_icon2.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Neópteros con aguijones venenosos paralizantes en el abdomen. Sus afilados aguijones son lo suficientemente potentes como para apuñalar sin cesar a cualquier forastero con un agente paralizante. Son delicados, débiles a los impactos y constituyen excelentes materiales para armas tóxicas.             ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Los Vespoid son Neopteron alados, sus patas son largas y finas y son de un color marrón rosáceo con marcas amarillentas. Sus alas son de un color ámbar que terminan en un exterior blanquizo. Tienen aguijones con púas al final del abdomen y vuelan usando dos pares de alas.               "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son conocidos por ser una molestia para los cazadores, ya que sus picaduras los hacen estremecer, exponiéndolos a futuros ataques. Sus aguijones contienen una neurotoxina que puede paralizar a los enemigos.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±136,64 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Veneno"
+   ],
+   "_texto": "Clase Monstruo\n   Neopterón\n\nEnvergadura\n   ±136,64 cm \n\nDebilidades\n   Fuego\n   Veneno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en todos los hábitats, pero prefieren sobre todo las junglas y bosques.    ",
+   "iconos": [
+    "mountains",
+    "canyon22",
+    "rain",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Suelen aparecer por las áreas en grupos.Se mueven en patrones erráticos, lo que les hace difícil de atacar con armas pesadas.                      El enjambre de Vespoids está liderado por la Vespoid Reina. Al igual que muchos otros Neopteron, la mayoría de veces que se les mate se romperán en pedazos, la mejor manera de conseguir sus materiales es envenenándolos.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 108.0,
+    "w": 93.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 19.32,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.65,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 147.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 182.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     40.0,
+     246.08
+    ],
+    [
+     53.0,
+     246.08
+    ],
+    [
+     66.0,
+     246.08
+    ],
+    [
+     79.0,
+     246.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.15",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Basarios.png",
+  "nombre": "Basarios",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Basarios.webp",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Suele enterrarse y camuflarse gracias a su aspecto de roca, para luego atacar a sus presas por sorpresa. La dureza de su piel se convierte en un arma devastadora cuando carga contra sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma juvenil del Gravios. Posee un caparazón duro y rocoso. Este caparazón es aún más duro que el de su forma adulta, ya que le sirve para protegerse de los depredadores y le proporciona un camuflaje eficaz al enterrarse parcialmente en el suelo. Su cola es corta y su cabeza tiene dos cuernos, debido a su peso se mueve lentamente.           "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Basarios puede liberar gas somnífero o venenoso desde su parte inferior y, en raras ocasiones, una columna de fuego. También es conocido por desatar ocasionalmente un poderoso rayo de lava. También puede lanzar bolas de fuego de forma, aunque prefiere cargar contra sus adversarios. Basarios puede excavar bajo tierra, dejando expuesta solo su espalda, lo que le da la apariencia de una gran roca gris, camuflándose con el entorno.         "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern rocoso",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1154,9 cm",
+    "±1754,6 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern rocoso\n\nEnvergadura\n   ±1154,9 cm \n   ±1754,6 cm\n\nDebilidades\n   Agua\n   Dragón"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en zonas similares a su forma, como Volcanes y Pantanos, donde pasa el tiempo enterrado camuflado como una roca y alimentándose de minerales.    ",
+   "iconos": [
+    "forest",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Es solitario, a diferencia de otros monstruos menores que sí forman grupos.                  Suele camuflarse bajo tierra simulando ser una roca para descansar, alimentarse de minerales y emboscar a mineros. Al sentirse amenazado, ataca con cargas pesadas, giros de cola, bolas de lava y expulsión de gases venenosos o somníferos desde su panza.       ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.42,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 36.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     251.08
+    ],
+    [
+     70.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.16",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Cephadrome.png",
+  "nombre": "Cephadrome",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Cephadrome.webp",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Líder de los bancos de Cephalos. Estas criaturas son más grandes y cuentan con escamas duras y negras. Al igual que los más pequeños, tienen un oído excelente, por lo que son débiles a ruidos fuertes. Sus aletas contienen un agente paralizante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene ojos amarillos, aletas amarillas o rosadas y piel cubierta de escamas azules o moradas. Esta piel se ve de color negro parduzco debido a la arena que cubre su cuerpo. Él y sus secuaces tienen una cabeza plana en forma de diamante, aletas y cola, que les ayuda a impulsarse por la arena.             "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cautela al luchar les lleva a huir con frecuencia lanzándose a la arena. Usan golpes de cadera, coletazos y lanzan chorros de arena para dañar a los cazadores.\nSe sabe que, mientras nadan, paralizan a sus presas con su aleta dorsal. Gracias a su excelente audición, pueden ser detenidos por una bomba sónica que los sobresalta y los hace salir de la arena, de forma similar a los Plesioth.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±889,13 cm",
+    "±2.097 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern nadador\n\nEnvergadura\n   ±889,13 cm \n   ±2.097 cm\n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo pueden sobrevivir en desiertos. Sus formas corporales se han adaptado a nadar en la arena y se han vuelto extremadamente aerodinámicas.    ",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son muy agresivos, pero realizarán maniobras evasivas si detectan que la amenaza es demasiado peligrosa.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.17",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Diablos.png",
+  "nombre": "Diablos",
+  "icono": "Monster Hunter/Monstruos/mhw-diablos_icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Temidos como tiranos del desierto, estos Wyverns Voladores atacan a cualquiera que se adentra en su territorio. Usan sus enormes cuernos en ataques veloces con efectos devastadores. Su dieta se compone principalmente de cactus.       ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son grandes wyverns bípedos con una poderosa armadura que cubre gran parte de su cuerpo. Su característica más notable es un par de enormes y sólidos cuernos de toro sobre sus ojos rojos. También poseen un par de colmillos y un gran volante espinoso en el cuello. Su cola termina con una pesada maza que puede usar para repeler a los atacantes. Poseen un torso ancho con alas gruesas y musculosas.           "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tienen la capacidad de excavar y viajar bajo tierra, empleando esta táctica para sorprender a objetivos desprevenidos o escabullirse de un encuentro peligroso. Además, son capaces de producir un poderoso rugido que aturde a la mayoría de los agresores. Los Diablos pueden correr a gran velocidad para cargar contra los atacantes con sus cuernos, aprovechando el poderoso impulso para maximizar el daño potencial.              "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.796,26 cm",
+    "±3.030 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Dragón",
+    "Partes Rompibles"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nEnvergadura\n   ±1.796,26 cm \n   ±3.030 cm\n\nDebilidades\n   Agua\n   Hielo\n   Dragón\n\nPartes Rompibles"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Diablos.webp",
+  "habitat": {
+   "texto": "Se encuentran comúnmente en entornos desérticos secos y áridos. La tierra blanda y suelta permite excavar, y los cactus ricos en agua les proporcionan nutrición e hidratación.    ",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son herbívoros y se sabe que se alimentan de los abundantes cactus del desierto. Son extremadamente agresivos y territoriales, y perseguirán cualquier cosa que entre en su territorio. Usan sus cuernos como armas contra sus atacantes (humano o monstruo) o derechos de apareamiento. Los diablos suelen evitar volar para transportarse, ya que su masa desproporcionada les impide.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.18",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gendrome.png",
+  "nombre": "Gendrome",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Gendrome.webp",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Monstruos alfa que lideran manadas de Genprey. Generalmente se encuentran en ambientes áridos como los desiertos. Un veneno paralizante recubre sus colmillos y garras altamente desarrollados, lo que les permite inmovilizar a sus presas antes de devorarlas.      ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es similar a los Genprey, siendo un wyvern ave de complexión delgada cubierto de escamas verdes con rayas naranjas. Las dos grandes crestas de su cabeza y los largos colmillos al final de su hocico muestran su estatus de líder. Sus grandes ojos son de color rojo intenso.                    "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Considerablemente más duros que un Velocidrome , los Gendrome representan un desafío para los cazadores novatos. Gracias a una potente toxina que almacena en sus colmillos y garras puede paralizar a sus presas para dejarlas indefensas. Se basa en la velocidad y la agilidad para atacar, y su estatus de líder le permite ayudarse de sus compañeros para atacar.              "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±615 cm",
+    "±1.037,40 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern ave\n\nEnvergadura\n   ±615 cm \n   ±1.037,40 cm\n\nDebilidades\n   Agua\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita principalmente en zonas desérticas, aunque también se los ha visto en otros hábitats como pantanos y selvas.    ",
+   "iconos": [
+    "desertRound",
+    "creature",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Se encargan de asegurar que su manada se mantenga viva y sana. Eligen qué presa cazar y, a menudo, lideran el ataque. También patrullan activamente su territorio junto con un puñado de Genprey.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 170.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 146.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 178.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.19",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gravios.png",
+  "nombre": "Gravios",
+  "icono": "Monster Hunter/Monstruos/PNG - MHWilds-Monster-Icons-by_AthemWulf/FLAT PNG/Gravios.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Wyverns grandes que se hallan en zonas volcánicas. Tienen un feroz ataque de aliento ardiente y pueden emitir un gas adormecedor. Sus caparazones óseos son muy duros, pero dejan expuesto un interior frágil.               ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma adulta del Basarios.  Está protegido por un grueso caparazón blanco del que salen protuberancias tubulares que son en realidad poros. Tiene alas desarrolladas que rara vez usa, así como musculosas patas traseras. Su cabeza recuerda a una calavera y tiene un pequeño cuerno nasal . Su cola es gruesa y acaba en una especie de maza.  "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Gravios es un monstruo poderoso pero lento. Ataca principalmente mediante ataques físicos con su enorme cuerpo como embestidas y coletazos. Su habilidad más característica es la de disparar un poderoso rayo térmico. Tras disparar su rayo normalmente liberará gas ardiente de su cuerpo para bajar su temperatura, también puede liberar este gas para atacar, y en algunas ocasiones liberará en cambio un gas somnífero que obtiene de su dieta.                   "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern rocoso",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.049,35 cm",
+    "±3.065,9 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern rocoso\n\nEnvergadura\n   ±1.049,35 cm \n   ±3.065,9 cm\n\nDebilidades\n   Agua"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra en volcanes y pantanos. Resiste fácilmente el calor de la lava fundida y la atraviesa a voluntad. Se nutre de rocas y minerales.   ",
+   "iconos": [
+    "forest",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Gravios es relativamente dócil hasta que se le provoca. Como la mayoría de los wyverns, es ferozmente territorial. Gravios habita extensas zonas del los volcanes, donde es lo suficientemente grande como para incubar y criar a sus jóvenes Basarios.             ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.42,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 36.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     251.08
+    ],
+    [
+     70.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.20",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gypceros.png",
+  "nombre": "Gypceros",
+  "icono": "Monster Hunter/Monstruos/PNG - MHWilds-Monster-Icons-by_AthemWulf/FLAT PNG/Gypceros.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Monstruos que emplean sus abultadas crestas para aturdir a sus enemigos con destellos de luz y apuntillarlas con saliva venenosa.              ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern de aspecto extraño, su cuerpo es rechoncho y está cubierto de una piel gris azulada, su cola es rosada y flexible como un látigo. Posee potentes patas traseras y alas relativamente cortas. Los dientes que sobresalen de su pico le dan un aspecto algo cómico. A su vez, tiene un pico con forma de martillo y una cresta de cristal en la cabeza."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Gypceros puede usar su cresta luminosa para producir destellos vertiginosos y desorientar temporalmente a sus enemigos. Su cola elástica puede extenderse y usarse como látigo, y puede escupir grandes glóbulos de veneno para intoxicar a sus atacantes. Gracias a su piel resistente a los impactos y a su cresta centelleante, es inmune tanto a las trampas de choque como a las bombas cegadoras.                   "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±811 cm",
+    "±1.348,2 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±811 cm \n   ±1.348,2 cm\n\nDebilidades\n   Fuego\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es conocido por vivir en zonas donde abunden hongos, como pantanos y junglas.",
+   "iconos": [
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un wyvern tímido por naturaleza. Sin embargo, es bastante inteligente y astuto, como lo demuestra su predisposición a fingir su muerte para atraer al enemigo y lanzar un ataque sorpresa. Sus alas son pequeñas y no suele volar grandes distancias.             ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.42,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 36.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     251.08
+    ],
+    [
+     71.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.21",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Iodrome.png",
+  "nombre": "Iodrome",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Iodrome.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos alfa que lideran a Ioprey. Más grandes que sus hermanos y con una cresta más prominente, Iodrome escupe un veneno que mina lentamente la vida de sus presas. Se encuentran principalmente en zonas subtropicales.          ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Posee un aspecto más anfibio, con una piel húmeda y lisa sin escamas. Destaca por su color rojo intenso con manchas negras y tonos morados en patas. Su gran cresta en forma de hacha representa su estatus de líder. Su hocico se curva hacia abajo y sus ojos son amarillos.                       "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Atacará principalmente mediante mordiscos y saltos, siendo el raptor alfa con más vida y resistencia. Como es de esperar, el Iodrome puede utilizar veneno para atacar, escupiéndolo con gran precisión a presas y enemigos.                "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±619,7 cm",
+    "±1.641,06 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±619,7 cm\n   ±1.641,06 cm \n\nDebilidades\n   Trueno\n   Agua"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita junto con sus congéneres en zonas volcánicas, junglas y pantanos   ",
+   "iconos": [
+    "thicket",
+    "volcanic",
+    "creature"
+   ]
+  },
+  "comportamiento": "Iodrome es el líder de una manada de Ioprey y siempre viaja con su manada para protegerse. Utiliza un potente veneno que almacena en la garganta para debilitar a sus presas, que suelen ser Slagtoth o Apceros, a los que acorrala ayudándose de los Ioprey a los que lidera.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.22",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Khezu.png",
+  "nombre": "Khezu",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Khezu.webp",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Su cuello largo y elástico, que se extiende mientras se aferra a una pared o al techo, es una imagen sacada de una pesadilla. Asegúrate de no dejarte abrumar por su horrible apariencia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern sin coraza ni escamas, con una piel pálida y translúcida que muestra las venas de su cuerpo. Tiene un cuerpo robusto y alas pequeñas debido a que vuela poco. Su cabeza es pequeña y carente de ojos, con unas fauces circulares llenas de dientes. Sus patas traseras se asemejan a las de una rana y su cola toma forma de ventosa cuando realiza descargas eléctricas.            "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un monstruo con gran ventaja en cuevas, donde puede moverse por paredes y techos para atacar por sorpresa. Gracias a sus poderosas patas traseras puede saltar sobre sus presas a gran distancia, y con su elástico cuello puede extender su cabeza como si fuera de goma. Su habilidad más peligrosa es la de generar descargas eléctricas a su alrededor, también puede lanzar proyectiles eléctricos a distancia que paralizan a los cazadores."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±436,6 cm",
+    "±1.225,5 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nElemento\n   Trueno\n\nEnvergadura\n   ±436,6 cm \n   ±1.225,5 cm\n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en cuevas frías de numerosos entornos, especialmente pantanos y zonas frías.    ",
+   "iconos": [
+    "cave",
+    "creature"
+   ]
+  },
+  "comportamiento": "Debido a su comportamiento troglodita, su visión se ha degradado hasta el punto de perder los ojos, lo que compensa con un agudo sentido del olfato. Únicamente sale al exterior en busca de comida y para depositar sus larvas en cadáveres, puesto que se reproduce de manera asexual. . Debido a sus capacidades eléctricas, prefiere habitar en zonas donde haya cursos de agua.        ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 129.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 137.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     249.08
+    ],
+    [
+     70.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.23",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Monoblos.png",
+  "nombre": "Monoblos",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Monoblos.webp",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un wyvern con un solo cuerno que habita en los desiertos y puede enterrarse en la arena. El cuerno hace sus cargas letales, y aunque carece de ataques de aliento, su rugido es capaz de destrozar el tímpano humano.                 ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son grandes wyverns con una textura marrón y dura como una roca en su caparazón, y se parecen mucho a los Diablos. Tiene una boca con pico, un cuerno nasal largo en espiral y puntiagudo, que le da un aspecto de taladro, y un gran volante en la parte posterior de su cabeza que al enfurecerse adquiere varias marcas rojas. Además, está adornado con púas de varios tamaños y tienen un par de pequeños ojos amarillos con pupilas con ranuras verticales. Su espalda también presenta un caparazón en forma de volante. Y tiene una maza en la cola con 4 púas a los lados y otra al final."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Utiliza ataques. como coletazos y cargas, posee un rugido fortísimo y puede utilizar su cuerno para dar golpes rápidos e intentar cornear al cazador. También puede viajar bajo la arena para embestir desde abajo a presas incautas, siendo vulnerable a sonidos fuertes cuando está bajo tierra.           "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.849,6cm",
+    "±2.918,8 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nEnvergadura\n   ±1.849,6cm \n   ±2.918,8 cm\n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en los desiertos, donde se alimenta de cactus.              ",
+   "iconos": [
+    "canyon1",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan a los Cazadores al verlos. Cuando se enfurecen, su corona se inflama con vetas rojas. Se enfadan con facilidad, se mueven más rápido y golpean con más fuerza mientras están enfurecidos.   ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 128.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 40.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 185.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     249.08
+    ],
+    [
+     70.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.24",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Plesioth.png",
+  "nombre": "Plesioth",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Plesioth.webp",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Terribles wyverns llamados \"Reyes de los Cielos\". Junto con los Rathians , conquistan amplios territorios alrededor de sus nidos. Los Rathalos descienden sobre los invasores desde el cielo, atacando con garras venenosas y aliento de fuego.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son monstruos bípedos con una estructura corporal similar a la de un wyvern. Tienen patas palmeadas y una cola similar a un remo, y están cubiertos de escamas brillantes, similares a las de un pez. Su boca está llena de dientes similares a los de un tiburón, y sus ojos brillan con un amarillo intenso. Su cabeza y espalda presentan grandes aletas que pueden plegarse y desplegarse a voluntad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pueden disparar chorros de agua a alta presión contra sus enemigos y usar su enorme tamaño y peso para aplastarlos y golpearlos. Son muy hábiles nadando y son ágiles y letales en el agua. En tierra  principalmente usa coletazos y su temible golpe de cadera o \"hipcheck\" para golpear a los cazadores, también puede embestir deslizándose por el suelo como un pez.                   "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1991.11 cm",
+    "±3.877,9 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern nadador\n\nElemento\n   Agua\n\nEnvergadura\n   ±1991.11 cm \n   ±3.877,9 cm  \n\nDebilidades\n   Fuego\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentran comúnmente en grandes cuerpos de agua en una amplia variedad de entornos, como junglas, bosques, lagos y mares.            ",
+   "iconos": [
+    "wave",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un monstruo acuático que puede vivir tanto en agua dulce como salada, se le ha llegado a ver en los acuíferos de zonas desérticas y remontando cascadas. Suele acechar a sus presas desde la orilla, saltando sobre ellas y arrastrándolas al fondo para ahogarlas.Ocasionalmente se les puede ver en tierra.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     46.0,
+     255.08
+    ],
+    [
+     61.0,
+     255.08
+    ],
+    [
+     75.0,
+     255.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.25",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathian.png",
+  "nombre": "Rathian",
+  "icono": "Monster Hunter/Monstruos/mhw-rathian_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Sus poderosas patas traseras y su cola venenosa le facilitan la caza a nivel de suelo, lo que le ha ganado el apodo de \"reina de la tierra\".",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Su piel es de un verde apagado, su mandíbula inferior presenta una larga y prominente punta y sus alas tienen unos caracterñisticos patrones en forma de ojos. La parte superior de la espalda y las puntas de las alas están cubiertas de un pelaje musgoso. En su cola con forma de maza, observamos la presencia de agujas afiladas y altamente venenosas, que puede usar para envenenar a sus enemigos al contacto."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca principalmente con embestidas y coletazos. En tierra puede lanzar hasta tres bolas de fuego seguidas o crear una gran explosión de fuego pudiendo así  ncendiar una franja de tierra frente a ella. Su ataque más característico consiste en dar una mortal para golpear con su cola venenosa, pudiendo hacerlo tanto en tierra como en el aire. Mientras vuela puede hacer un ataque de barrido o golpear con sus garras."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.151,9 cm",
+    "±2.303,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.151,9 cm \n   ±2.303,8 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado Rathian en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán.             ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "As muy territorial y prefiere patrullar desde tierra mientras su pareja, Rathalos, lo hace desde el aire. Se vuelve muy agresiva ante posibles amenazas, especialmente cuando está cerca de su nido y sus crías. Rathian y Rathalos siempre persiguen a los cazadores que llevan sus huevos.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 27.23,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     246.08
+    ],
+    [
+     55.0,
+     246.08
+    ],
+    [
+     68.0,
+     246.08
+    ],
+    [
+     81.0,
+     246.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.26",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Velocidrome.png",
+  "nombre": "Velocidrome",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Velocidrome.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos alfa que lideran las manadas de Velociprey. Más grandes que sus hermanos y con crestas más prominentes. El Velocidrome usa sus fuertes patas traseras para saltar sobre la presa, atrapándolas con sus garras mientras pide refuerzos.       ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es casi idéntico a los Velociprey, pero de mayor tamaño y con una cresta mayor. Su gran cresta roja curvada hacia atrás indica su estatus de líder y también posee una gran garra rojiza tanto en las patas delanteras como en las traseras. Tiene grandes ojos con pupilas verticales y un hocico amarillo parecido a un pico, el cual está armado de dientes afilados.                       "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Debido a su habitual debilidad física, los Velocidrome se ven obligados a agruparse en manadas mientras cazan. Se vale de su agilidad y velocidad para atacar, sus ataques consisten básicamente en saltos y mordiscos. En ocasiones también llamará a sus compañeros para que ataquen, aunque raras veces supondrá una amenaza.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±590,7 cm",
+    "±1.736,4 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±590,7 cm\n   ±1.736,4 cm \n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en zonas boscosas donde lidera los grupos de Velociprey.          ",
+   "iconos": [
+    "thicket",
+    "lakeRound",
+    "creature"
+   ]
+  },
+  "comportamiento": "Actúa como líder del Velociprey, asumiendo la responsabilidad de la manada. A veces, los Velocidromes prefieren dos líderes en la manada porque esto aumenta la fuerza de caza de la manada y pueden dividirse en dos grupos para cazar. Es un monstruo inteligente ya que idea tácticas para emboscar a sus presas.         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 24.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     243.08
+    ],
+    [
+     61.0,
+     243.08
+    ],
+    [
+     75.0,
+     243.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.27",
+  "titulo_png": "Monster Hunter/Frames/Titulo_YianKutKu.png",
+  "nombre": "YianKutKu",
+  "icono": "Monster Hunter/Monstruos/PNG - MHWilds-Monster-Icons-by_AthemWulf/FLAT PNG/Yian-Kut-Ku.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Wyvern ave con un pico imponente, orejas enormes y un apetito voraz por los insectos. Son asustadizos, pero no rehúyen ninguna pelea.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Posee la estructura de un wyvern típico, con un cuerpo más bien delgado. Sus escamas son de color rosa y sus orejas, pico y las membranas de sus alas son amarillentas. Posee una cola larga y fina con una pequeña púa en la punta, unas patas fuertes con notables garras y un enorme pico macizo. Su parte más destacable son sus orejas extensibles como  abanicos. Son pequeños y relativamente ligeros, lo que los hace rápidos y ágiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es capaz de moverse a gran velocidad gracias a su peso ligero y pequeña estatura. Ataca escupiendo bolas de fuego o propinando fuertes picotazos con su enorme pico. También puede dar coletazos o cargar contra sus enemigos. Sus orejas le otorgan un oído muy sensible para detectar a sus presas, pero también lo vuelven un punto débil."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±449,3 cm",
+    "±1.233,23 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nElemento\n   Fuego\n\nEnvergadura\n   ±449,3 cm \n   ±1.233,23 cm  \n\nDebilidades\n   Agua\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Los Yian Kut-Ku son a menudo encontrados en selvas y zonas templadas, pero se han llegado a ver en pantanos y volcanes.            ",
+   "iconos": [
+    "travelRedondo",
+    "forest",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un monstruo migratorio, pudiendo volar grandes distancias, y suele anidar en zonas boscosas o en islas. Es bastante débil y suele evitar cualquier enfrentamiento, pero no por ello debe ser subestimado. Tienden a parecer más grandes de lo que son, extendiendo las alas, ensanchando las orejas y graznando con fuerza. Generalmente son insectívoros, y su dieta principal se basa en neopterones.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 26.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     250.08
+    ],
+    [
+     55.0,
+     250.08
+    ],
+    [
+     68.0,
+     250.08
+    ],
+    [
+     81.0,
+     250.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.28",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Fatalis.png",
+  "nombre": "Fatalis",
+  "icono": "Monster Hunter/Monstruos/mhwi-fatalis_icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Su nombre es Fatalis\nel wyvern del destino\nSu nombre es Fatalis\nel wyvern de la destrucción\nPedid ayuda\nSalvad la vida\nY no olvidéis vuestras plegarias en la huida",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Fatalis posee la apariencia de un dragón europeo típico, con cuatro patas y dos grandes alas como las de un murciélago. Está cubierto de escamas negras con cierto lustre morado. Sobre su cabeza crecen dos grandes cuernos y una hilera de espinas recorre su lomo hasta la punta de la cola. Posee una cola larga y se desplaza tanto reptando como a dos patas. Sus ojos son amarillos y tiene una larga lengua roja.                "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A pesar de su complexión algo delgada, Fatalis exhibe una fuerza física y resistencia extremas, usando su cola en forma de látigo, sus poderosas mandíbulas y extremidades, abatir a sus atacantes. Fatalis posee extraordinarias habilidades de autorrecuperación. Su arma principal reside en su aliento llameante, que usa para producir una corriente de fuego o explosiones. El despertar de Fatalis también tiende a estar vinculado con una serie de desastres naturales inexplicables.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.137,17 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Fuego\n   Dragón\n\nEnvergadura\n   ±4.137,17 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El Fatalis habita en las ruinas del Castillo Skrad (anteriormente conocido como Castillo Schrade), la fortaleza de un antiguo reino que se dice destruyó en una noche.           ",
+   "iconos": [
+    "castle"
+   ]
+  },
+  "comportamiento": "Es una criatura rodeada de misterio, y considerada por muchos una leyenda. Es considerado por muchos como el monstruo más poderoso de todos. Es extremadamente hostil a todas las criaturas vivientes. Muestra inteligencia e incluso cierta forma de sadismo en algunos de sus encuentros con cazadores humanos, como su tendencia a derretir a los cazadores y sus equipos contra su piel para fortalecerse.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 44.5,
+    "y": 98.0,
+    "w": 98.0,
+    "h": 39.0,
+    "align": "1",
+    "pt": "11"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "11"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "11"
+   },
+   "seccion_titulo": [
+    {
+     "x": 44.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 44.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 143.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": "11"
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "11"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     62.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.29",
+  "titulo_png": "Monster Hunter/Frames/Titulo_LaoShanLung.png",
+  "nombre": "LaoShanLung",
+  "icono": "Monster Hunter/Monstruos/MHFU-Icono_Lao-Shan_Lung.webp",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un dragón gigante que rara vez es visto. En ocasiones vaga cerca de zonas pobladas, y el daño que ocasiona es comparable al de un desastre natural. Sus hábitos son un misterio, y no se sabe la razón de sus desplazamientos. El Gremio ha construido barricadas defensivas allá donde aparecen, pero sin mucho efecto.                     ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene un cuerpo corpulento de color rojo cobrizo con el vientre color crema. Presenta numerosas púas de color gris oscuro en el cuello, la espalda y la cola. Sus extremidades son comparativamente pequeñas, con manos y pies de color gris oscuro. Su cabeza presenta ocho cuernos grandes curvados hacia atrás y un cuerno más pequeño en la parte delantera, que apunta hacia arriba y se curva ligeramente hacia atrás. Su boca tiene dientes pequeños con varios dientes más grandes en el exterior.                                        "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Depende únicamente de su inmensa corpulencia y fuerza. Puede destrozar enormes fortalezas y arrasar aldeas y pueblos sin pensarlo dos veces. Su rugido y poderosas pisadas suponen un peligro por sí solos, puediendo así causar desprendimientos de rocas gigantes. Sus pisadas provocan una fuerte presión de viento que empujará a los cazadores que se encuentren demasiado cerca. A pesar de que no es agresivo, es un monstruo muy resistente.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±6.960 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Dragón\n\nEnvergadura\n   ±6.960 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Puede sobrevivir en muchos entornos, pero prefiere montañas y zonas volcánicas debido a la gran cantidad de minerales que allí hay.         ",
+   "iconos": [
+    "volcano",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es extremadamente dócil incluso al enfrentarse a múltiples enemigos. Parece no importarle mucho a los cazadores, ya que los ignora principalmente durante su camino. Aun así, se esforzará al máximo para destruir las fortaleza que se encuentren en su camino en lugar de simplemente huir.                ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 102.0,
+    "w": 89.0,
+    "h": 39.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "11"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 135.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 143.0,
+     "w": 98.0,
+     "h": 31.0,
+     "align": "4",
+     "pt": "11"
+    },
+    {
+     "x": 41.5,
+     "y": 183.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "11"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     249.08
+    ],
+    [
+     72.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.30",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kirin.png",
+  "nombre": "Kirin",
+  "icono": "Monster Hunter/Monstruos/mhw-kirin_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Dragones ancianos tan difíciles de encontrar que poco se conoce de su ecología, aunque todo el mundo sabe el gran valor de las partes del Kirin. Se dicen que son uno con el rayo, y que sus cuerpos se visten de electricidad pura al provocarlos.          ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es parecido a un unicornio, tiene apariencia de caballo y un gran cuerno en espiral en la cabeza que resplandece levemente, también posee una melena. Su piel es escamosa, de color azul claro con rayas oscuras, y posee un denso pelaje que parece siempre erizado por la electricidad, especialmente en la cola, el pecho y la crin. Sus patas terminan en tres garras en forma de pezuña.                       "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un monstruo particularmente pequeño, y sus movimientos rápidos y ligeros recuerdan a los de un Kelbi. Sin embargo, es un monstruo muy agresivo y con un enorme poder. Su habilidad principal consiste en invocar rayos para atacar en combate, pudiendo lanzar una lluvia de rayos a su alrededor o en frente suyo. También puede dar coces con sus fuertes patas traseras o cargar con su cuerno.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±371,4 cm",
+    "±989,64 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Dragón anciano\n\nElemento\n   Trueno\n\nEnvergadura\n   ±371,4 cm\n   ±989,64 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Kirin.webp",
+  "habitat": {
+   "texto": "Es una criatura huidiza sin hábitat fijo, por lo que puede encontrarse en gran variedad de lugares, desde el ardiente volcán hasta las gélidas montañas nevadas.  ",
+   "iconos": [
+    "volcano",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Parece ser relativamente pacífico y pasivo, pero es bastante capaz de lanzar una poderosa descarga de ataques relámpago contra sus enemigos.              ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 30.96,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.31",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosCeleste.png",
+  "nombre": "RathalosCeleste",
+  "icono": "Monster Hunter/Monstruos/mhw-azure_rathalos_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Rathalos con caparazón azul. Posee una movilidad mucho mayor que la de un Rathalos normal, recurriendo a feroces ataques aéreos para atrapar a sus presas sin que se den cuenta.            ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Rathalos, por lo tanto, comparte casi todas sus características. Se diferencia de él por sus escamas azules como el cielo, aunque también posee partes gris oscuro y membranas alares de color verde lima. El aguijón de la punta de su cola es rojo y sus ojos son magenta.                          "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Las fuertes alas del Rathalos Celeste le permiten volar durante mayor tiempo y con mayor eficacia que el Rathalos común, y la presión de aire que crean sus alas es mayor. Puede realizar numerosas maniobras y acrobacias muy hábiles y los golpes que asesta con sus garras son más fuertes y certeros. Puede disparar bolas de fuego desde el aire con gran rapidez y precisión.                  "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.140,6 cm",
+    "±2.248,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.140,6 cm \n   ±2.248,6 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado Rathalos Celeste en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán . Como maestros del vuelo, viajan a lo largo y ancho del planeta en busca de presas.            ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Los Rathalos Celestes son muy agresivos e inteligentes, incluso para los estándares de los Rathalos.\nSon especialmente agresivos durante la temporada de apareamiento, cuando las disputas territoriales son más comunes y la competencia por los mejores terrenos de caza es feroz.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 168.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 176.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     254.08
+    ],
+    [
+     66.0,
+     254.08
+    ],
+    [
+     79.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.32",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosPlateado.png",
+  "nombre": "RathalosPlateado",
+  "icono": "Monster Hunter/Monstruos/mhwi-silver_rathalos_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una rara especie de Rathalos cubierta de brillantes escamas plateadas. Conocida como el Wyvern de Fuego Plateado o como el Sol Plateado, inspirado en su majestuosa apariencia. Estos wyverns son conocidos por su aliento feroz y sus garras aún más feroces.      ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Rathalos, por lo tanto, comparte casi todas sus características. Esta especie rara presenta un caparazón plateado brillante de la cabeza a la cola con marcas negras a lo largo de la columna vertebral, sus ojos son rojos y sus alas brillan como el sol al volar. Es notablemente un poco más grande que el Rathalos promedio . Tras activar su estado \"Incandescente\", su cabeza, pecho y la zona entre el cuello y las alas se iluminan con llamas azules.            "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Frecuentemente bombardea a los cazadores con sus triples bolas de fuego y ataques aéreos de garra. En el suelo, suele usar más latigazos de cola que mordiscos y carga con menos frecuencia. Rathalos Plateado también parece entrar en estado de furia con más frecuencia que las demás espécies de Rathalos. Puede entrar en estado \"Incandescente\", donde sus ataques se vuelven aún más agresivos.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.140,6 cm",
+    "±2.248,6 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.140,6 cm \n   ±2.248,6 cm  \n\nDebilidades\n   Agua\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Los Rathalos Plateados puede encontrarse junto con las Rathians Doradas en torres antiguas. Se han avistado en diversos entornos, desde bosques y colinas templados hasta en volcanes.         ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "El Rathalos Plateado es mucho más peligroso que la especie común. Prefiere los ataques aéreos a los terrestres. Se trata de una variante muy poco común que pocos cazadores han logrado ver y mucho menos cazar.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 130.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 173.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 34.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 181.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     46.0,
+     254.08
+    ],
+    [
+     61.0,
+     254.08
+    ],
+    [
+     75.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.33",
+  "titulo_png": "Monster Hunter/Frames/Titulo_DiablosNegra.png",
+  "nombre": "DiablosNegra",
+  "icono": "Monster Hunter/Monstruos/mhw-black_diablos_icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Estos diablos de caparazón negro son en realidad hembras en celo. El color indica su agresividad y una mayor hostilidad hacia otras criaturas de su hábitat.                   ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Físicamente igual al Diablos normal, las Diablos Negras son simplemente hembras Diablos en celo. Su caparazón se vuelve negro durante la época de apareamiento para advertir a otros monstruos de su mayor agresividad y hostilidad. No es posible que un Diablos Negro sea macho. También poseen unos cuernos de un tono grisáceo.         "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Las Diablos Negras se comportan como un Diablos normal al luchar. Su agresividad se evidencia en los combates, con un aumento significativo de la velocidad y una fuerza mayor. Además posee mayor habilidad al excavar y se catapulta más frecuentemente desde el subsuelo.                    "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.865,66 cm",
+    "±2.930,3 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Dragón",
+    "Partes Rompibles"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nEnvergadura\n   ±1.865,66 cm \n   ±2.930,3 cm\n\nDebilidades\n   Agua\n   Hielo\n   Dragón\n\nPartes Rompibles"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Diablos.webp",
+  "habitat": {
+   "texto": "Se encuentran comúnmente en entornos desérticos secos y áridos. La tierra blanda y suelta permite excavar, y los cactus ricos en agua les proporcionan nutrición e hidratación.    ",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Extremadamente agresivos, los Diablos son considerados una de las criaturas más hostiles del desierto. Usando la arena como refugio, pueden lanzar emboscadas devastadoras contra los intrusos que se acercan a su territorio. Su color más oscuro sirve para alertar a otros monstruos de que está en celo, ya que se vuelve muy agresiva durante este periodo.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 133.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 172.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 141.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 180.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.34",
+  "titulo_png": "Monster Hunter/Frames/Titulo_GraviosNegro.png",
+  "nombre": "GraviosNegro",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Gravios_Negro.webp",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Gravios que posee un caparazón negro y resistente. El calor que emana de su cuerpo es mucho mayor que el de los Gravios comunes, y se cree que esta es la razón de su coloración más oscura. Son capaces de liberar potentes ráfagas de calor.             ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Aunque se considera una subespecie, el Gravios Negro es en realidad un Gravios común cuyo caparazón ha sufrido una alteración química debido a una temperatura corporal anormalmente alta. Es más grande y pesado que el Gravios común y está cubierto de una piel negra con espinas rojas.                  "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Utiliza con mayor frecuencia ataques térmicos debido a su alta temperatura interna. Su rayo térmico es mucho más potente que el del Gravios común, y casi siempre libera gas ardiente después de lanzar sus rayos térmicos. No obstante, también puede lanzar de vez en cuando gas somnífero, aunque muy rara vez. Aparte de ataques de fuego, tiene los mismos ataques físicos que el Gravios normal.                "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern rocoso",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.946,3 cm",
+    "±3.065,9 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern rocoso\n\nEnvergadura\n   ±1.946,3 cm \n   ±3.065,9 cm\n\nDebilidades\n   Agua"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra en volcanes y pantanos. Resiste fácilmente el calor de la lava fundida y la atraviesa a voluntad. Se nutre de rocas y minerales.   ",
+   "iconos": [
+    "forest",
+    "volcano"
+   ]
+  },
+  "comportamiento": "El Gravios Negro se trata de un individuo que sufrió severas quemaduras por lava cuando era un Basarios, lo que ha causado que su coraza tenga es color negro carbón y que su temperatura interna sea tan alta. Es mucho más agresivo que su contraparte gris, el Gravios Negro atacará al ser visto. Es más común que expulse gas explosivo que gas somnífero.             ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 105.0,
+    "w": 89.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.42,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 36.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     251.08
+    ],
+    [
+     70.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.35",
+  "titulo_png": "Monster Hunter/Frames/Titulo_YianKutKuAzul.png",
+  "nombre": "YianKutKuAzul",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Yian_Kut-Ku_Azul.webp",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Yian Kut-Ku. Su coloración azul y su destreza física los distinguen de sus parientes rosados. A diferencia de sus cobardes primos, se vuelven cada vez más peligrosos cuando se enfadan, y no deben subestimarse.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Aunque suelen ser más pequeños que sus contrapartes rosadas, son más fuertes y agresivos. Físicamente es igual a su pariente Yian Kut-Ku, posee un característico caparazón azul, algunas marcas azules en el pico y tonos verdosos en las orejas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Utiliza los mismos ataques que su primo rosado, no obstante, cuando se enfurece se vuelve mucho más fuerte y rápido. Puede disparar proyectiles llameantes desde su boca y es capaz de moverse y atacar a gran velocidad. Su punto más débil son sus alas con elemento agua.                           "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±449,3 cm",
+    "±1.195,7 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nElemento\n   Fuego\n\nEnvergadura\n   ±449,3 cm \n   ±1.195,7 cm  \n\nDebilidades\n   Agua\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Son a menudo encontrados en selvas y zonas templadas, pero se han llegado a ver en pantanos y volcanes.            ",
+   "iconos": [
+    "travelRedondo",
+    "forest",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Son criaturas muy cautelosas y precavidas que se asustan fácilmente ante ruidos fuertes y repentinos. Aún siendo un monstruo bastante tímido, su verdadera fuerza se muestra cuando se enfurece.              ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 108.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 26.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 170.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 144.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 178.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     250.08
+    ],
+    [
+     55.0,
+     250.08
+    ],
+    [
+     68.0,
+     250.08
+    ],
+    [
+     81.0,
+     250.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.36",
+  "titulo_png": "Monster Hunter/Frames/Titulo_PlesiothVerde.png",
+  "nombre": "PlesiothVerde",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Plesioth_Verde.webp",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Subespecie de Plesioth de escamas verde esmeralda. Aunque son acuáticos, también se manejan bien en tierra. Cuando se enfurecen, salen a la superficie y lo arrasan todo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene una estructura corporal idéntica a la del Plesioth común. Sin embargo, se diferencia de su por sus brillantes escamas de color esmeralda y el tono rosáceo oscuro de sus aletas.               \n"
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son similares al Plesioth común en comportamiento y ataques, pero son más feroces y con mayor resistencia que su pariente. Se ven en el agua con menor frecuencia, por lo que sus piernas son más fuertes. Es capaz de manejar su saco de agua con mayor destreza y precisión que el Plesioth común. Cuando están débiles, las aletas de su cabeza y espalda bajan.                   "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.125.3 cm",
+    "±3.877,9 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern nadador\n\nElemento\n   Agua\n\nEnvergadura\n   ±2.125.3 cm \n   ±3.877,9 cm  \n\nDebilidades\n   Fuego\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A esta subespecie se la ha visto en  desiertos, junglas y bosques inundados.           ",
+   "iconos": [
+    "wave",
+    "desertRound",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Está más adaptado para vivir en zonas cercanas a la costa, en aguas con gran cantidad de algas y plantas acuáticas, por ello posee la coloración verde y puede verse más en tierra que el Plesioth normal. Es un wyvern muy agresivo y posee una asombrosa habilidad para determinar si hay varios cazadores en una zona. Esta subespecie es conocida por viajar a tierra para atacar a sus oponentes y cazar.   ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 109.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 21.19,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 167.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 146.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     39.0,
+     243.08
+    ],
+    [
+     52.0,
+     243.08
+    ],
+    [
+     66.0,
+     243.08
+    ],
+    [
+     79.0,
+     243.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.37",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathianRosado.png",
+  "nombre": "RathianRosado",
+  "icono": "Monster Hunter/Monstruos/mhw-pink_rathian_icon2.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una variante de Rathian cuyo caparazón está teñido de un intenso tono cereza. Blandiendo su cola venenosa con mayor delicadeza que una Rathian común, caza debilitando a sus presas antes de rematarlas.                 ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Rathian, por lo tanto, comparte casi todas sus características. Se diferencia de la Rathian común por sus escamas de color rosa brillante, sus cuernos y púas son de color marrón rosáceo y sus ojos son celestes.  Posee un cuerpo más blindado y mayor poder de ataque que su pariente verde.            "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques son más fuertes y rápidos que los de una Rathian común. Gracias a que sus placas óseas son más resistentes aguanta mejor la lucha, también posee más habilidad con su cola, pudiendo realizar numerosas acrobacias para golpear a sus presas y enemigos para así envenenarlos. También puede lanzar poderosas bolas de fuego o crear explosiones al morder y es más veloz al atacar y embestir."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.151,9 cm",
+    "±2.303,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.151,9 cm \n   ±2.303,8 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán.             ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es muy territorial y prefiere patrullar desde tierra mientras su pareja, Rathalos, lo hace desde el aire. Se vuelve muy agresiva ante posibles amenazas, especialmente cuando está cerca de su nido y sus crías. Rathian y Rathalos siempre persiguen a los cazadores que llevan sus huevos. Suele encontrarse con su contraparte los Rathalos Celeste.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 27.23,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     246.08
+    ],
+    [
+     55.0,
+     246.08
+    ],
+    [
+     68.0,
+     246.08
+    ],
+    [
+     81.0,
+     246.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.38",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathianDorado.png",
+  "nombre": "RathianDorado",
+  "icono": "Monster Hunter/Monstruos/mhwi-gold_rathian_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una rara especie de Rathian cubierta de brillantes escamas doradas. Conocida como la Wyvern de Fuego Dorado, o también la Luna Dorada, inspirada en su apariencia divina. Estas Wyverns son famosas por sus fuertes escamas y ataques con colas reforzadas, lo que les otorga una excepcional capacidad de combate. En combate, sus ataques se intensifican aún más cuando están en estado incandescente.                  ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Conserva las características típicas de la especie. Posee unas escamas doradas que brillan de manera espectacular y son excepcionalmente resistentes. Es notablemente un poco más grande que la Rathian promedio. Tras activar su estado \"Incandescente\", su cabeza, pecho y la zona entre el cuello y las alas se cubren de llamas azules. Rara vez vuela por un tiempo prolongado, pero cuando lo hace el brillo de sus alas recuerda al sol.           "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "La Rathian Dorada es más débil al elemento trueno y, como todas las Rathians, es capaz de infligir veneno y disparar bolas de fuego. Es capaz de manejar su saco de llamas con mayor control y ferocidad que la especie común. Puede entrar en estado \"Incandescente\", donde sus ataques se vuelven aún más agresivos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.151,9 cm",
+    "±2.303,8 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.151,9 cm \n   ±2.303,8 cm  \n\nDebilidades\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Las Rathians Doradas puede encontrarse junto con los Rathalos Plateados en torres antiguas. Se han avistado en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán.             ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "tower",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "La Rathian dorada debe ser muy agresiva para sobrevivir, lo que explica su mayor agresividad en comparación con las especies y subespecies comunes. Suele aparecer junto con el Rathalos Plateado, con el que anida.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 43.5,
+    "y": 105.0,
+    "w": 97.0,
+    "h": 37.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.25,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 148.0,
+     "w": 98.0,
+     "h": 35.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 187.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     254.08
+    ],
+    [
+     55.0,
+     254.08
+    ],
+    [
+     68.5,
+     254.08
+    ],
+    [
+     81.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.39",
+  "titulo_png": "Monster Hunter/Frames/Titulo_GypcerosMorado.png",
+  "nombre": "GypcerosMorado",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Gypceros_Morado.webp",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Una variante de Gypceros que se distingue por su singular piel morada. Son extremadamente resistentes al veneno y pueden escupir abundante saliva altamente venenosa.           ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Los Gypceros Morado tienen colores más llamativos y brillantes que indican su mayor toxicidad. Su piel es de color morado intenso con marcas verde brillante, su cola es verdosa y las membranas de sus alas y cristal de la cabeza son rojizos. Se dice que su veneno es tan mortal que incluso su respiración puede llegar a ser fatal."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Debido a su mayor resistencia, son más propensos a fingir la muerte. Sin embargo, también poseen mayores habilidades y ataques más potentes. Los Gypceros Morados destacan por su veneno más tóxico y su cola con una mayor elasticidad, es capaz de dar varios coletazos elásticos seguidos, también puede realizar su destello de forma instantánea tras dar picotazos.                  "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±912,3 cm",
+    "±1.348,2 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±912,3 cm \n   ±1.348,2 cm\n\nDebilidades\n   Fuego\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es conocido por vivir en zonas donde abunden hongos, como pantanos, bosques y junglas.",
+   "iconos": [
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un monstruo bastante tímido, pero luchará fieramente si es provocado. Su variante sigue siendo bastante inteligente y astuto, como lo demuestra su predisposición a fingir su muerte para atraer al enemigo y lanzar un ataque sorpresa. Usa su ataque destellante con más frecuencia en la batalla y encadena otros ataques directamente en él.             ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 29.42,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 131.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 167.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 36.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     251.08
+    ],
+    [
+     71.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.40",
+  "titulo_png": "Monster Hunter/Frames/Titulo_KhezuRojo.png",
+  "nombre": "KhezuRojo",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Khezu_Rojo.webp",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Khezu con cuerpo rojo. Su poder eléctrico es mucho mayor que el de los Khezu normales, lo que les otorga una mayor variedad de ataques para incapacitar y atrapar a sus presas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Conserva las características típicas de la especie. Está cubierto de una piel grasosa de color rojo sangre. Tiene mayor control sobre su cuello extensible que la especie común y posee un saco de truenos más potente.                   "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Posee una mayor elasticidad, pudiendo atacar estirando su cuello mientras camina. También posee ataques eléctricos más potentes y variados gracias a sus órganos eléctricos superdesarrollados. Es capaz de andar con un aura eléctrica o lanzar proyectiles eléctricos que explotan al segundo. Curiosamente, esta subespecie es inmune al Fuego y débil al Agua, a diferencia de su pariente.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±436,6 cm",
+    "±1.205,0 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nElemento\n   Trueno\n\nEnvergadura\n   ±436,6 cm \n   ±1.205,0 cm\n\nDebilidades\n   Agua"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en cuevas frías de numerosos entornos, especialmente pantanos y zonas frías.    ",
+   "iconos": [
+    "cave",
+    "creature"
+   ]
+  },
+  "comportamiento": "Se comporta de forma muy similar a un Khezu común; Debido a su comportamiento troglodita, su visión se ha degradado hasta el punto de perder los ojos, lo que compensa con un agudo sentido del olfato.  Acecha a sus presas desde el techo atrapándolas desprevenidas mediante su cuello elástico o sus descargas eléctricas.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 129.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 166.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 137.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     249.08
+    ],
+    [
+     70.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.41",
+  "titulo_png": "Monster Hunter/Frames/Titulo_MonoblosBlanco.png",
+  "nombre": "MonoblosBlanco",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Monoblos_Blanco.webp",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una subespecie blanca de Monoblos, revestida de un resistente caparazón exterior. Tienen un temperamento más feroz que los Monoblos comunes y cazan a sus presas sin descanso. Es extremadamente raro avistarlos.                 ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Presenta un caparazón blanco brillante que cubre la mayor parte de su cuerpo. Por ello, los chorros de sangre que salpican su volante cuando está furioso son mucho más llamativos. Sin embargo, más allá de la coloración, su estructura corporal es idéntica a la de la especie común.                         "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tiene mayor habilidad al cargar, pudiendo controlar rápidamente la dirección y siendo muy veloz, llegando incluso a encadenar varios ataques fatales. Al excavar pasa mayor tiempo bajo tierra, pero sus ataques son más certeros.          "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.849,6cm",
+    "±2.918,8 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n  Wyvern volador\n\nEnvergadura\n   ±1.849,6cm \n   ±2.918,8 cm\n\nDebilidades\n   Trueno\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en los desiertos, donde se alimenta de cactus.              ",
+   "iconos": [
+    "canyon1",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Su concha es más dura que la del Monoblos común y es más agresivo y fuerte, pudiendo llegar a ser una amenaza incluso para cazadores experimentados.  Cuando no está en contacto con un cazador o enemigo territorial, tiende a moverse con frecuencia bajo tierra, lo que puede dificultar su rastreo.                ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 31.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 173.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 40.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 181.08,
+     "w": 98.0,
+     "h": 35.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     249.08
+    ],
+    [
+     70.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.42",
+  "titulo_png": "Monster Hunter/Frames/Titulo_LaoShanLungPalido.png",
+  "nombre": "LaoShanLungPalido",
+  "icono": "Monster Hunter/Monstruos/MHFG-Lao-Shan_Lung_Gris_Icono.webp",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Una subespecie de Lao-Shan Lung. Caracterizado por su caparazón blanco, se ha reportado el avistamiento de este dragón gigante en varias ocasiones. El color de su caparazón cambia según los minerales que absorbe durante su formación. Los ejemplares pálidos absorben minerales más duros que los rojos, y también se les conoce como el Dragón de las Montañas Rocosas.                     ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A pesar de su reputación como subespecie, los Lao-Shan Lung Pálidos son en realidad un Lao-Shan Lung común, expuesto durante muchos años a los escombros volcánicos. Como resultado, su caparazón está muy descolorido, adquiriendo un tono gris azulado apagado. También es más resistente que su variante. Emigra cuando la temperatura es demasiado alta, pasando fortalezas en su camino.               "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conservan la fuerza aplastante de los Lao-Shan Lung; sin embargo, sus cuerpos son mucho más difíciles de penetrar debido a la ceniza y el hollín que los solidifican. No es agrsivo, sin embargo, puede destrozar enormes fortalezas y arrasar aldeas y pueblos sin pensarlo dos veces.                            "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±6.960 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Dragón\n\nEnvergadura\n   ±6.960 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Puede sobrevivir en muchos entornos, pero prefiere montañas y zonas volcánicas debido a la gran cantidad de minerales que allí hay. No tiene un hábitat fijo y generalmente, solo lo ven los cazadores cuando ataca.         ",
+   "iconos": [
+    "volcano",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es extremadamente dócil y solo ataca directamente a las criaturas que interrumpen su alimentación. A menudo ignora a los cazadores, pero destruye cualquier estructura que se interponga en su camino.               ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 102.0,
+    "w": 89.0,
+    "h": 39.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 35.75,
+    "align": "4",
+    "pt": "12"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 139.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 178.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 147.0,
+     "w": 98.0,
+     "h": 35.0,
+     "align": "4",
+     "pt": "12"
+    },
+    {
+     "x": 41.5,
+     "y": 186.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "12"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     260.08
+    ],
+    [
+     72.0,
+     260.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.43",
+  "titulo_png": "Monster Hunter/Frames/Titulo_FatalisCarmesi.png",
+  "nombre": "FatalisCarmesi",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Las leyendas sobre este dragón se remontan a la antigüedad. Muchos son los cazadores que han intentado desafiarlo, pero ninguno de ellos ha sobrevivido. Un monstruo rodeado de misterio.            ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Similar a su hermano negro en fisiología, el Fatalis Carmesí es un Fatalis cuyo caparazón y escamas han adquirido un color rojizo carmesí tras generaciones de exposición al volcán.  La mayor parte de su cuerpo aún es negro, pero estas escamas rojas cubren su pecho, cuello, cola inferior y las puntas de las alas. Su pecho y es más brillante y sus cuernos son asimétricos, estando uno más desarrollado que otro. Sus ojos brillan y son de color naranja.                    "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Caracterizado por ataques a larga distancia, una lluvia de meteoritos y un modo armadura enfurecido. Sus principales ataques incluyen llamaradas explosivas, mordiscos con plaga dragón, explosiones de polvo y meteoros que caen del cielo, requiriendo alta movilidad y ataques a las piernas.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.110,6 cm"
+   ],
+   "debilidades": [
+    "Dragon",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Fuego\n   Dragón\n\nEnvergadura\n   ±4.110,6 cm \n\nDebilidades\n   Dragon\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se esconde en las profundidades del Cinturón Volcánico, donde vive en armonía con el medio ambiente.          ",
+   "iconos": [
+    "volcano"
+   ]
+  },
+  "comportamiento": "Extremadamente agresivo y violento, incluso para los estándares de Fatalis. La furia del Fatalis Carmesí es casi eterna. Su elemento natural, la lava, y su furia extrema van de la mano. Matará a todo lo que se cruce en su camino sin pensárselo dos veces.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 44.5,
+    "y": 107.0,
+    "w": 98.0,
+    "h": 18.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "12"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 127.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 135.0,
+     "w": 98.0,
+     "h": 38.0,
+     "align": "4",
+     "pt": "12"
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "12"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     62.0,
+     246.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.44",
+  "titulo_png": "Monster Hunter/Frames/Titulo_YianGarugaCicatrizado.png",
+  "nombre": "YianGarugaCicatrizado",
+  "icono": "Monster Hunter/Monstruos/MHX-Icono_Yian_Garuga_Ciclope.webp",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "El Yian Garuga Cicatrizado es un curtido veterano de incontables duelos a muerte. Su único ojo arde con el fervor de miles de victorias. Una vez, un famoso cazador dijo: \"¡Es el único colega con mejor ranking de cazador que yo!\". Requiere una licencia de caza.                   ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "En apariencia, el Yian Garuga Cicatrizado es prácticamente idéntico a Yian Garuga común. Es de menor tamaño que uno normal, aunque sus púas son mayores. Como su título indica, le falta un ojo, mientras que el que tiene deja una estela roja como un Nargacuga. Sus garras y cola tienen un tono rojizo por el veneno y sus alas tienen un extraño tono verdoso. Su oreja tiene el borde anaranjado. "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Gracias a su experiencia en combate, esta variante puede lanzar grandes bolas de fuego y producir un veneno mucho más letal que un Yian Garuga común. Por otra parte ataca con mayor frecuencia utilizando sus patas. Su ataque especial consiste en perseguir a un cazador para embestirle con sus patas, seguido de un coletazo mortal venenoso."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.150,74 cm",
+    "±1.482,91 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.150,74 cm \n   ±1.482,91 cm  \n\nDebilidades\n   Agua\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Los Yian Kut-Ku son a menudo encontrados en selvas y zonas templadas, pero se han llegado a ver en pantanos y volcanes.            ",
+   "iconos": [
+    "travelRedondo",
+    "forest",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es una variante extremadamente agresiva y solitaria, caracterizada por tener un solo ojo producto de innumerables batallas. Se distingue por su comportamiento sádico, alta inteligencia, uso de veneno letal y ataques rápidos con patas y cola. Es un monstruo muy agresivo y letal, por lo que solo los cazadores más habilidosos pueden cazarlo.     ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 26.75,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 133.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 172.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 141.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 180.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     42.0,
+     250.08
+    ],
+    [
+     55.0,
+     250.08
+    ],
+    [
+     68.0,
+     250.08
+    ],
+    [
+     81.0,
+     250.08
+    ]
+   ]
+  },
+  "_otros": []
+ }
+]

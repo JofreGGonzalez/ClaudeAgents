@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Gargwa",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gargwa.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Gargwa_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro no voladores con vestigios de alas. Se los ve vagando por las Cumbres Borrascosas, pero también se crían como ganado en Yukumo. Los Gargwa, bastante tímidos, ponen huevos cuando se asustan.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son aves no voladoras de cuerpo rechoncho y alas diminutas, probablemente vestigiales, que recuerdan al extinto dodo. Su pico achatado y los graznidos que emiten los asemejan a los patos, y lucen una extraña cresta en la cabeza. Su plumaje es marrón, con el vientre claro y marcas verde azuladas en las alas y la cola. Son los únicos wyverns pájaro considerados aves verdaderas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Carecen de armas naturales importantes: ante el menor indicio de peligro huyen a un lugar seguro, aunque a veces se defienden embistiendo con el cuerpo o dando picotazos. Si algo los sorprende por la espalda, el susto les hace soltar un huevo o excrementos mientras escapan. Su docilidad y su fuerza los hacen útiles como animales de carga y de tiro."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en estado salvaje en zonas templadas, como las Cumbres Borrascosas y la Estepa Otoñal, donde pastan en la hierba o cerca del agua.",
+   "iconos": [
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Son dóciles y muy tímidos. Pasan el día pastando y buscando insectos. En aldeas como Yukumo y Val Habar se crían como ganado por su carne y sus huevos, y sustituyen a los Aptonoth como animales de tiro; los Felyne los prefieren porque son más pequeños. Aun así, en libertad a veces atacan a los cazadores que se les acercan."
+ }
+]

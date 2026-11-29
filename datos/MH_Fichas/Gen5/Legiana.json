@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Legiana",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Legiana.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Legiana_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El mayor depredador de los Altiplanos Coralinos. Su dieta se basa en los Raphinos, a los que caza con ráfagas de viento helado que emite su cuerpo y que dificultan la huida de sus víctimas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador esbelto y ligero, de tonos beis por debajo y azul marino por encima, con rayas oscuras por todo el cuerpo y marcas en forma de estrella o cruz en las alas. Sus enormes alas, como las de una mariposa o una cometa, terminan en cuatro lóbulos que se superponen al plegarse. En la cabeza tiene unas aletas a modo de antenas unidas al cuello por una membrana; su cola posee tres aletas retráctiles, y sus patas son fuertes, con garras afiladas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Las membranas de su cuerpo le permiten volar a velocidades extremas, con gran precisión, aprovechando las corrientes de aire, y emitir un viento helado que entorpece a sus presas y cubre el suelo de escarcha, causando la plaga de hielo. Atrapa a sus víctimas en pleno vuelo con las garras y sus patas son tan fuertes que puede lanzar lejos a un Paolumu. En tierra muerde y da coletazos; en el aire, embiste con piruetas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.495,78 cm",
+    "±2.124,69 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Reina en las zonas altas de los Altiplanos Coralinos, cuyas corrientes de aire aprovecha para planear, y se cree que migra hasta el Arroyo de Escarcha.",
+   "iconos": [
+    "coral",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es intensamente territorial y ataca a cualquier cosa que se adentre en las cotas altas de los Altiplanos; uno de ellos dejó varada allí a la Tercera Flota. Caza sobre todo Raphinos, que agarra con las garras para morderlos en el aire. Disputa el territorio con el Paolumu, al que suele vencer. Una bandada de Legiana atraída por un canto misterioso desencadenó la expedición al Arroyo de Escarcha."
+ }
+]

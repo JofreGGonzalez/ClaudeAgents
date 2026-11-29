@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Agnaktor",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Agnaktor_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Conocidos como los wyverns de pico de fuego, el Agnaktor utiliza su duro pico y su gran fuerza para excavar la piedra sin esfuerzo; puede incluso cavar por el techo. Su armadura de lava sólida es aún más dura cuando se enfría, siendo casi imposible atravesarla.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán cuadrúpedo de gran tamaño, con un cuerpo alargado parecido al del Lagiacrus. Sus escamas son de un rojo intenso, mientras que las aletas, las garras y el pico son amarillo claro. Destaca su pico en forma de taladro, bordeado de dientes como agujas, la aleta dorsal que recorre su lomo y su cola de pez. Es la forma adulta del Uroktor, del que se distingue por el tamaño y por la capa de lava que se le adhiere al cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus escamas ignífugas y su pico le permiten nadar por la lava y perforar la roca volcánica, desde la que embiste a sus presas; incluso se lanza desde el techo de las cuevas. La lava que lo cubre se enfría y se vuelve negra y durísima, pero se ablanda y enrojece con el calor, el fuego o las explosiones. Ataca con coletazos, mordiscos, golpes de cuerpo y picotazos, y su arma más poderosa es un rayo de fuego que dispara chasqueando el pico."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.416,1 cm",
+    "±3.421,64 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en volcanes, como el Volcán y el Hoyo Volcán, entre pozos de lava y laderas rocosas; nunca se aleja de las zonas con magma, a las que está totalmente adaptado.",
+   "iconos": [
+    "volcano",
+    "volcano2",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es uno de los depredadores dominantes del Volcán, donde rivaliza con el Brachydios. Muy agresivo, desafía a cualquier intruso, ya que de adulto no tiene depredadores naturales; solo otros monstruos que le disputen territorio o alimento suponen una amenaza. Merodea cerca del cráter, donde anida, y comparte territorio con los Uroktor, sus crías, a las que no cuida y puede matar por accidente. Cuando está cansado caza Rhenoplos."
+ }
+]

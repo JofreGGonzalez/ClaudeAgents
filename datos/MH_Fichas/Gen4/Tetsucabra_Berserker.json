@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Tetsucabra Berserker",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Berserk Tetsucabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Berserk_Tetsucabra_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un monstruo anfibio conocido por sus peculiares marcas, que recuerdan a una cara pintada. Estas bestias desentierran y lanzan rocas igual que los Tetsucabra comunes, pero las de esta variedad estallan al impactar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Tetsucabra, por lo tanto, comparte casi todas sus características. Su cuerpo es verde oscuro, con la cola gris, tonos ocres en el vientre y los colmillos marrones. Estos colores se deben al hollín y los gases de las explosiones de las rocas que tritura, que también le tiñen la cara de naranja al rojo vivo y le dan el aspecto de llevar un maquillaje de teatro kabuki. Sus colmillos son más resistentes que los de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca como el Tetsucabra común, pero es mucho más violento y destructivo. Desentierra rocas explosivas que tritura con sus fuertes mandíbulas para provocar explosiones de gran radio. Las rocas que lanza prenden y estallan al cabo de unos segundos, y los grandes pedruscos que levanta ruedan hasta explotar en vez de quedarse en su sitio. Está mejor adaptado que su pariente a las altas temperaturas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.227,8 cm",
+    "±1.556,9 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la Sima Hueca, el Hoyo Volcán y el Vergel Eterno, y prefiere los entornos cálidos y llenos de humo, donde abundan las rocas explosivas.",
+   "iconos": [
+    "cave",
+    "volcano",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es más territorial y peligroso que el Tetsucabra común y se le considera de naturaleza muy agresiva: usa las explosiones como arma contra cualquier intruso que se adentre en su territorio."
+ }
+]

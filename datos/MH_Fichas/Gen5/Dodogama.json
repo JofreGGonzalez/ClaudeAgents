@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Dodogama",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dodogama.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Dodogama_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un monstruo cuya dieta se basa en devorar rocas. Los cristales que engulle se mezclan con su saliva y producen minerales explosivos que escupe contra sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern de colmillos con aspecto de gran lagarto y una constitución parecida a la de su pariente, el Gran Jagras. Sus escamas son azules en la parte delantera y pasan, con rayas, al naranja en las patas traseras y la cola. Tiene patas delanteras gruesas, escamas puntiagudas en el lomo, una barriga prominente y unos ojos redondos y amarillos. Su rasgo más llamativo es una enorme mandíbula inferior donde almacena las rocas que come."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Mezcla las rocas y cristales que devora con su saliva hasta volverlos explosivos; cuando están listos, su mandíbula se pone naranja y los escupe como proyectiles que estallan al caer, incluso en un amplio ataque en área. También embiste con las fauces provocando la plaga explosiva, da coletazos y golpes de cuerpo y rueda de costado. Si se le daña la mandíbula cargada, las rocas pueden estallarle en la boca."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±977,78 cm",
+    "±2.000,00 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita el Lecho de los Ancianos, cuyas rocas y cristales le proporcionan alimento abundante, y también se encuentra en las Tierras Destino.",
+   "iconos": [
+    "volcanic",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es bastante dócil y solo se enfrenta a los cazadores si le atacan o si ya está peleando con otro monstruo grande. Aunque ocupa un escalón bajo en la cadena alimentaria, sus proyectiles le permiten defender su territorio de los depredadores del Lecho de los Ancianos; el Deviljho, en cambio, es capaz de levantarlo con la boca y usarlo como arma."
+ }
+]

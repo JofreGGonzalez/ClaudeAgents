@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Pukei-Pukei Coralino",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pukei-Pukei Coralino.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Coral_Pukei-Pukei_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un wyvern ave que almacena agua en su cuerpo, enriquecida por las plantas que consume. Cuando se siente amenazado, expulsa un potente chorro por la boca o por la cola.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Pukei-Pukei, por lo tanto, comparte casi todas sus características. Se diferencia de él por su coloración: la cara, las patas y las garras de las alas son de un naranja vivo que se vuelve rojo cuando se enfurece, el resto del cuerpo, de plumas amarillas y escamas rosadas, tiene un tono rosado rojizo, y el vientre y la punta de la cola son violetas. Estos colores le sirven de camuflaje entre los vistosos corales de su hábitat."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En lugar de veneno, usa el agua: almacena grandes cantidades en la cola bebiendo de las plantas esponjosas de los Altiplanos Coralinos y la dispara en chorros a alta presión, como una manguera, también por la boca tras comer ciertas plantas; además escupe bolas de agua. Maneja la cola con más eficacia que el Pukei-Pukei común. Es el primer wyvern ave conocido que ataca con agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo vive en los Altiplanos Coralinos y permanece cerca de los corales que forman trampas en el suelo, porque almacenan gran cantidad de agua; también aparece en las Tierras Destino.",
+   "iconos": [
+    "coral"
+   ]
+  },
+  "comportamiento": "Es más agresivo que el Pukei-Pukei común y ataca con más decisión. Se alimenta de las plantas del coral, de las que obtiene el agua que almacena en su cuerpo."
+ }
+]

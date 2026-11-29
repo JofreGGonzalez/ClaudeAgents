@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Astalos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Astalos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Astalos_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "El Astalos, conocido como «wyvern del rayo», se carga de electricidad con un violento movimiento de sus alas, cola y cresta. En ese estado, la membrana de sus alas brilla y desvela la bella y terrible naturaleza del monstruo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador esbelto, cubierto por una coraza de placas afiladas y espinosas de color verde oscuro, con el vientre más claro. Lo caracterizan su gran cuerno en forma de hacha sobre una cabeza pequeña y sus alas translúcidas, como las de una mariposa de alas de cristal. Su larga cola ocupa casi la mitad de su cuerpo y acaba en dos pares de pinzas moradas, como las de una tijereta. Sus ojos son rojos y se vuelven verdes al cargarse."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Unos órganos en forma de cresta en la cabeza, la cola y las alas le permiten generar gran cantidad de electricidad verde al hacerlos vibrar o frotarlos; cada parte que carga gana fuerza y alcance. Usa la cresta como un hacha con una cuchilla de corriente, golpea y se lanza en picado con las garras de sus alas, paraliza con la cola y dispara rayos y descargas que se dividen en columnas. Totalmente cargado, se eleva y cae con una gran explosión eléctrica."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.544,63 cm",
+    "±2.194,07 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en zonas templadas como el Bosque y Colinas, la Estepa Otoñal o la Ciénaga, y se ha visto también en la Jungla, el Pico de las Ruinas y las Ruinas Sagradas.",
+   "iconos": [
+    "lakeRound",
+    "forest",
+    "rain",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es hiperagresivo con los cazadores y con los demás monstruos: ataca con violencia todo lo que ve aunque no lo haya provocado, e incluso busca pelea con otros monstruos sin necesidad de comer ni de defender su territorio, que protege con todo su poder. Su nombre alude a su rivalidad con el Rathalos. Cuando se cansa, se alimenta de cadáveres de Aptonoth."
+ }
+]

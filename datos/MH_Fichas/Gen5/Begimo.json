@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Bégimo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Behemoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Behemoth_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una poderosa bestia llegada de otro mundo, apodada el «Rey de las Bestias». Sus enormes cuernos y su porte musculoso desafían a la naturaleza, y su poder no tiene parangón en el reino animal.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una criatura de otro mundo: un coloso cuadrúpedo de piel morada, casi sin pelo salvo una melena de pelo negro y erizado en el lomo. Su torso y sus patas delanteras son desmesuradamente musculosos, mientras que las traseras lo son menos. Su cabeza, vagamente canina, lleva un par de cuernos afilados y unos penetrantes ojos azules que nunca se cierran. Su gruesa cola termina en largos pelos como púas. Cuando fija a un enemigo, sus ojos y su cuerpo brillan en rojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Además de una fuerza física excepcional, con la que embiste, da zarpazos, cabezazos y agarres que causan sangrado, es uno de los poquísimos seres del mundo de Monster Hunter capaces de usar magia auténtica: invoca tornados, rayos, meteoritos y cometas, hace estallar el suelo y se cura a sí mismo. Su conjuro más temible, el Eclipse Meteoro, abate a cualquiera que no se resguarde tras una roca. Tiende a fijarse en el enemigo que más le hostiga."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±3.423,65 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó al Nuevo Mundo a través de una brecha y cayó como un meteorito en el Lecho de los Ancianos, la única región donde se le ha visto.",
+   "iconos": [
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es increíblemente agresivo e irascible; no se sabe si por su hostilidad natural, por la agitación de haber sido arrastrado de repente al Nuevo Mundo o por ambas cosas. En su llegada se le vio con un Dodogama entre las fauces. En su mundo de origen es una de las criaturas más temibles, por su fuerza, sus conjuros y los ataques que desata al morir."
+ }
+]

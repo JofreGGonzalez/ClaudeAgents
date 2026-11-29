@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Gore Magala Caótico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chaotic Gore Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Chaotic_Gore_Magala_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Gore Magala que han caído en el abismo del caos al negárseles la evolución en Shagaru Magala. Conservan su poder original y el potencial del Shagaru Magala, lo que los vuelve muy inestables. Al atacar no dejan de abrir y cerrar las alas, como si lucharan contra su propia forma.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Pese a su nombre, es un Gore Magala común cuya muda a Shagaru Magala se interrumpió a medio camino. Por eso solo ha mudado parte de la mitad derecha de su cuerpo, y parece una mezcla de ambas formas: medio cuerpo cubierto en parte de escamas doradas, un único cuerno erguido y un solo ojo, que brilla en rojo en el modo frenético y quizá solo funcione entonces. Este estado es muy inestable y, si nada lo remedia, acaba muriendo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todas las habilidades del Gore Magala, pero al estar parcialmente maduro es más fuerte y feroz, y ha adquirido parte del potencial del Shagaru Magala, como unos ataques víricos más potentes y de un color más intenso. Alterna entre la postura de Gore y la de Shagaru y puede entrar en el modo frenético. Es mucho más temerario que la forma adulta."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.584,8 cm",
+    "±2.165,9 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en raras ocasiones, cerca del territorio del Shagaru Magala, sobre todo en el Monte Cielo y el Vergel Eterno, y más recientemente en las Ruinas Sagradas.",
+   "iconos": [
+    "mountain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Los Shagaru Magala usan su virus para impedir la muda de los Gore Magala cercanos y eliminar competidores; los que ya estaban mudando quedan atrapados en este estado. El dolor constante de la muda fallida lo vuelve errático, violento e impredecible, y ataca todo lo que se cruza en su camino, por lo que se le considera aún más peligroso que el Shagaru Magala. Se dice que algunos sobreviven a esta fase y se adaptan."
+ }
+]

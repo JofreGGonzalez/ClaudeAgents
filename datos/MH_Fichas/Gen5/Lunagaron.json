@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Lunagaron",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lunagaron.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Lunagaron_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "El Lunagaron tiene un órgano que enfría el aire que inhala y lo hace circular por su cuerpo para regular su temperatura, lo que le permite recorrer grandes distancias y vivir en hábitats muy diversos. Camina a cuatro patas, pero si apaga ese mecanismo su cuerpo se calienta, sus músculos se hinchan y se yergue sobre dos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern de colmillos con aspecto de lobo o de hombre lobo, de cuerpo esbelto parecido al del Tobi-Kadachi y el Odogaron. Está cubierto de escamas triangulares de color cobalto con bordes blancos y tiene varias crestas a lo largo del lomo. Sus patas delanteras acaban en grandes garras curvas, su cola es musculosa y sus orejas puntiagudas recuerdan a las de un chacal. Al enfurecerse, su cuerpo y sus garras se cubren de púas de hielo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es muy ágil: trepa y salta desde paredes y rocas y encadena mordiscos, zarpazos y acrobacias. Con el aire helado que produce forma una armadura de hielo, que no se derrite ni en climas cálidos, congela sus garras para potenciar sus golpes y lanza un aliento gélido que entorpece a sus presas. Enfurecido revela su «verdadera forma» bípeda, con garras como guadañas heladas y ataques frenéticos; si se le rompe la armadura, vuelve a caer a cuatro patas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.272,8 cm",
+    "±1.739,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su dominio principal son las cuevas heladas del Bastión de Elgado, pero su termorregulación le permite vivir también en zonas templadas como la Jungla o el Templo Olvidado.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "castle",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es un cazador nato, muy agresivo y territorial, que prefiere cazar en las noches de luna llena y se alimenta de monstruos más pequeños, incluso grandes como el Aknosom. Es uno de los Tres Señores de Elgado y compite con otros monstruos peligrosos, como el Zinogre, el Garangolm o el Malzeno, en disputas territoriales."
+ }
+]

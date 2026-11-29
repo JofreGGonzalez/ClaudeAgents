@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Gajau",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gajau.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Gajau_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Nadadores agresivos que defienden su territorio en grupos. Aunque son principalmente acuáticos, se dice que persiguen a su presa en tierra antes de arrastrarse de vuelta al agua. ¡No te acerques demasiado a donde vivan!",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son peces de gran tamaño con aspecto de siluro o pez gato. Su cuerpo es de color ocre o verdoso, con grandes escamas amarillentas en los costados, parecidas a las de los peces gato acorazados, y aletas dorsales naranjas. Tienen una boca muy ancha, capaz de engullir presas grandes, y unos bigotes sensibles con los que detectan las vibraciones del agua."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son de los pocos peces que atacan a los cazadores. Muerden con sus enormes fauces y son capaces de saltar fuera del agua para atrapar a una presa en la orilla; una vez en tierra, regresan lentamente al agua arrastrándose y retorciéndose. Sus bigotes les permiten localizar a sus víctimas incluso en aguas turbias."
+   }
+  ],
+  "ficha": {
+   "clase": "Pez",
+   "clase_icono": "dead-fish",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nadan en aguas claras o turbias de poca profundidad: ríos y lagunas del Bosque Primigenio y del Yermo de Agujas, el Templo Olvidado, el Bosque Inundado y las Grutas de Lava.",
+   "iconos": [
+    "lake",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Son depredadores feroces que viven en grupo y defienden su territorio de cualquier intruso que se acerque al agua. No dudan en salir a tierra para perseguir a una presa. Los cazadores aprovechan su piel, escamas y bigotes para fabricar equipo."
+ }
+]

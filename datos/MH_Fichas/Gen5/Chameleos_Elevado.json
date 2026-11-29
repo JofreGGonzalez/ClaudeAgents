@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Chameleos Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chameleos elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Chameleos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Camaleones que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: su veneno y su físico son superiores, y quien lo pierde de vista acaba sumido en una pesadilla tóxica. En el colmo de su ira entra en su estado elevado y su cuerpo empieza a brillar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Camaleones común, pero con un aspecto notablemente distinto: es casi todo gris y negro, y solo la cabeza, las patas, las alas y la cola conservan un leve tono morado. Como los demás dragones ancianos elevados, su cuerpo está cubierto de heridas pálidas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción de los Qurio y absorber su energía, sus capacidades físicas han aumentado y su veneno se ha vuelto más volátil: lanza nuevos ataques venenosos de mayor alcance y provoca enormes explosiones tóxicas. Es más agresivo con sus ataques físicos, como atrapar e inmovilizar a sus presas con la lengua, y puede volverse invisible mientras ataca."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.249,06 cm",
+    "±2.811,32 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en el Templo Olvidado, el Bosque Inundado, las Fuentes Infernales, la Jungla y el Bastión.",
+   "iconos": [
+    "rain",
+    "thicket",
+    "mountain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Se comporta como el Camaleones común, pero es mucho más feroz tras haber sobrevivido a la infección y haberse apropiado de la energía de los Qurio. Por su enorme poder, su agresividad y su naturaleza anómala se le considera una amenaza grave para el ecosistema y, a la vez, un valioso objeto de estudio, por lo que el Gremio ordena abatirlo de inmediato."
+ }
+]

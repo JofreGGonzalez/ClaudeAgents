@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Omega Planetes",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Omega Planetes.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Omega_Planetes_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una unidad Omega que ha cruzado la grieta interdimensional y ha descendido sobre las Tierras Prohibidas en busca de formas de vida más poderosas y planetas que invadir. Planea estudiar a los monstruos de este mundo para evolucionar y someter todo lo que encuentre a su paso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "No es un ser vivo, sino una máquina: un robot cuadrúpedo con forma de escarabajo, fabricado con un metal oscuro con detalles plateados. En lugar de ojo tiene un visor horizontal de color amarillo anaranjado, y está equipado con propulsores que brillan en blanco al encenderse. Su cuerpo metálico lo hace extraordinariamente resistente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con sus propulsores flota unos instantes o se desplaza a gran velocidad. Dispara misiles, bombas que dejan charcos de fuego y puños cohete, lanza un rayo de energía desde el visor y ráfagas de cañones desde los costados. Fabrica drones, los Omega Micros, que persiguen a sus objetivos, y crea un clon de Nerscylla para su devastador ataque Delta. Ante un rival digno entra en el modo Pantokrator y ataca con furia extrema."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.181,85 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó de otra dimensión a las Tierras Prohibidas y se ha instalado en las cumbres heladas de los Acantilados del Témpano, en el territorio del Jin Dahaad.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es consciente de sí mismo, inteligente y capaz de hablar, aunque no le interesa comunicarse con las que considera formas de vida inferiores. Está programado para buscar rivales fuertes, como el Jin Dahaad, y evolucionar estudiándolos; es el único que se enfrenta a este. Por eso se le considera una gran amenaza para las Tierras Prohibidas, y el Gremio envía cazadores para destruirlo."
+ }
+]

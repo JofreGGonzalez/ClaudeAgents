@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Izuchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Izuchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Izuchi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyvern ave omnívoro con una característica cola en forma de guadaña, que usa para atacar, trepar a los árboles y cortar fruta. La mayoría de los Izuchi forman hordas lideradas por un Gran Izuchi, que elige a los dos mejores luchadores para que le acompañen en sus cacerías.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns ave bípedos con forma de raptor esbelto, inspirados en el kamaitachi, la comadreja con hoces del folclore japonés. Su pelaje es castaño rojizo con líneas amarillo pálido y mechones blancos en la cabeza, el lomo y la cola. Tienen el hocico puntiagudo y la lengua bífida, y su cola termina en una hoja azulada en forma de hoz. Los ejemplares de colores más apagados se cree que son hembras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son ágiles y rodean rápidamente a su presa para atacarla con sus garras delanteras y su cola afilada como una guadaña. Esa misma cola les sirve para trepar a los árboles y cortar la fruta de la que también se alimentan. En combate coordinan sus ataques siguiendo las órdenes de su líder."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven sobre todo en el Templo Olvidado, pero también se encuentran en las Islas Heladas.",
+   "iconos": [
+    "mountain",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son omnívoros agresivos que atacan a los intrusos y son leales a su manada. Viven en hordas guiadas por un Gran Izuchi, que se hace acompañar por los dos mejores luchadores del grupo para cazar y defender el territorio; si uno de ellos cae, el líder llama a otro para sustituirlo."
+ }
+]

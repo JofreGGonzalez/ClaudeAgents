@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Anjanath Fulgúreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Anjanath Fulgúreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Fulgur_Anjanath_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Temido como el «wyvern de fauces de trueno», esta subespecie de Anjanath, extremadamente adaptable, electrifica sus fauces y su membrana dorsal con cada golpe, que se vuelven así aún más poderosos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Anjanath, por lo tanto, comparte casi todas sus características, con el aspecto de un dinosaurio depredador. Se diferencia de él por su pelaje blanco brillante, que lo camufla en la nieve, su piel gris claro y su cabeza de un naranja vivo, con franjas gris oscuro de la cabeza a la cola. Sus «alas» dorsales ocultas son grises por fuera y de un azul violáceo por dentro; al cargarse, se cubren de chispas azules y su cresta nasal y el interior de su boca se iluminan con una luz azul."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como el Anjanath común, derriba a sus rivales con sus poderosas mandíbulas y patas, pero tiene una afinidad única por el trueno: un órgano especial de su cuerpo genera energía eléctrica que combina con su enorme fuerza física. No escupe fuego como su pariente: cuando está cargado, lanza a sus oponentes una mucosa conductora electrificada, y sus fauces y velas dorsales descargan electricidad con cada mordisco."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.481,81 cm",
+    "±2.008,68 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hogar es el Arroyo de Escarcha, cuya nieve le sirve de camuflaje, pero gracias a su gran capacidad de adaptación recorre casi todo el Nuevo Mundo.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "SnowMountainRedondo",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Usa su electricidad para defenderse y para cazar grandes presas, como los Popo. Con su fuerza bruta y su dominio del trueno es capaz de plantar cara a grandes depredadores como el Barioth o el Tigrex, y se impone sobre monstruos como el Tobi-Kadachi Vípero."
+ }
+]

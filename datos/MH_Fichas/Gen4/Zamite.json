@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Zamite",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zamite.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Zamite_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Zamtrios jóvenes que usan sus afilados dientes para perforar la piel de sus presas y consumirlas desde dentro. Rueda sin parar para sacarte a este monstruo de encima lo antes posible. Los Zamite crecen rápidamente tras alimentarse, aunque sea una sola vez.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños anfibios con aspecto de tiburón, de color azul, con patas y cola amarillentas y una característica cabeza en forma de flecha. Su boca, relativamente grande, alberga varias filas de dientes afilados. Presentan dos formas: la larval, pequeña y parecida a un renacuajo, con solo las patas delanteras y una cola alargada, y la desarrollada, que cuadruplica su tamaño y ya tiene patas traseras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "De pequeños se arrastran por el hielo con los brazos delanteros y se impulsan con la cola para deslizarse a gran velocidad. Saltan sobre sus presas, se aferran a ellas como sanguijuelas y les perforan la piel con la cabeza puntiaguda para chuparles los fluidos. Al alimentarse crecen al momento y les salen las patas traseras, lo que los hace más rápidos; también escupen un líquido helado que provoca la plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±373 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en zonas costeras heladas, como el Canal Helado y las Islas Heladas, donde se ha visto también a su forma adulta, el Zamtrios.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave"
+   ]
+  },
+  "comportamiento": "Son la forma juvenil del Zamtrios. Como el entorno en que viven es hostil y la comida escasea, se han adaptado para desarrollarse muy deprisa tras cada comida. Se comportan como los Giggi: atacan con agresividad a cualquier posible fuente de alimento, sea un monstruo o un cazador, y la dejan sin fluidos vitales."
+ }
+]

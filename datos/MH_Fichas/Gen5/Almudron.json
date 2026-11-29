@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Almudron",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Almudron.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Almudron_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El Almudron disfruta revolcándose en el barro hasta que llega el momento de emerger y ahogar a su presa. De su cola mana un líquido dorado que disuelve el suelo y atrapa a sus víctimas en un barrizal para arrastrarlas a las profundidades. ¡Cuidado cuando el barro reluzca!",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme leviatán de postura parecida a la del Mizutsune, inspirado en el dorotabō, un yokai de barro. Una coraza gris parduzca le cubre el lomo y las patas y forma dos crestas sobre el cuello y otras cuatro hasta la cola. Su cabeza, de rasgos casi de mamífero, tiene el hocico corto, ojos rojos y numerosos bigotes. Tiene grandes garras curvas en las patas delanteras y una cola enorme, la mitad de su longitud, rematada en apéndices como plumas o pinceles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cola segrega un fluido dorado que convierte la tierra en lodo; con él levanta olas de barro, muros y montones con los que atrapa o bloquea a sus presas, y el lodo dorado debilita a quien queda atrapado en él. Se mantiene medio enterrado y emerge de golpe a gran altura, se cubre de barro para protegerse y, enfurecido, forma con la cola una gran bola de lodo que usa como martillo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.425,04 cm",
+    "±3.368,12 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive normalmente en zonas fangosas de lo profundo de las montañas; se le ha visto en el Templo Olvidado, el Bosque Inundado, los Llanos Arenosos y la Fortaleza.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "forest"
+   ]
+  },
+  "comportamiento": "Suele vivir apartado en las montañas, pero últimamente, quizá por la influencia del Frenesí que asola Kamura, se acerca a los asentamientos humanos y ataca a los cazadores. Caza al acecho: permanece sumergido en el barro hasta que una presa se acerca y entonces la inmoviliza en el lodo para arrastrarla bajo tierra."
+ }
+]

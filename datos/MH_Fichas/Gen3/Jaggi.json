@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Jaggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jaggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Jaggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro carnívoros y muy sociables que viven en grandes grupos. Los Jaggi jóvenes cazan en grupo cuando atacan animales grandes y roban huevos. Se cree que actúan a las órdenes de un único macho dominante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns parecidos a dinosaurios. En esta etapa de su vida son mayormente rosados, con las garras delanteras, la raya del lomo y los adornos de la cabeza de color lila, y el vientre de color crema. Su cola está cubierta de púas a lo largo de toda su longitud y tras las mandíbulas les crecen unas grandes gorgueras, como las del clamidosaurio, que quizá les sirven para parecer más grandes ante otros monstruos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Atacan sobre todo con mordiscos y coletazos, apoyándose en el número: su principal arma es la cooperación con el resto de la manada, que les permite abatir presas mucho mayores que ellos. Son también hábiles pescadores y llegan a zambullirse en el agua para atrapar peces. Temen al fuego, por lo que una antorcha basta para mantenerlos a raya."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±365 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en zonas templadas y desérticas, como la Isla Desierta, los Llanos Arenosos o las Cumbres Borrascosas, siempre cerca de su nido.",
+   "iconos": [
+    "beach",
+    "lakeRound",
+    "desertRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Viven en manadas lideradas por un macho alfa, el Gran Jaggi. Se alejan del nido más a menudo que las Jaggia y se dedican a vigilar sus alrededores. En grupo o junto al líder asaltan presas grandes y roban huevos de wyvern, pero en solitario prefieren peces o insectos. Son bulliciosos: pasan tanto tiempo ladrando advertencias a los intrusos como atacándolos. Al pescar se convierten a veces en presa de los Ludroth."
+ }
+]

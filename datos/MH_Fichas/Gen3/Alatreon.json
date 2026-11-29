@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Alatreon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Alatreon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Alatreon_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Brillantes dragones negros que recuerdan tanto al rayo como la oscuridad. Atacan implacables a cuanto toque sus afiladas escamas. Son inestables y sus acciones pueden cambiar el clima. Son desastres naturales vivientes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran dragón anciano cuadrúpedo de porte regio, semejante a un dragón europeo. Su cuerpo robusto está cubierto de escamas negras y moradas, afiladas como cuchillas y orientadas hacia atrás, con el pecho blindado por una placa de escamas endurecidas. Tiene patas gruesas con garras afiladas, alas amplias y membranosas, una boca en forma de pico y dos grandes cuernos en forma de cresta aserrada. Sus escamas brillan con un color distinto según el elemento que canaliza."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es el señor de los elementos: domina el fuego, el hielo, el rayo y la energía de dragón, y puede usar varios a la vez. En tierra emplea sobre todo el dragón y el fuego, con tornados de llamas y erupciones a su alrededor; en el aire, el rayo y el hielo, con embestidas eléctricas y lluvias de carámbanos. Sus escamas emiten energía elemental sin cesar y sus cuernos parecen controlar gran parte de ese poder, que se debilita si se rompen."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón",
+    "Fuego",
+    "Trueno",
+    "Hielo"
+   ],
+   "envergadura": [
+    "±3.105 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Reside en la Tierra Sagrada, una zona volcánica asolada donde no habita ningún otro monstruo, y también se ha avistado en la Isla Ingel e incluso en las profundas fosas abisales.",
+   "iconos": [
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es un dragón legendario, conocido casi solo por las leyendas; el Gremio mantiene en secreto su existencia por su enorme poder. Solitario y retraído, vive en entornos extremos alejados de cualquier otra forma de vida. Es muy territorial y se enfurece con facilidad, desatando su poder sin control al ser provocado, lo que quizá explica que ningún otro monstruo viva en la Tierra Sagrada."
+ }
+]

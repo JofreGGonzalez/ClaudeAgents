@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Lagiacrus del Abismo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_LagiacrusAbisal.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Abyssal_Lagiacrus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Especie rara de Lagiacrus conocida solo por un antiguo pergamino:\nDesde el más profundo abismo\nal maestro de los mares atisbo.\nSu sed de destrucción es feroz,\nun diablo de los mares atroz.\nSu visión provoca pavor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Lagiacrus; conserva las características típicas de la especie, pero es mucho mayor que sus parientes y supera en tamaño incluso a algunos dragones ancianos. Su caparazón es de un negro lustroso y, a diferencia de ellos, es bioluminiscente: su cuerpo está salpicado de puntos de luz azul eléctrico, como sus espinas dorsales y las púas de su capucha. Sus ojos rojos brillan en la oscuridad y sus cuernos son más largos y prominentes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Parece estar siempre en estado de carga máxima, con todas sus espinas brillando a plena potencia. Sus descargas y explosiones eléctricas son las más potentes y extensas de los tres Lagiacrus, y dispara por la boca proyectiles que liberan pulsos eléctricos en todas direcciones. Es el único de su especie que usa los movimientos de su cuerpo serpentino para crear torbellinos submarinos que desorientan a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno",
+    "Agua"
+   ],
+   "envergadura": [
+    "±3.969,3 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha avistado en zonas oceánicas extremadamente profundas y remotas, como la Ruina Submarina; en muy raras ocasiones se ha visto en tierra firme.",
+   "iconos": [
+    "wave",
+    "coral"
+   ]
+  },
+  "comportamiento": "Su comportamiento, alimentación y hábitos son prácticamente desconocidos, pues hasta hace poco solo se mencionaba en las leyendas. La información disponible sobre su ecología es muy limitada. Cuando se enfurece resopla burbujas y su cuerpo y el interior de su boca se iluminan con más intensidad."
+ }
+]

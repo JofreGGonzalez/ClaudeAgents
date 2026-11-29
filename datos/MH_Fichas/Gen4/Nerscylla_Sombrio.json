@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Nerscylla Sombrío",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shrouded Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Shrouded_Nerscylla_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Temnoceran del desierto que atrae a sus presas a trampas de arena y las desgarra con sus mandíbulas en forma de tijera. Al igual que sus parientes comunes, se cubre con las pieles de sus víctimas, que a menudo son Khezu.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Nerscylla, por lo tanto, comparte casi todas sus características. Su exoesqueleto es negro o gris oscuro con rayas blancas, pelos turquesa o azul marino, rayas lilas en las pinzas, que son rosadas, y marcas magenta en las articulaciones. Las púas cristalinas y las marcas de su abdomen son de un amarillo brillante, señal de su capacidad paralizante. En lugar de una piel de Gypceros, lleva sobre el lomo una piel de Khezu."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus púas dorsales y sus garras paralizan a quien golpean, y sus quelíceros inyectan un potente veneno; en cambio, ha perdido el aguijón somnífero de su pariente. Domina el desplazamiento con su fuerte seda: se balancea por el aire y puede cambiar de dirección en pleno salto agarrándose a otro hilo. También se entierra bajo la arena para atacar desde abajo con sus mandíbulas."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.188,69 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en zonas desérticas como las Dunas, donde se oculta bajo la arena, y también se ha visto en el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "A diferencia del Nerscylla común, no teje telarañas: es un cazador activo de hábitos subterráneos que espera a sus presas bajo la arena y las embosca desde abajo. Para sobrevivir en el duro desierto se cubre con pieles de Khezu, aunque se desconoce cómo las obtiene. Se cree que su toxina paralizante procede de su dieta, aunque las fuentes no coinciden: unas la atribuyen a los Khezu y otras a los Genprey."
+ }
+]

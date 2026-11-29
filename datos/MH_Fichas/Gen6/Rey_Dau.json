@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Rey Dau",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rey Dau.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rey_Dau_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un wyvern volador que domina los Llanos Barlovento como depredador alfa. Se ha adaptado a los relámpagos que acompañan a la marea de arena, y su capacidad para descargar electricidad con poderosos ataques supone una amenaza incluso para los cazadores más veteranos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern volador bípedo protegido por una coraza de escamas óseas doradas, con escamas negras en el vientre, las articulaciones y las alas, y espinas en el lomo, la cola y las patas. Sus alas son una sola membrana, como las de los pterosaurios, y llevan una garra en forma de cuchilla. Su cabeza es corta, con dos filas de dientes, y tiene dos pares de grandes cuernos móviles. En el cuello tiene dos ranuras de las que salen aletas azules luminosas cuando concentra electricidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Almacena, amplifica y descarga los rayos de la tormenta. Al recibirlos, la arena de sus alas y su cola se cristaliza en fulgorita azul, que electrifica sus ataques y amplía su alcance. Corta con las garras de las alas en ágiles ataques aéreos y ensarta con los cuernos cargados. Al plegar los cuernos, dispara un potente rayo como si fuera un cañón; su ataque final es una gran descarga explosiva sobre su objetivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.851,37 cm",
+    "±2.571,35 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los Llanos Barlovento y tiene su guarida en una zona rica en fulgorita que amplifica la electricidad. Durante la marea de arena sobrevuela la región y se posa en cañones y praderas.",
+   "iconos": [
+    "desertRound",
+    "canyon1",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de los Llanos y está más activo durante la marea de arena. Es muy territorial y ataca a cualquier intruso que vea. Caza herbívoros, como los Ceratonoth, y monstruos menores; solo el Arkveld y el Seregios le plantan cara. El tintineo de la fulgorita de sus alas pone en guardia a toda la región: en Kunafa lo llaman «Heraldo de la Destrucción» y cuelgan carillones de fulgorita para ahuyentar a los monstruos."
+ }
+]

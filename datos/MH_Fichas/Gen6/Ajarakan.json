@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Ajarakan",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ajarakan.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Ajarakan_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Bestias de colmillos con una coraza inconfundible que protege por completo su lomo. Adhieren metal fundido a su cuerpo y se frotan con él para generar calor suficiente para provocar explosiones e incluso fundir el suelo y los proyectiles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una gran bestia con colmillos parecida a un simio sin pelo, a medio camino entre un mandril y un gorila. Está cubierto de escamas dentadas que, sobre el lomo y la cabeza, se fusionan en un caparazón con forma de llamas o de flor de loto. La cara y el pecho combinan tonos azules y rojos, y tiene la nariz azul y fauces afiladas. Sus brazos son más largos y musculosos que las piernas, con uñas planas y almohadillas de agarre en lugar de garras. La cola, larga y fina, acaba en un mazo de púas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es fuerte, rápido y ágil como un Rajang. Golpea con puños y embestidas, y la fricción suelta un polvo inflamable que provoca nitro. Al enfurecerse, frota la coraza con garras y cola hasta ponerla al rojo vivo: así funde el suelo, provoca estallidos de lava y derrite flechas y balas. Lanza rocas ardientes y trepa por tuberías y techos para atacar desde arriba. Su ataque final es un giro semienterrado seguido de un salto y un impacto explosivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.047,92 cm",
+    "±1.455,44 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la Cuenca Oleosa, cuyo calor aprovecha para fundir y endurecer los metales de su coraza, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "volcano",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es territorial y agresivo, y desafía a otros monstruos como el Rompopolo usando su fuerza bruta. Se le considera la mayor amenaza de la región durante la fuente ígnea, cuando se le ve en parejas. Aun así, depredadores versátiles como el Nu Udra pueden con varios a la vez. El pueblo de Azuz lo llama simplemente «Gran Simio»."
+ }
+]

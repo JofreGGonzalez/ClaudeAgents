@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Uragaan Vítreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uragaan Barba de Cristal.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Crystalbeard_Uragaan_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un tesoro viviente de joyas preciosas, famoso en los relatos de los mineros, que dicen que trae buena fortuna a quien logra verlo. Muchos han intentado matarlo por su valor y han acabado aplastados por su resplandeciente furia. Para cazarlo se requiere una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Uragaan común, aunque algo más grande y de otro color: su cuerpo, rojo anaranjado, se confunde con los volcanes donde vive. En contraste con ese tono, le brotan minerales preciosos de un brillante azul violáceo en la mandíbula, el vientre y la cola, que le dan su aspecto de joyero viviente y su apodo de «Barba de Cristal»."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques del Uragaan común, como sus golpes de mentón y su gran habilidad para rodar, con algunos cambios. Lanza con la mandíbula trozos de roca a sus enemigos, como el Deviljho, y su mentón puede liberar una explosión al golpear. De vez en cuando suelta desde la cola piedras preciosas cristalinas que desprenden un gas somnífero antes de estallar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.548,55 cm",
+    "±2.920,21 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive únicamente en entornos volcánicos, en las mismas regiones que el Uragaan común, como el Volcán o el Hoyo Volcán, y se le ve sobre todo en la Isla Ingel.",
+   "iconos": [
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es un monstruo de verdad peligroso, y solo los cazadores experimentados que obtienen un permiso especial pueden enfrentarse a él. Su riqueza lo ha convertido en objetivo de muchos buscadores de tesoros, que suelen pagar su codicia con la vida. Ataca con furia a quien se acerca a él."
+ }
+]

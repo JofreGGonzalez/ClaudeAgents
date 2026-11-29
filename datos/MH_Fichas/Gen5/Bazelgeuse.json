@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Bazelgeuse",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bazelgeuse.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Bazelgeuse_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Un malvado wyvern volador que recorre el mundo en busca de presas. Esparce escamas explosivas por amplias superficies y se alimenta de las criaturas atrapadas en las explosiones, por lo que en algunos lugares lo llaman el «wyvern bombardero».",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern volador de torso voluminoso y alas de enorme envergadura, parecidas a las de un avión. Está cubierto de escamas gruesas y pesadas con un brillo de bronce, que en el lomo forman un mosaico. Su cabeza es oscura, pequeña y de hocico achatado, y su cola termina en una especie de aguijón. De la garganta, como una melena de león, y de la cola y el vientre cuelgan racimos de escamas que se desprenden con facilidad y se regeneran con el tiempo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Suelta a voluntad sus escamas, formadas por una mezcla de fluidos corporales, que quedan sobre el terreno como minas y estallan al recibir un golpe; las lanza en vuelo en auténticos bombardeos. Al enfurecerse entra en un estado «sobrecalentado»: las juntas de sus escamas brillan al rojo y estas explotan segundos después de caer. Además, lanza fuego a corta distancia, ruge de forma ensordecedora y embiste con su robusta coraza."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.696,97 cm",
+    "±2.410,48 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es un monstruo invasor que recorre todo el Nuevo Mundo, desde el Bosque Primigenio hasta el Lecho de los Ancianos, y también aparece en las tierras de Kamura y Elgado.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "coral",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Gobierna su territorio con mano de hierro y se muestra hostil con cualquier cazador o monstruo que se cruce en su camino. Es incansablemente agresivo: busca activamente objetivos con los que pelear, aparece en mitad de otros combates y a veces ataca incluso a otros de su especie. Sus enfrentamientos territoriales con el Deviljho suelen acabar sin un vencedor claro."
+ }
+]

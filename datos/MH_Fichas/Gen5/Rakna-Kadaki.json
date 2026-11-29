@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Rakna-Kadaki",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rakna-Kadaki.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Rakna-Kadaki_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "El cuerpo de esta criatura está recubierto de telarañas, como si llevara un vestido blanco. Inmoviliza a los cazadores con su seda y los ataca con gas ardiente. Siempre carga con sus crías, los Rachnoid, que la ayudan a moverse y a cazar; cuidado con sus ataques combinados.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme temnocerano erizado de púas curvas, inspirado en la jorōgumo, la mujer-araña del folclore japonés. Su caparazón es morado oscuro y suele ir envuelto en seda blanca que se sujeta a sus púas. A diferencia del Nerscylla tiene ocho extremidades: dos pares para caminar, un par trasero que sostiene el abdomen y unos pedipalpos granates extensibles. Como las arañas pelícano, tiene un largo cuello retráctil, y su cabeza luce ocho ojos amarillos y dos pares de quelíceros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Escupe varios hilos de seda a la vez para atrapar a sus presas y acumula en su cuerpo un gas inflamable que lanza como un lanzallamas o expulsa por los costados. Con ese gas controla a sus crías: las lanza unidas a sus hilos para desplazarse tirando de ellas o para que ataquen. Si pierde su vestido de seda o sus Rachnoid, se entierra y reaparece con una enorme ooteca en el abdomen, con la que intenta aplastar a sus enemigos antes de hacerla estallar en llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±771,23 cm",
+    "±1.071,16 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefiere entornos cálidos y áridos, donde sus crías pueden prosperar, como los Llanos Arenosos y las Grutas de Lava.",
+   "iconos": [
+    "desertRound",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Patrulla su territorio sin descanso. Teje sobre su abdomen un nido de seda en el que protege a su prole, que la acompaña siempre y le sirve de apoyo para moverse y cazar; cuando las crías escasean, incuba otras nuevas. Solo se conocen hembras de la especie."
+ }
+]

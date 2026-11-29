@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gran Wroggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Wroggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Great_Wroggi_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro que escupen una niebla venenosa. Los Wroggi viajan en bandadas lideradas por el más grande y tóxico de sus miembros. El veneno se produce en un órgano de su garganta. Si se destruye, su habilidad de escupir se perderá.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un Wroggi macho adulto, similar a sus subordinados pero de mayor tamaño. Su piel, lisa y de un naranja muy llamativo, parece la de una salamandra y necesita humedad constante, como la del Iodrome. En lugar de los dos sacos azules de los Wroggi, tiene en el cuello una única bolsa delicada y translúcida que deja ver el veneno morado de su interior."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce el veneno en un órgano de la garganta: levanta la cabeza, hincha la bolsa del cuello y escupe una nube de niebla tóxica que permanece unos segundos en el aire. Si la bolsa se daña, su niebla pierde alcance y potencia. Físicamente ataca como el Gran Jaggi, con mordiscos, coletazos y golpes de cadera, y puede ordenar a los Wroggi que escupan veneno a la vez que él."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±831,7 cm",
+    "±1.168,13 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas tropicales y subtropicales, como el Bosque Inundado y el Volcán, aunque también se encuentra en regiones templadas, como la Isla Desierta.",
+   "iconos": [
+    "rain",
+    "lake",
+    "volcano",
+    "beach"
+   ]
+  },
+  "comportamiento": "Lidera la manada de Wroggi y viaja siempre acompañado de varios de ellos, que le son totalmente leales. Utiliza su potente veneno para debilitar a grandes herbívoros y cazarlos con facilidad, y cuando está cansado se alimenta de pilas de huesos. Como el Gran Jaggi y el Gran Baggi, lleva a su manada contra otros monstruos grandes."
+ }
+]

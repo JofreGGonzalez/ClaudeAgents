@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Zinogre Tormenta",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zinogre Señor del Trueno .png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Thunderlord_Zinogre_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Zinogre envuelto en un manto de relámpagos: el Rey de los Lobos del Trueno es una leyenda. «Con un aullido, el cielo desata mil rayos y diez mil truenos. No te acerques, no lo provoques, porque la ira del Zinogre Tormenta no conoce la piedad.» Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Zinogre común, aunque en estado normal ya parece un Zinogre totalmente cargado. Sus escamas son verdes en lugar de azules, sus patas rojizas y su pelaje, sus púas y sus garras, dorados. Su rasgo más característico son los cuernos: el derecho está torcido y mucho más desarrollado, mientras que el izquierdo está atrofiado. Siempre crepita con electricidad verde, que se vuelve dorada en su estado de ultracarga."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques del Zinogre común, muy mejorados y con mayor alcance, y suma otros propios. Vive permanentemente cargado y, al enfurecerse, llama a más bichos eléctricos para alcanzar un estado de ultracarga, que acaba liberando en un campo eléctrico que estalla. Encadena puñetazos cargados con ráfagas de rayos, lanza bichos eléctricos que explotan y electrifica el suelo, y embiste con su gran cuerno electrificado en dobles saltos que provocan potentes descargas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.488,43 cm",
+    "±1.918,07 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos entornos que el Zinogre común, como la Fronda Arcaica, los Picos Nublados o el Canal Helado, y se ha visto también en la Jungla y la Isla Desierta.",
+   "iconos": [
+    "travelRedondo",
+    "mountain",
+    "SnowMountainRedondo",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un monstruo verdaderamente peligroso, mucho más fuerte y agresivo que el Zinogre común, cuya leyenda aconseja no acercarse a él ni provocarlo. Por su poder y su furia, el Gremio solo permite cazarlo a cazadores expertos con una licencia especial."
+ }
+]

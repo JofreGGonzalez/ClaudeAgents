@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Kulve Taroth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kulve Taroth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Kulve_Taroth_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una dragona anciana que se protege con un manto de metal reluciente sobre sus escamas. Parte de ese metal precioso procede de las armas de los cazadores que intentaron abatirla. Su ecología y su coraza varían en cada avistamiento, lo que exige una investigación a fondo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano gigantesco, cuadrúpedo y con aspecto de lagarto, de postura parecida a la del Gran Jagras. Todo su cuerpo está cubierto por un hermoso manto de oro que forma grandes bloques en el lomo y una larga cola de material acumulado. Su rasgo principal son dos enormes cuernos en espiral, como de carnero, que bajo el oro parecen de lapislázuli. Sin el manto, sus escamas son doradas y negras con zonas como esmeraldas, y sus ojos recuerdan a los de un carnero o una rana."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Exhala grandes cantidades de aire sobrecalentado, capaz de fundir el oro al instante, con el que lanza un rayo ígneo que convierte el suelo en zonas ardientes y hace llover oro fundido desde el techo. Ataca con mordiscos, zarpazos y cargas, y se entierra para reaparecer en otro punto. El peso de su manto la vuelve lenta y deliberada, pero cuando se desprende de él se mueve con una velocidad y una fuerza asombrosas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.573,25 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cree que su nido está en las profundidades de las Cavernas de El Dorado, unas grutas cuajadas de oro bajo el Nuevo Mundo.",
+   "iconos": [
+    "cave"
+   ]
+  },
+  "comportamiento": "Su ecología es un misterio. La descubrió la Primera Flota, y su manto contiene reliquias antiguas que pueden restaurarse como armas, aunque se desconoce de dónde las obtiene. Al principio es dócil y apenas ataca, pero se vuelve cada vez más agresiva al ser hostigada, y al perder su manto ataca con toda su fuerza. Si no se la acosa lo suficiente, huye."
+ }
+]

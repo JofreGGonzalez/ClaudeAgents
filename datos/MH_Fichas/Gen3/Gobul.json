@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gobul",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gobul.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Gobul_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Tienen gran capacidad de camuflaje y potentes neurotoxinas. Nadan mal. Se ocultan para acechar a las presas imitando plantas. Puede tragarse Epioths enteros. Les encantan las ranas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A diferencia de otros leviatanes, tiene aspecto de pez más que de reptil: recuerda a un rape, con rasgos de raya, pez globo y bagre. Su piel es de escamas moradas y de la frente le cuelga un señuelo bioluminiscente en forma de farol. Tiene una boca enorme llena de dientes y, bajo ella, bigotes que imitan hierbas acuáticas. Sus patas y su cola se han convertido en aletas; en el lomo lleva espinas retráctiles y en la cola púas paralizantes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su boca y su garganta le permiten tragarse enteras presas casi tan grandes como él, a veces succionando el agua para arrastrarlas. Se entierra en el lecho, cambia el color de la piel y ataca por sorpresa; su farol lanza destellos cegadores que aturden a presas e incluso a otros monstruos. Enfurecido, se hincha como un globo y eriza sus espinas, cuyo veneno neurotóxico paraliza, para golpear girando o agitando la cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.562,9 cm",
+    "±2.844,8 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es el principal habitante del Bosque Inundado y vive también en las aguas de la Isla Desierta; permanece casi siempre en lagos y ríos, aunque a veces sale a tierra.",
+   "iconos": [
+    "lake",
+    "rain",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es un depredador de emboscada. Como sus aletas son débiles y nada mal, se mueve por el fondo y pasa la mayor parte del tiempo enterrado, con solo los bigotes asomando como si fueran plantas, a la espera de presas como los Epioth. Es voraz, pero suele ser pasivo y no busca pelea salvo que se le ataque. Siente predilección por las ranas. En tierra se mueve con torpeza."
+ }
+]

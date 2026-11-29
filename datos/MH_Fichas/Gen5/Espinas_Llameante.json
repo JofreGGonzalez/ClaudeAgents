@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Espinas Llameante",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Flaming Espinas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Flaming_Espinas_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Espinas de colores algo más apagados que conserva la audacia de su pariente: los ataques corrientes no bastan para despertarlo. Su aliento contiene un veneno potente y un ácido denso que deteriora las armaduras; recibirlo de frente es una sentencia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Espinas, por lo tanto, comparte casi todas sus características. Se diferencia de él por su caparazón marrón, con espinas, garras y cuernos de un rojo anaranjado intenso, y por sus ojos verdes. Cuando se enfurece, su cuerpo se cubre de venas brillantes, entre naranjas y amarillas, que se propagan por todo su cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce llamaradas más grandes y potentes que el Espinas común y resiste mejor el daño. En lugar de paralizar, su aliento contiene un ácido concentrado capaz de fundir la armadura de sus presas, además de veneno. Su capacidad más notable es cargar su aliento antes de liberarlo de golpe en una enorme explosión de fuego que esparce nubes tóxicas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.489,7 cm",
+    "±2.812,0 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en solitario en lo alto de la Torre y de la Arena Olvidada, y también se le encuentra en el Bastión, la Garganta y la Cima del Gran Bosque.",
+   "iconos": [
+    "tower",
+    "castle",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Como el Espinas común, es dócil y pasivo y solo ataca si se le provoca. Duerme gran parte del día y suele encontrarse en ese estado. Una vez enfurecido, en cambio, se muestra más agresivo que el Espinas común. Es lo bastante poderoso como para enfrentarse a dragones ancianos como el Teostra e incluso vencerlos."
+ }
+]

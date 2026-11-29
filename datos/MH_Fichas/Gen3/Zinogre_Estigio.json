@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Zinogre Estigio",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ZinogreEstigio.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Stygian_Zinogre_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Zinogre con cuerpo negro. Reúne bichos que comen semillas de dragón y utiliza la energía de dragón para aumentar su poder al máximo. Quizás es la razón por la que sobrevive a temperaturas extremas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Zinogre, por lo tanto, comparte casi todas sus características. Se diferencia por sus contrastes de negro, gris y rojo, que le dan un aire tétrico: su piel es gris oscuro, su coraza gris claro, su pelaje blanco inmaculado y sus partes luminosas brillan con un rojo intenso. Suele ser más grande que el Zinogre común y está cubierto casi siempre de rayos rojos de energía de dragón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vive en simbiosis con los bichos dracófagos, bichos eléctricos que se alimentan de bayas de dragón, y absorbe su energía para cargar sus ataques de elemento dragón, que se manifiestan como relámpagos rojos y negros. No aúlla para cargarse: avanza despacio mientras genera rayos de draco a su alrededor. Lanza esos bichos como orbes que quedan suspendidos un instante antes de lanzarse contra su objetivo y estallar, y encadena más golpes que su pariente."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.397,18 cm",
+    "±1.887 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A diferencia del Zinogre común, propio de los bosques, habita en climas extremos: la gélida Tundra y el Canal Helado, y el abrasador Volcán, donde crecen las bayas de dragón que comen sus bichos.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Es mucho más hostil que el Zinogre común. Como vive en lugares donde el alimento escasea, tanto en la Tundra como en el Volcán, se muestra muy agresivo con otros depredadores en la lucha por la comida y el territorio. Caza Popo en las zonas heladas y Rhenoplos en las volcánicas."
+ }
+]

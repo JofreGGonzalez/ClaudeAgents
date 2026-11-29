@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Gaismagorm",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gaismagorm.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Gaismagorm_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un monstruo descomunal que vive en las profundidades más oscuras desde la antigüedad y excava con sus antebrazos pétreos. Vive en simbiosis con los Qurio y se alimenta de su fuerza vital; cuando escoge dónde anidar, abre un enorme cráter hasta la superficie por el que salen los Qurio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano colosal, de tamaño y estructura similares al Gogmazios. Avanza con sus enormes y diestros antebrazos, desarrollados a partir de las alas como en los Magala, mientras arrastra sus patas traseras, casi vestigiales. Su caparazón azulado emite un brillo celeste por la boca, los brazos y el lomo, y sobre él crecen grandes cristales rojos con la energía de los Qurio. Tiene dos cuernos retorcidos como de cabra, una boca que al abrirse forma un pentagrama invertido y una cola acabada en grandes ganchos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es el verdadero anfitrión de los Qurio: manipula la energía que le aportan para lanzar bolas de fuego explosivas por la boca y los conductos de los brazos, propulsarse, disparar rayos que provocan réplicas en el suelo y hacer llover cristales rojos explosivos. Dirige enjambres de Qurio y se cubre con una armadura de Qurio cristalizados que desprende al enfurecerse. Su fuerza le permite excavar, trepar y lanzar rocas; aspira con violencia y ruge con tal fuerza que hiere."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±4.807,54 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es un dragón subterráneo que vive en las profundidades; su nido está en las profundidades del Abismo Cavernoso, un enorme cráter que él mismo abrió hacia la superficie.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Existe desde tiempos antiguos y solo era conocido en los mitos como el «Archidemonio del Abismo». Excava hasta encontrar un nido y abre un agujero para que los Qurio salgan a alimentarse de los monstruos; mientras, aguarda aletargado su energía y emerge cuando tiene suficiente. Es hostil con toda forma de vida salvo los Qurio y la consume sin medida, lo que lo convierte en una amenaza calamitosa para Elgado y su reino."
+ }
+]

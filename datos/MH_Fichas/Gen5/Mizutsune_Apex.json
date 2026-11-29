@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Mizutsune Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_MizutsuneApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Mizutsune tan poderoso que fue coronado como Apex. Vive poseído por la ira y el terror, quizá por las innumerables heridas que cubren su cuerpo. Sus burbujas y su enorme cola apartan sin problema a cualquier enemigo, y su rugido contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Mizutsune común, pero, como todos los Apex, más grande y de tonos más oscuros, con heridas por todo el cuerpo. El pelaje de sus brazos es morado, y su torso y su cola son de un azul profundo; las crestas de su cabeza y su lomo enrojecen al enfurecerse. A diferencia de otros Apex, sus ojos no brillan en rojo. Solo se conocen ejemplares machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa burbujas como el Mizutsune común, pero cargadas de fuego infernal, como el del Magnamalo, que se comportan como las del Tengen Mizutsune. Enfurecido, asesta un gran coletazo ascendente y crea burbujas que orbitan a su alrededor mientras lanza un chorro de agua en espiral. Durante el Frenesí también usa burbujas explosivas. Su rugido enfurece a los monstruos cercanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.110,57 cm",
+    "±2.506,31 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Recorre las tierras de Kamura y Elgado, del Templo Olvidado y las Islas Heladas al Bosque Inundado y la Jungla, y encabeza las hordas del Frenesí en la Fortaleza.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "SnowMountainRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca nada más ver a un intruso, muy lejos del carácter tranquilo del Mizutsune común. Como los demás Apex, vive en un estado de rabia y terror hacia el Ibushi de Viento, cuyas tormentas sobrevivió, y lidera las hordas del Frenesí. Mantiene una rivalidad con el Zinogre Apex, como sus parientes comunes."
+ }
+]

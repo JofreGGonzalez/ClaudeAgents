@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Diablos Sanguinario",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Bloodbath_Diablos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una leyenda del desierto habla de los valientes ejércitos enviados contra una crueldad inimaginable que asediaba ciudades y naciones. Ninguno regresó con vida; solo las arenas fueron testigo de su esfuerzo. Esta historia no tiene héroe ni final feliz, solo al wyvern conocido como el «Sanguinario».",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Diablos común, aunque más grande. Cuando era joven perdió uno de sus cuernos, y en su lugar creció otro deforme y atrofiado que se divide en tres puntas; el otro cuerno, en cambio, alcanzó un tamaño descomunal para compensarlo. Su sangre es azul y le tiñe partes del cuerpo, como la cara, las alas y la cola; cuando se enfurece, sus venas brillan con un rojo intenso, como llamas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es más fuerte y agresivo que el Diablos común: pese a su corpulencia gira y embiste a una velocidad increíble, se abalanza para ensartar a sus enemigos y lanza grandes rocas de un coletazo. Su rugido es más grave, profundo y aterrador. Llevado al límite entra en un estado desbocado: su temperatura es tal que los fluidos de su cuerpo se evaporan y provocan explosiones de vapor, y puede cambiar de dirección en plena carga sin detenerse."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.288,88 cm",
+    "±2.770,75 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las regiones desérticas, como el Desierto y las Dunas, igual que los Diablos comunes, y también se ha visto en la volcánica Isla Ingel.",
+   "iconos": [
+    "desertRound",
+    "canyon22",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Como el Diablos común, es muy agresivo, pero siente una rabia incontrolable hacia los cazadores, que según se cree le arrancaron el cuerno cuando era joven. Ciego de ira, se ensaña con un único enemigo e ignora a los demás. Su ferocidad y su terrible poder hacen huir desesperados a todos salvo a los más audaces, y el Gremio exige una licencia especial para cazarlo."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Narwa la Creadora",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Narwa la Creadora.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Narwa_The_Allmother_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Tras absorber la fuerza vital de su «rey», Narwa se ha transformado y se ha imbuido de un nuevo poder. Ahora posee el dominio del viento del Ibushi además de su propio control del rayo, y ansía aniquilarlo todo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma que adopta la Narwa de Trueno tras aparearse. Su piel dorada se oscurece hasta un morado intenso, varias de sus vesículas de trueno y de sus colas se alargan como las del Ibushi y brillan en morado y rosa, y sus ojos alternan entre el amarillo y el rojo. En el saco de su vientre aparecen ocho orbes dorados: sus huevos fecundados. Como en su forma normal, suele flotar boca abajo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al consumir la bioenergía del Ibushi hereda su control del viento y potencia el suyo sobre la electricidad. Sus anillos y esferas eléctricas son ahora más fuertes, rápidos y amplios, y se combinan con ráfagas de viento, torbellinos y vendavales que atraen o expulsan a sus enemigos. Su electromagnetismo es tan poderoso que levanta del suelo varios Dracomatadores enterrados y los hace girar a su alrededor antes de desatar una explosión devastadora."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.875,05 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Permanece en el Palacio Coralino, el lugar donde ella y el Ibushi formaron su nido y donde custodia sus huevos.",
+   "iconos": [
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es mucho más agresiva que en su forma normal: tras el apareamiento la mueve el instinto de proteger sus huevos fecundados y considera una amenaza a cualquier otro ser vivo, al que ataca y destruye sin vacilar. Su poder se tiene por legendario y sin rival en la región de Kamura: supera con facilidad al Magnamalo e incluso a dragones ancianos como el Teostra, el Kushala Daora o el Malzeno. Es el origen del Frenesí."
+ }
+]

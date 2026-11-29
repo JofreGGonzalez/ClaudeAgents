@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Bazelgeuse Magma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bazelgeuse Magma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Seething_Bazelgeuse_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante de Bazelgeuse cuyo cuerpo parece estar en ascuas, casi a punto de estallar. Sus escamas explosivas relucen con una luz azul pálida y arden aún más que las del Bazelgeuse; cuando brillan así, están tan calientes que podrían calcinar la propia tierra con su volátil fuerza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Bazelgeuse común, pero con un tono azul metálico y unas escamas que están siempre encendidas, con un brillo naranja intenso como el magma: su estado normal equivale al estado sobrecalentado de su pariente. Puede ir todavía más allá: su cabeza y su cola se ponen al rojo blanco y, en su punto de mayor volatilidad, sus escamas adquieren un brillo morado. Su rugido es mucho más gutural y ronco."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ha llevado sus escamas explosivas a un grado devastador: las lanza con solo sacudir la cabeza o la cola, sin necesidad de bombardear desde el aire, y como están siempre calientes no tiene que detonarlas con el cuerpo. En su segundo estado, las escamas brillan moradas, se adhieren incluso a las paredes y estallan con un enorme radio. Cuando todas brillan, se eleva, las esparce y se estrella con una explosión colosal. Prefiere combatir en tierra."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Bazelgeuse común, es un monstruo invasor que puede aparecer en casi cualquier zona del Nuevo Mundo, del Bosque Primigenio al Lecho de los Ancianos, y en Kamura y Elgado.",
+   "iconos": [
+    "volcanic",
+    "lakeRound",
+    "desertRound",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es tan agresivo como el Bazelgeuse común, o más, y mucho más peligroso por el amplio radio de sus explosiones; a veces ataca incluso a otros de su especie. Choca en disputas territoriales con el Deviljho, en las que ambos salen malparados, y es un depredador temido por otros monstruos grandes, como el Tetranadon."
+ }
+]

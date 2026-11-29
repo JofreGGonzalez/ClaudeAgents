@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Nu Udra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nu Udra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nu_Udra_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Cefalópodo que ejerce su supremacía en el ecosistema de la Cuenca Oleosa. Suele estar recubierto de un fango oleoso al que prende fuego cuando se altera, transformándose en una bestia flamígera. El pueblo de Azuz lo conoce como la «Llama Negra».",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme cefalópodo muy parecido a un pulpo. Seis de sus ocho tentáculos sirven para desplazarse y atacar; los otros dos, más cortos, protegen la boca, un pico óseo. Su piel verde oscura con rayas está siempre cubierta de un fango oleoso negro, y el manto y los tentáculos tienen espinas. En la cabeza tiene unos ojos con cuernos que solo se iluminan al enfurecerse; en realidad es casi ciego y percibe el entorno con los órganos azules luminosos de la punta de sus tentáculos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus tentáculos detectan a los enemigos por separado, de modo que golpea, azota y agarra desde cualquier ángulo, incluso por detrás. Su cuerpo sin huesos le permite enterrarse para emboscar y escurrirse por grietas. Al enfurecerse prende fuego a su capa de aceite: lanza bolas de brea ardiente, expulsa llamaradas por el sifón y desata una lluvia de aceite en llamas que lo deja agotado y apagado. No le afectan los destellos."
+   }
+  ],
+  "ficha": {
+   "clase": "Cefalópodo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.884,32 cm",
+    "±2.386,81 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en la Cuenca Oleosa, cerca de las zonas más profundas, donde arden la lava y las llamas. Sale a la superficie durante la fuente ígnea, cuando toda la región se calienta.",
+   "iconos": [
+    "volcano",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de la Cuenca Oleosa. Fuera de la fuente ígnea permanece aletargado en su nido del fondo; cuando llega, sale a cazar, sobre todo Ajarakan, y es capaz de sujetar a tres a la vez. Prefiere acechar oculto y suele ignorar a quien no se acerca, pero lucha con ferocidad si se le provoca. Pone una gran cantidad de huevos de los que nacen sus crías, los Nu Yaya."
+ }
+]

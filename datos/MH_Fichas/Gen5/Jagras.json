@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Jagras",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jagras.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Jagras_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Miembros de la manada de un Gran Jagras. Si ven morir a uno de los suyos, huyen, pero también se les ha visto emboscar a monstruos grandes en cuestión de instantes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns de colmillos, delgados y parecidos a lagartos, pero con la postura de un lobo. Sus patas y su cuerpo alargados les permiten moverse con rapidez y erguirse durante breves momentos. Tienen escamas verdeazuladas con rayas amarillas, azules y rojizas, el vientre azul y una cresta de púas en el lomo. Los colores de su piel y de sus púas les sirven de camuflaje en el bosque."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su fuerza está en el número: rodean a sus presas en un instante y las atacan en grupo con mordiscos y saltos. Son rápidos y ágiles, capaces de trepar a los árboles para ponerse a salvo. Les atrae la carne cruda y les asusta el fuego, que basta para espantarlos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodean en grandes grupos por zonas boscosas, como el Bosque Primigenio del Nuevo Mundo y, en Kamura, el Templo Olvidado y el Bosque Inundado.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "rain"
+   ]
+  },
+  "comportamiento": "Viven en manadas lideradas por un macho alfa, el Gran Jagras, y se alimentan de la comida que este regurgita de camino a su guarida. Ante un monstruo grande, como Anjanath o Rathalos, se refugian en los árboles y lo vigilan a distancia, pero si lo ven indefenso o se sienten muy amenazados, atacan todos a la vez. Si se espanta a unos pocos, el resto los sigue. En Kamura viven sin un Gran Jagras."
+ }
+]

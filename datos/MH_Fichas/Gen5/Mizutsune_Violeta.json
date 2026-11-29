@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Mizutsune Violeta",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune Violeta.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Violet_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Leviatanes conocidos por su hermoso pelaje color lila. Usan el fluido que segregan para deslizarse y atacar a sus presas con burbujas llenas de gas. Aunque parecen criaturas elegantes, la apariencia se desvanece cuando se envuelven en llamas pálidas y bañan su entorno en un infierno de fuego blanco, bello pero mortal.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Mizutsune; conserva las características típicas de la especie. Se distingue por sus escamas blanco lila con vetas índigo, sus aletas índigo y su pelaje negro, que brilla con un tenue azul cuando se potencia. Como muchas especies raras, es algo más grande que el Mizutsune común. Como en su pariente, solo se conocen ejemplares machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A la agilidad grácil del Mizutsune une una secreción aceitosa, en lugar de espuma, que prende por la fricción de su cuerpo: lanza burbujas en llamas que persiguen a sus presas tras una pausa, chorros que se encienden al impactar y charcos que estallan al prender. Si aumenta la secreción se envuelve en llamas blancas, que potencian todos sus golpes, hasta que se dañan lo suficiente sus partes en llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.738,0 cm",
+    "±2.269,9 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en muy pocas ocasiones, solo en las Fuentes Infernales y en la Arena Olvidada.",
+   "iconos": [
+    "volcanic",
+    "tower"
+   ]
+  },
+  "comportamiento": "Como su pariente, le gusta dormir cuando no lucha, pero reacciona con violencia ante cualquier intruso. Vence con facilidad a monstruos como el Tigrex, aunque debe disputar el territorio a los Apex, a otras especies raras igual de poderosas y a dragones ancianos."
+ }
+]

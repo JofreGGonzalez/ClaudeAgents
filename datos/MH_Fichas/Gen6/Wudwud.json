@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Wudwud",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "«Bosque nuestro. ¡Vosotros respetáis!». Así recibe el jefe Wudwud a los forasteros. Estos pequeños lynians son el pueblo nativo del Bosque Escarlata, lo conocen como nadie y exigen a sus visitantes que respeten su hogar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños lynians peludos, de un metro de alto, que parecen tejones antropomórficos con rasgos de nutria o de oso pequeño. Tienen una boca ancha con dos colmillos que sobresalen de la mandíbula superior, una nariz pequeña y manos como las de un oso, aptas para manejar herramientas. Visten ropas hechas con materiales del bosque, como setas, plantas carnívoras y restos de monstruos; el sombrero de seta hueca es su prenda más típica."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son inteligentes e ingeniosos: fabrican herramientas complejas para sobrevivir en el bosque, como bastones con vainas de semillas afiladas, vasijas de barro para recoger miel, cañas de pescar y ropas de camuflaje. Lo que no pueden fabricar lo consiguen comerciando con otros pueblos de las Tierras Prohibidas."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±103,37 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven desde hace generaciones en el Bosque Escarlata; su asentamiento principal es el Escondite Wudwud.",
+   "iconos": [
+    "forest",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Son una tribu pacífica pero desconfiada que protege su bosque, y ofrecen paso seguro a los forasteros a cambio de tributos. Son audaces, a veces en exceso: su jefa estuvo dispuesta a arrancarle las cejas a un Congalala dormido por lo mucho que le gustaba su pelo rosa. Parecen llevarse bien con los Yian Kut-Ku del bosque. Se dice que sus antepasados fueron esclavizados por Wyveria para purificar el agua."
+ }
+]

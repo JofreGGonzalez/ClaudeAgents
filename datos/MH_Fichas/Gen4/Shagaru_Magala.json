@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Shagaru Magala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shagaru Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Shagaru_Magala_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "El brillo particular que irradia este Gore Magala adulto se ha avistado en la Zona Sagrada del Monte Cielo. Se cree que el Shagaru Magala era el «viento corrupto que marchitó una montaña», una calamidad que narran las antiguas escrituras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma adulta del Gore Magala, que alcanza al mudar su piel negra. Conserva su estructura corporal, pero ahora está cubierto de relucientes escamas doradas y blancas, y sus cuernos, garras y púas pasan de rojo o morado a marrón oscuro. Sus ojos, antes ocultos bajo los cuernos, quedan al descubierto. Sus alas raídas se convierten en grandes láminas escamosas, capaces de envolver todo su cuerpo, que desplegadas dibujan una estrella."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al madurar se vuelve mucho más fuerte, ágil y feroz; su estado normal equivale al de un Gore Magala enfurecido. Golpea e inmoviliza con las garras de las alas y se lanza en picado desde el aire. Domina por completo el virus del Frenesí: ya no necesita las escamas para ver y lanza alientos, rayos y ondas víricas, siembra el suelo de escamas que estallan y hace brotar columnas de energía. Sus escamas pueden infectar y aniquilar toda la vida de una montaña."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.564,73 cm",
+    "±2.187,06 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Los Gore Magala regresan a lo alto del Monte Cielo para mudar a salvo. Allí, tras un antiguo portón de piedra, está su nido, la Zona Sagrada; a veces se le ve en el Vergel Eterno y en el Bastión.",
+   "iconos": [
+    "mountain",
+    "tower",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Pese a su aspecto divino es calmado y calculador, pero cuando ataca muestra una naturaleza salvaje y brutal y no se detiene hasta acabar con su objetivo. Expande el virus para reclamar territorio, impedir que otros Gore Magala completen su muda y dar paso a la siguiente generación; su aura oscurece la zona y enloquece incluso a monstruos como el Zinogre. Vence con facilidad a superdepredadores como el Seregios. La aparición de uno coincide con épocas de calamidad."
+ }
+]

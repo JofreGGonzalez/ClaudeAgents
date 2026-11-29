@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Seltas Reina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ReinaSeltas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Seltas_Queen_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Neopterones hembra incapaces de volar por sí solas, que liberan feromonas para atraer a los Seltas macho y someterlos. Aunque su caparazón es duro, las fauces con las que escupen mucosidad son débiles cuando quedan expuestas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un neopterón hembra enorme con aspecto de escarabajo, protegido por un exoesqueleto verde lustroso, a modo de armadura, con rayas claras y púas anaranjadas. A diferencia del macho, carece de alas, que perdió en el curso de su evolución. Cuatro de sus patas son como pilares que soportan su peso, y las delanteras, en forma de escudo, le sirven para excavar, sujetar presas y protegerse. Su larga cola segmentada acaba en una gran pinza, como la de una tijereta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es lenta, pero aprovecha su tamaño y su peso para defenderse. Ataca con su cola en pinza, con embestidas y con golpes laterales, y dispara ráfagas de proyectiles de agua, como un cañón, que causan plaga de agua y aturden. Sus feromonas atraen a los Seltas y también provocan mal olor. Unida a un Seltas, combina sus ataques con los de él: carga con su cuerno, usa sus alas como impulso o hace que la levante para dejarse caer sobre sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.271,42 cm",
+    "±1.791,55 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es uno de los monstruos dominantes del Monte Cielo, pero también vive en zonas templadas y tropicales como la Estepa Otoñal, la Selva Jurásica o el Vergel Eterno, siempre junto a algún Seltas.",
+   "iconos": [
+    "mountain",
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Vive en estrecha simbiosis con el Seltas: como no puede volar, él la transporta, y ambos se protegen mutuamente, sobre todo cuando ella duerme. Sin embargo, la Reina es muy violenta con su pareja: lo agarra por la fuerza y, cuando necesita energía, lo mata y lo devora, un caso único de canibalismo sexual. Si su Seltas muere, atrae enseguida a otro con sus feromonas."
+ }
+]

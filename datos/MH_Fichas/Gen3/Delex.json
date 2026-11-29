@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Delex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Delex.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Delex.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos carnívoros desérticos que viajan en bancos de cuatro o cinco. Los Delex suelen seguir a grandes depredadores con la esperanza de rapiñar carroña y se ven a menudo a bordo de surcadunas de cacería. Son muy sensibles al ruido.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a un pez con una gran aleta dorsal azulada, parecida a la de un pez vela. Su cabeza recuerda a la de un gavial, con un hocico alargado lleno de dientes cónicos y unos ojos saltones que brillan en rojo. Su oído es extremadamente sensible, hasta el punto de que los ruidos fuertes los aturden y los obligan a salir de la arena."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al igual que los Cephalos, «nadan» a través de la arena, dando grandes saltos mientras se desplazan en banco. Atacan con sus largas mandíbulas o escupiendo saliva mezclada con arena, que puede provocar la plaga de agua. Son ágiles y escurridizos, y en grupo son capaces de abatir presas mayores que ellos, como los Rhenoplos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±203,74 cm",
+    "±405,8 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en las zonas arenosas de los Llanos Arenosos, el Gran Desierto y las Dunas, donde se mueven bajo la arena como peces en el agua.",
+   "iconos": [
+    "desertRound",
+    "canyon2"
+   ]
+  },
+  "comportamiento": "Son ligeramente agresivos: atacan si un cazador o un monstruo se acerca, pero el banco huye si uno de sus miembros resulta herido o muerto. Aunque pueden cazar en grupo, prefieren seguir a los grandes depredadores, como el Jhen Mohran, para aprovechar sus restos, e incluso saltan a los surcadunas para atacar a quien se interponga. Anuncian sus cambios de zona con un grito parecido a una campana."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Zorah Magdaros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zorah Magdaros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Zorah_Magdaros_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un dragón anciano que surge de la tierra como un volcán. La Comisión de Investigación aún no ha averiguado ni hacia dónde se dirige ni por qué.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un colosal dragón anciano semiacuático del tamaño de una montaña, cubierto de una piel rocosa, escombros y magma endurecido. Tiene rasgos de tortuga: un caparazón montañoso en el lomo bajo el que puede replegarse y una boca con pico. Camina a cuatro patas, con las traseras más grandes que las delanteras. De su caparazón brotan sin cesar fuego, humo y lava, como un volcán andante. Tiene tres núcleos de magma en el lomo y un cuarto en la cabeza, sus puntos débiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su tamaño y su piel rocosa le dan una fuerza y una resistencia increíbles: atraviesa fortificaciones y terreno sin dificultad y es prácticamente inmune a los ataques normales, salvo a armas de asedio como balistas, cañones o el Dracomatador. Expulsa magma sin cesar por los cráteres de su cuerpo, lo que le permite lanzar una lluvia de bombas de lava, escupir enormes chorros de magma y fuego y aplastar con el peso de sus patas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±25.764,59 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Cruzó el océano durante la Migración de los Ancianos y fue interceptado en el Gran Desfiladero y el Torrente Eterno, rumbo al Lecho de los Ancianos.",
+   "iconos": [
+    "wave",
+    "canyon1",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es relativamente dócil y suele ignorar las amenazas, aunque causa enormes destrozos con solo desplazarse; si se le enfurece, responde con todo su peso. A lo largo de su larga vida acumula minerales en el caparazón, parte de los cuales se funden en la lava que lo nutre. En realidad, se dirigía al Lecho de los Ancianos para morir, perseguido por el Nergigante."
+ }
+]

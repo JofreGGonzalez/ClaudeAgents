@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Espinas",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Espinas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Espinas_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Wyverns voladores conocidos por las espinas rojas de su duro cuerpo verde, que les sirven de ataque y de defensa y mantienen a raya a sus enemigos, por lo que suelen verse tumbados descansando. Cuando presienten peligro, dilatan sus vasos sanguíneos, su piel enrojece y se desatan con una brutalidad notable.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Su cuerpo recuerda al de un Rath, pero más grande y musculoso, con una gruesa armadura verde apagado sembrada de espinas de un rosa intenso cargadas de veneno, que le brotan del cuerpo, las alas, la cola, las patas y la cabeza. De la frente le sale un largo cuerno rosado, como el de un Monoblos. Sus patas tienen cuatro garras rosas y las membranas de sus alas son verdosas. Al enfurecerse, la sangre afluye a su piel y aparecen venas rojizas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su piel es tan gruesa que lo hace casi invulnerable a la mayoría de los ataques. Lanza bolas de fuego mezclado con veneno que envenenan o paralizan, y casi todos sus golpes físicos envenenan por culpa de sus espinas. Usa su peso y su fuerza para arrollar a sus rivales y es capaz de arranques de velocidad sorprendentes para embestir con el cuerno. Enfurecido es más rápido y brutal, aunque su piel, más irrigada, se ablanda."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.477,2 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas boscosas y llenas de flores, como el Gran Bosque o el Campo Floral; en Kamura y Elgado aparece en la Jungla, el Templo Olvidado y el Bastión.",
+   "iconos": [
+    "thicket",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un wyvern volador inusualmente pasivo: casi siempre se le encuentra durmiendo y es tan resistente que sigue durmiendo aunque le ataquen, mientras sus espinas tóxicas hieren a los agresores. Incluso despierto responde con desinterés, paseando tranquilo y confiando en su coraza, hasta que el daño recibido le hace estallar en furia."
+ }
+]

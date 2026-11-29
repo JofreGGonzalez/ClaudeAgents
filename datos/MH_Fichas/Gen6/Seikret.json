@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Seikret",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Montura animal cuya agilidad excepcional proporciona al cazador un apoyo esencial cuando sale de caza. Gracias a su desarrollado sentido del olfato, lo guía por sí solo hasta su objetivo o hasta cualquier lugar que elija del mapa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un pequeño wyvern ave bípedo, parecido a un dromeosáurido emplumado y con rasgos del pájaro secretario, que recuerda a los chocobos de Final Fantasy. Tiene pico, patas fuertes, cola larga y brazos cortos que se despliegan como alas. Su plumaje suele ser verde con bordes morados, pero el color y el dibujo cambian según su dieta. Las hembras tienen cuernos más pequeños y colores más apagados. Los pollos son rechonchos, de plumón blanco y con un pequeño mechón en la cabeza."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Corre a gran velocidad sobre dos patas o a cuatro patas, según el terreno, y planea con las alas de los brazos. Su fino olfato le permite guiar a su jinete hasta el objetivo. No ataca, pero acompaña al cazador en combate: le permite usar la eslinga y las armas a distancia sobre la marcha, saltar desde su lomo para atacar y lo rescata rápidamente de situaciones peligrosas. Además, lleva un arma de repuesto en su funda."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cría en la aldea de Kunafa y acompaña a los cazadores por todas las regiones de las Tierras Prohibidas, de los Llanos Barlovento a las Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "forest",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es dócil y, como los Canyne de Kamura, parece trabajar solo con los cazadores, a los que sirve de montura y compañero. El pueblo de la arena de Kunafa lleva generaciones criándolos y conviviendo con ellos. Sus parientes artificiales, los Seikret Guardianes, son en cambio muy agresivos."
+ }
+]

@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Nergigante Regio",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nergigante Regio.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Ruiner_Nergigante_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Incontables batallas han endurecido a esta variante de Nergigante. Además de regenerarse, sus púas se vuelven más duras a medida que pierde fuerzas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Nergigante común en su constitución, pero con escamas y caparazón más oscuros y de brillo metálico. Su rasgo distintivo son unas púas negras metálicas que le crecen entre las púas óseas habituales, en los antebrazos, la nuca y las alas. Son mucho más duras y letales que las normales, pero no se regeneran con rapidez y tardan en alcanzar su tamaño completo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Endurecido por innumerables combates, supera físicamente al Nergigante común y es igual de implacable o más. Sus púas metálicas crecen poco a poco a medida que sufre daño y, cuando alcanzan su tamaño máximo, sus golpes con esas partes estallan en una metralla mayor que provoca sangrado. Suma dos nuevas caídas en picado, con las alas y con las patas delanteras. Empieza la lucha con sorprendente lentitud y se vuelve cada vez más brutal conforme avanza el combate."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.663,31 cm",
+    "±2.310,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha visto en todas las regiones del Nuevo Mundo, desde el Bosque Primigenio hasta el Arroyo de Escarcha y la Isla Origen.",
+   "iconos": [
+    "lakeRound",
+    "volcanic",
+    "SnowMountainRedondo",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es tan agresivo como el Nergigante común y caza con una ferocidad tremenda, pero muestra inteligencia y paciencia: no se lanza a por todas si no le conviene y está dispuesto a dejar que otros hagan el trabajo antes de abalanzarse para comer, en contraste con el hambre salvaje de su pariente. Como él, elimina a los monstruos que amenazan el equilibrio del entorno."
+ }
+]

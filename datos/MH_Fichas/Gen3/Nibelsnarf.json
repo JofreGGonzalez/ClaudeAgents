@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Nibelsnarf",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nibelsnarf.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Nibelsnarf_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Leviatanes que se han adaptado a vivir en áreas arenosas. Excavan por el desierto y localizan a la presa por el oído. Absorben así a la víctima y la arena alrededor con sus fauces. Los órganos con forma de agalla en la boca sirven para absorber nutrientes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda a una salamandra o un ajolote de cuerpo aplanado, como una raya, con una cabeza gigantesca de aspecto de tiburón y unas fauces enormes llenas de dientes afilados. Su lomo es duro y marrón, y su vientre, cian con marcas amarillas. Tiene los ojos en lo alto de la cabeza, un órgano abultado en la punta del hocico y, a los lados de las mandíbulas, unas agallas por las que expulsa arena y absorbe nutrientes. Guarda cierta semejanza con el Gobul."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada bajo la arena como los wyverns nadadores, localiza a sus presas por el oído y ataca desde abajo a gran velocidad con mordiscos y cargas con la boca abierta. Sus potentes pulmones le permiten aspirar arena junto con la presa y expulsarla después como un túnel de viento que provoca la plaga de agua; también lanza nubes de arena por las agallas de la nuca contra quien lo ataque por detrás. Enfurecido, resopla arena por la nariz."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.808,1 cm",
+    "±4.693,15 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las dunas de las zonas desérticas, como los Llanos Arenosos, el Desierto y las Dunas, perfectamente adaptado a la vida bajo la arena.",
+   "iconos": [
+    "desertRound",
+    "canyon2"
+   ]
+  },
+  "comportamiento": "Es un depredador de emboscada: se entierra y se camufla como una duna más, delatado solo por pequeños soplos de arena, mientras espera a su presa. Es famoso por su voracidad y se traga sin miramientos cualquier criatura u objeto, junto con grandes cantidades de arena. Caza Rhenoplos y Apceros, cuyos caparazones tritura con sus potentes mandíbulas."
+ }
+]

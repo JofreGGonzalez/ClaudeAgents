@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Girros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Girros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Girros_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Monstruos que atacan en grupo aprovechando a su favor los gases letales del Valle Putrefacto. Son conocidos por mutilar a sus víctimas con sus colmillos paralizantes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son wyverns de colmillos de cuerpo alargado y aspecto de serpiente o de dragón de Komodo, con una cabeza y una capucha que recuerdan a las de una cobra. Sus escamas son de un negro azulado como el ónice, con franjas amarillas en el cuello y pequeñas marcas del mismo color sobre los ojos. A los lados del cuello tienen órganos rojos parecidos a branquias, y de su ancha boca sobresalen dos grandes colmillos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus colmillos inyectan un veneno paralizante con el que inmovilizan a sus presas; en grupo, sus mordiscos repetidos llegan a paralizar incluso a monstruos grandes. Son ágiles y, cuando les afecta el efluvio del Valle Putrefacto, su torso se cubre de una sustancia marrón, sus ojos se vuelven blancos y opacos, se tornan aún más agresivos y transmiten el efluvio con sus ataques."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan el Valle Putrefacto, un valle de restos en descomposición cubierto de gases tóxicos que estos monstruos toleran y aprovechan para cazar.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Viven en manadas numerosas lideradas por un Gran Girros. Pese a su tamaño, son atacantes implacables en grupo y se abalanzan sobre cualquier monstruo grande que haya caído o esté inmovilizado. Como los Jagras, huyen cuando muere uno de sus compañeros."
+ }
+]

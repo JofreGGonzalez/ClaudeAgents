@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Bishaten Sanguina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bishaten Naranja Sanguíneo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Blood_Orange_Bishaten_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie que debe su nombre a su pelaje rojizo. Curiosa por naturaleza, llega a acercarse a los asentamientos humanos. Guarda en su bolsa ventral piñas combustibles y escupe un aliento de fuego concentrado, aunque más peligrosas que el aliento son las piñas que prende con él.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Bishaten, por lo tanto, comparte casi todas sus características: aspecto simiesco con rasgos de pájaro, alas emplumadas en los brazos, cola acabada en una «mano» y bolsa en el vientre. Se diferencia de él por su plumaje y su pelaje, naranjas y negros en lugar de azules y blancos, con la punta de las alas y los mechones amarillos, el lomo blanco y la piel roja. Si el Bishaten se inspira en el tengu, esta subespecie parece basada en el daitengu o tengu rojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su gran diferencia es que escupe fuego. En lugar de caquis, lanza piñas muy explosivas que prende con su aliento o que estallan por el impacto; las hace girar a su alrededor como peonzas o las deja clavadas en el suelo como minas para detonarlas después. Conserva la agilidad acrobática de su pariente, maneja la cola con más destreza, encadenando varios golpes, y se sostiene sobre ella, posición en la que se le puede derribar."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±832,31 cm",
+    "±1.054,26 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hábitat original es el Bastión de Elgado, pero se le ha visto también en el Templo Olvidado y los Llanos Arenosos, desplazado por la llegada de los Tres Señores.",
+   "iconos": [
+    "desertRound",
+    "mountain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es solitario y agresivo, curioso hasta el punto de acercarse a los asentamientos humanos, y conserva la astucia de su pariente: si se le provoca, responde con fuego, e incluso ataca a otros Bishaten y les lanza piñas explosivas por diversión. Es lo bastante fuerte como para empatar con un Almudron, pero debe cuidarse de amenazas como el Rathalos o el Gore Magala Caótico."
+ }
+]

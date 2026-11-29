@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Jaggia",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jaggia.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Jaggia_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Jaggis hembras que viven en grupo. Se apiñan alrededor del nido para defenderlo y criar a los jóvenes. Menores que los machos adultos, pero mayores y más fuertes que los jóvenes. También actúan a las órdenes del individuo alfa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son las hembras de la especie Jaggi, notablemente más grandes y robustas que los machos jóvenes. Su color es mayormente lila azulado, con zonas anaranjadas en las extremidades y los costados del cuello y el vientre de color crema. Su cola carece de púas y termina en un suave plumón, que les sirve para incubar los huevos. Sus gorgueras son menos llamativas y cuelgan lánguidamente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son más resistentes y fuertes que los Jaggi jóvenes y su cuerpo más voluminoso les permite cubrir un área de ataque mayor. Además de morder, golpean con la cadera. Cooperan estrechamente con el resto de la manada y con el macho alfa durante el combate, aunque suelen dedicar bastante tiempo a ladrar a la amenaza antes de atacar. Como los Jaggi, temen al fuego."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±517,8 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Comparten el territorio de los Jaggi en zonas templadas y desérticas, como la Isla Desierta o los Llanos Arenosos, pero rara vez se alejan del nido.",
+   "iconos": [
+    "beach",
+    "lakeRound",
+    "desertRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Suelen quedarse dentro del nido o en sus cercanías, donde se encargan de defenderlo y de cuidar a las crías. Cuando no hay ninguna amenaza se tumban en el suelo a descansar, algo poco habitual en otros monstruos pequeños. Obedecen al macho alfa, el Gran Jaggi, que puede llamarlas para que lo apoyen, y atacan a cualquier monstruo que se acerque demasiado a su refugio."
+ }
+]

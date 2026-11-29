@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Rompopolo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rompopolo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rompopolo_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Wyverns brutos moteados oriundos de la Cuenca Oleosa. Con la cola inyectan gas en la tierra y provocan explosiones para alimentarse de las pequeñas criaturas que salen a la superficie. El gas tóxico de su lengua debilita a sus presas, a las que rematan con más explosiones.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto de aspecto extraño, más delgado que sus parientes, con brazos cortos, patas traseras grandes y una cola poderosa. Su piel es morada y azul oscuro. Tiene un pico largo y afilado, como el de un colibrí o la trompa de un mosquito, con una lengua larga que se bifurca, ojos rojizos sin párpados, garras delanteras largas como las de una mantis y almohadillas de geco en los pies. Cabeza, lomo y cola llevan sacos de gas elásticos con espiráculos, y la cola acaba en un aguijón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce dos tipos de gas que almacena en sus sacos: el de la cabeza es venenoso y lo rocía con la lengua en barridos o chorros a distancia; el de la cola es explosivo y lo inyecta en el barro y el aceite con el aguijón, provocando estallidos de brea bajo los pies de sus víctimas. También azota con la lengua, corta con las garras y golpea con la cola. Si se le dañan los sacos, se desinflan y pierde estos poderes."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.066,05 cm",
+    "±1.497,27 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "En las Tierras Prohibidas prefiere las pozas de fango oleoso de la Cuenca Oleosa, donde se oculta para emboscar; en el Viejo Mundo se sabe que habita en zonas pantanosas.",
+   "iconos": [
+    "volcano",
+    "forest"
+   ]
+  },
+  "comportamiento": "Es muy territorial y no duda en pelear con otros de su especie. Se oculta en el fango para emboscar a sus presas y aprovecha sus explosiones para sacar a la superficie a pequeñas criaturas con las que alimentarse. Se disputa el territorio con el Ajarakan, contra el que suele perder. Es uno de los pocos monstruos a los que los habitantes de las Tierras Prohibidas llaman por su nombre."
+ }
+]

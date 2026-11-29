@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Anjanath Fulgúreo Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Anjanath Fulgúreo Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Fulgur_Anjanath_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral e imbuida con la energía del Anjanath Fulgúreo. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern. Usa los rayos de su cuerpo para atacar y para potenciarse e infligir mordiscos devastadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Anjanath Fulgúreo, por lo que conserva su silueta de wyvern bruto y sus grandes fauces. Se diferencia por las marcas blancas de la cabeza y el cuerpo, las venas azules luminosas que lo recorren y los ojos completamente negros, comunes a todos los Guardianes. Junto con el Odogaron Ébano Guardián, es el único constructo basado en una subespecie."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha como el Anjanath Fulgúreo: embiste con las mandíbulas cargadas de electricidad y escupe mucosidad electrificada. Como los demás Guardianes, se potencia con la leche de wyvern: sus mordiscos provocan explosiones de gran alcance y crean cristales de wylact que detona con sus rayos. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.465,34 cm",
+    "±2.058,07 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca a cualquier cosa con la que se cruza; compite por el territorio con el Doshaguma Guardián y el Rathalos Guardián. Fue creado por la antigua civilización de Wyveria y ha despertado en los últimos años. Por su naturaleza artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza."
+ }
+]

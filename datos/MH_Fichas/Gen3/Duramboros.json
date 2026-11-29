@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Duramboros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Duramboros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Duramboros_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Wyverns brutos gigantes con cola en forma de martillo. Sobreviven de árboles caídos o marchitos. Suelen usar la cola para derribarlos. Dicen que los bultos de su lomo actúan como fuente de energía.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme wyvern bruto bípedo, voluminoso y de aspecto bovino, con patas traseras robustas y musculosas y pequeñas patas delanteras. Su gruesa piel marrón rojiza forma pesados pliegues y tiene una hilera de placas acorazadas en el lomo y la cola. Destacan su enorme cola en forma de maza, sus dos cuernos amarillos y dos grandes jorobas donde acumula grasas ricas en energía. Por su vida lenta, le crecen musgo, algas y hongos sobre el lomo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa la cola de martillo y los cuernos, como los de un carnero, para empujar y derribar los árboles débiles o muertos de los que se alimenta, y también para defenderse: golpea el suelo con la maza, carga y embiste con los cuernos. Su habilidad más sorprendente es girar sobre sí mismo como una peonza, usando la cola de contrapeso, para lanzarse por los aires y aplastar a su atacante con todo su peso. Enfurecido, sus jorobas expulsan vapor."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±1.317,84 cm",
+    "±2.611,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Por su dieta, vive en zonas muy boscosas, como el Bosque Inundado o las Cumbres Borrascosas, y también se ha visto en la Isla Desierta.",
+   "iconos": [
+    "lakeRound",
+    "forest",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es herbívoro y se alimenta sobre todo de troncos caídos y madera podrida. Suele ser dócil, pero si se le provoca se vuelve extremadamente territorial y agresivo, como el Diablos, y ataca a cualquier intruso que le moleste. Cuando duerme, cubierto de musgo y hongos, puede confundirse con una pequeña montaña."
+ }
+]

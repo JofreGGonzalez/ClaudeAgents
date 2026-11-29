@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Ceratonoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ceratonoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Ceratonoth_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Famosos por sus enormes rebaños. Durante las tormentas de arena, los machos usan sus grandes púas para desviar los rayos, y a veces se les forma fulgorita en el cuerpo. Ante un gran depredador, reaccionan rápido para poner a salvo al resto del rebaño.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son herbívoros cuadrúpedos de aspecto reptiliano que se asemejan a pangolines. Tienen un hocico largo y el lomo cubierto de escamas superpuestas de color pardo amarillento. Su cola, casi tan grande como el cuerpo, cuelga baja y está protegida por placas anchas. Los machos son más oscuros y lucen tres grandes púas sobre el lomo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen capacidad de ataque y su defensa es la huida en manada. Las púas de los machos actúan como pararrayos: atraen las descargas de las tormentas y las conducen al suelo, protegiendo a las hembras y a las crías. Este proceso puede fundir la arena y dejarles fulgorita adherida al cuerpo."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en la sabana de los Llanos Barlovento. En la sequía cruzan las cuevas hacia el desierto en busca de agua, y en la bonanza vuelven a las praderas con sus crías.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Son dóciles y viven en grandes rebaños de machos, hembras y crías. Durante las mareas de arena se agrupan alrededor de los machos, que los guían a un lugar seguro cuando aparece un depredador. Son presa habitual del Doshaguma y del Rey Dau, y los Bulaqchi los asaltan en las cuevas. Por su calma, pequeñas aves (picaescamas) se posan en su lomo."
+ }
+]

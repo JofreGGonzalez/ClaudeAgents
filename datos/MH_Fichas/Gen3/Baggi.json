@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Baggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Baggi.png",
+  "icono": "Monster Hunter/Monstruos/MHST2-Baggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro muy inteligentes y carnívoros que cazan en grupo. Sus escamas azules y su penetrante mirada son características. Secretan un fluido tranquilizante que neutraliza hasta a humanos durante varios segundos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Similares a los Jaggi, son pequeños wyverns que recuerdan a los dromeosáuridos. Su piel es mayormente azul, con el vientre grisáceo y una franja amarilla entre ambos colores. Tienen pequeñas crestas craneales, ojos rasgados amarillos y penachos de pelaje negro en la nuca, sobre los hombros y, sobre todo, en la cola. A diferencia de los Jaggi, no presentan dimorfismo sexual."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Escupen un fluido tranquilizante que adormece a sus víctimas durante unos segundos; uno solo no basta para dormir a una criatura grande, pero si son muchos pueden llegar a conseguirlo. Comparten los ataques de sus primos Jaggi, mordiscos, embestidas y coletazos, pero son más violentos: apenas pierden tiempo siseando y se lanzan sobre los cazadores sin previo aviso."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±389,4 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hogar principal es la gélida Tundra, aunque también se han visto en las Islas Heladas y en la Isla Desierta.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "beach"
+   ]
+  },
+  "comportamiento": "Viven en pequeños grupos dirigidos por un macho alfa, el Gran Baggi. Cazan en grupo: acorralan a la presa entre todos y la dejan inconsciente con su fluido somnífero antes de matarla. Son mucho más agresivos que los Jaggi y no dudan en atacar a cualquier intruso que entre en su territorio."
+ }
+]

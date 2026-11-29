@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Ceadeus Barba Dorada",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Goldbeard Ceadeus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Goldbeard_Ceadeus_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Subespecie de Ceadeus muy rara que habita en ruinas de las profundidades marinas. La luz dorada que desprende embellece a esta leyenda. Por desgracia, no se sabe mucho sobre su parentesco con los Ceadeus comunes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Ceadeus, por lo tanto, comparte casi todas sus características. Parece un Ceadeus completamente adulto: es de color más oscuro, con escamas negras y doradas que le dan aspecto de reliquia, el vientre marrón oscuro y una barba más abundante. A diferencia del Ceadeus común, sus dos cuernos son grandes y simétricos, y le cubren por completo los ojos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques son parecidos a los del Ceadeus común, pero mucho más fuertes. Dispara su chorro de agua a presión tanto en vertical como en horizontal, barriendo de derecha a izquierda, y es capaz de subir rápidamente a lo alto de las ruinas para lanzar desde allí un chorro que cubre una gran área. Por su tamaño, también golpea con el cuerpo, la cola y las aletas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±5.837,2 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha confirmado su existencia en lo más profundo de la Ruina Submarina, donde prefiere permanecer, lejos de la superficie.",
+   "iconos": [
+    "wave",
+    "coral"
+   ]
+  },
+  "comportamiento": "Se sabe muy poco de su forma de vida. Se cree que es en realidad un Ceadeus muy longevo cuya piel cambió de color con la edad, aunque su parentesco con los Ceadeus comunes no está confirmado. Permanece en las profundidades, donde caza ayudado por la luz que desprende."
+ }
+]

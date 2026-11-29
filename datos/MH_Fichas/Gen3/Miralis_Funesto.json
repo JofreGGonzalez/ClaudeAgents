@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Miralis Funesto",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dire Miralis.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Algunas leyendas consideran a este gran dragón la fuerza destinada a destruir el mundo, mientras otras afirman que es el gigante que dio nacimiento a la creación. ¿Hay alguna manera para los meros humanos de calmar esta furia interminable?",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano gigantesco y semiacuático, de color negro, con una postura que recuerda a la del Fatalis: extremidades cortas, cuello y cola largos. Su cuerpo está lleno de una sustancia parecida al magma que se acumula en núcleos brillantes en el pecho, los hombros y la base de la cola, y le recorren venas incandescentes que le dan aspecto de volcán viviente. Sus «alas», inútiles para volar, tienen orificios como cráteres, y su cabeza luce una gorguera y un hocico respingón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha tanto en el agua como en tierra. Expulsa proyectiles y lluvias de magma por los cráteres del cuello, las alas y la cola, que también le sirven para liberar el exceso de magma, y escupe fuego por la boca, incluso un proyectil que levanta un gran tornado de llamas. Por su tamaño aplasta a sus enemigos con el cuerpo y las patas. Su temperatura es tan alta que hace hervir el océano y mata a todo ser vivo a su alrededor."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±6.288 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se conoce en el Mar Contaminado, cuyas aguas se han vuelto negras por su presencia; probablemente necesita este mar poco profundo para refrescar su cuerpo cuando se sobrecalienta.",
+   "iconos": [
+    "wave",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Apenas se sabe nada de su biología; las leyendas lo describen como un ser que siembra la destrucción allá por donde pasa. Como el Fatalis y sus parientes, es muy agresivo y territorial. Su mera presencia arrasa ecosistemas enteros y los convierte en páramos estériles, y se sabe que ataca y hunde islas enteras sin motivo aparente."
+ }
+]

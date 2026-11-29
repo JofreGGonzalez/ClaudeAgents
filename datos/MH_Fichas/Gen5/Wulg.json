@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Wulg",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Wulg.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Wulg_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Pequeños wyverns de colmillos del Arroyo de Escarcha que acechan a sus presas en manada con gran insistencia y atacan incluso a enemigos mucho más grandes que ellos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Parecen un cruce entre lobo y tejón, con el cuerpo esbelto y flexible de un mustélido como la comadreja. Están cubiertos de un denso pelaje blanco con la cabeza, el lomo y las patas negros y rayados, al estilo de una mofeta, y tienen una cola larga y muy peluda. Su hocico es alargado y en las patas ocultan, entre el pelo, unas largas garras azules ligeramente curvadas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se abalanzan sobre sus enemigos con saltos y mordiscos, y su cuerpo flexible les permite un ataque acrobático en el que se enroscan alrededor de la víctima, como una serpiente, para inmovilizarla mientras la desgarran. Cuando aparece un monstruo grande, se esconden bajo la nieve."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan las tierras heladas del Arroyo de Escarcha, donde su pelaje denso les protege del frío y la nieve les sirve de escondite.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son carnívoros sociales que cazan en manada, como los lobos, y persiguen a sus presas con tenacidad. Atacan a los cazadores que se cruzan en su camino, aunque no los buscan activamente, y aprovechan cualquier descuido para lanzarse sobre rivales más fuertes. Ante monstruos más grandes, prefieren huir y ocultarse."
+ }
+]

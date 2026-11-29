@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Kushala Daora Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kushala Daora elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Kushala_Daora_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Kushala Daora que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: domina tormentas destructivas y acorrala a sus presas con un arsenal más variado que el de su pariente. En el colmo de su ira entra en su estado elevado y su cuerpo empieza a brillar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Kushala Daora común, pero con la mayor parte del cuerpo oscurecida; solo la cabeza, las alas y el torso conservan su color gris metálico. Como los demás dragones ancianos elevados, está cubierto de heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción, su físico y sus ataques de viento han mejorado de forma espectacular: lanza ráfagas de viento con sus zarpazos, provoca enormes explosiones de aire y dispara rayos que hacen brotar géiseres de viento del suelo. En su estado elevado, su viento adquiere un tono dorado y lo envuelve un aura de viento aún más intensa teñida de llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón",
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.747,7 cm",
+    "±2.388,52 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en las Islas Heladas, los Llanos Arenosos, las Fuentes Infernales, la Jungla y el Bastión.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "desertRound",
+    "thicket",
+    "castle"
+   ]
+  },
+  "comportamiento": "Se comporta como el Kushala Daora común, pero es mucho más feroz tras haber sobrevivido a la infección de los Qurio y haberse apropiado de su energía. Su poder, su agresividad y su naturaleza anómala lo convierten en una amenaza grave para el ecosistema, por lo que el Gremio ordena abatirlo de inmediato."
+ }
+]

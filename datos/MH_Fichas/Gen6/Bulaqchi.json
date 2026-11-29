@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Bulaqchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bulaqchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Bulaqchi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Neopterones que forman enjambres para subyugar a sus presas, a las que disuelven desde dentro. Inoculan jugos digestivos en los cadáveres con sus bocas en forma de aguja, pero cualquier ruido fuerte basta para inmovilizarlos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerdan a mosquitos gigantes incapaces de volar, con el exoesqueleto amarillo o amarillo verdoso. Tienen grandes ojos compuestos, una boca larga en forma de aguja y pequeñas antenas plumosas como las de las polillas. Su abdomen está cubierto de largos pelos negros que cuelgan como una red y forman una especie de cola. Las patas delanteras les sirven también como órganos sensoriales."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son lentos, pero atacan en enjambre con picotazos, golpes y embestidas, y pueden saltar sobre su víctima para inmovilizarla. Con la boca inyectan jugos digestivos que licuan los tejidos para sorberlos. La gran sensibilidad de sus patas delanteras es también su punto débil: el ruido de una cápsula chillona o de una noctiluca los deja aturdidos."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en enjambres en las cuevas de los Llanos Barlovento, donde se posan en paredes y techos para descansar tras alimentarse.",
+   "iconos": [
+    "cave",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan todo lo que se les acerca. Tienden emboscadas a las manadas de herbívoros que entran en las cuevas, dejándose caer desde el techo, y también se alimentan de carroña. Después de comer quedan hinchados y torpes. A su vez son presa del Chatacabra, que los atrapa con su larga lengua pegajosa."
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Deviljho Salvaje",
+  "titulo_png": "Monster Hunter/Frames/Titulo_DeviljhoFeroz.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Savage_Deviljho_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una variante mutada de Deviljho, enajenado por su hambre insaciable. Intentará comerse a todo lo que vea.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una variante del Deviljho que siempre presenta el aspecto de su contraparte enfurecida: los músculos hinchados y enrojecidos que dejan ver viejas cicatrices. Sus escamas son algo más oscuras y los colmillos de su cola son rojo sangre. Cuando se enfurece aún más, una neblina roja oscura de energía de dragón le envuelve el rostro y el lomo, sus ojos se tiñen de rojo sangre y su piel adquiere un tono marrón claro."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es más rápido, fuerte y tenaz que el Deviljho común. La energía de dragón que emana de su cuerpo le permite usar su aliento en cualquier momento, sin necesidad de enfurecerse, con mayor potencia y alcance, y encadena mordiscos laterales y saltos en combinaciones voraces. Vive en un estado de furia casi permanente que puede intensificarse aún más en combates largos, lo que aumenta su poder ofensivo pero lo vuelve más vulnerable."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.803 cm",
+    "±4.097,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Deviljho común, no tiene territorio fijo y puede aparecer sin previo aviso en cualquier zona de caza, del desierto a la Tundra o el Volcán.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "volcano",
+    "desertRound",
+    "beach"
+   ]
+  },
+  "comportamiento": "Es aún más brutal y agresivo que el Deviljho común: un hambre constante lo mantiene en un frenesí enloquecido permanente. Ataca indiscriminadamente a todo lo que ve, sin importar su tamaño o su fuerza, e intenta despoblar ecosistemas enteros para saciar su apetito."
+ }
+]

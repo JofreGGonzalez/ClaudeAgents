@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Duramboros Herrumbroso",
+  "titulo_png": "Monster Hunter/Frames/Titulo_DuramborosOxidado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Rust_Duramboros_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Subespecie de Duramboros color óxido con una cola en forma de hacha. La cola es perfecta para vivir en el desierto, pues aparta la arena cada vez que se mueve. Pese al calor, permanecen activos durante largos periodos de tiempo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Duramboros, por lo tanto, comparte casi todas sus características. Se diferencia por su coloración rojiza, de tono cobre rosado, fruto de la arena y la tierra que cubren su piel marrón, por sus cuernos algo más grandes y, sobre todo, por su cola, rematada en una maza ancha en forma de hacha en lugar del martillo redondeado de su pariente. Sus jorobas y su gruesa cola almacenan grasa y nutrientes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cola en forma de hacha es perfecta para apartar la arena y desenterrar los árboles secos de los que se alimenta, y le da mayor control en sus golpes. La arena acumulada en ella se pega a quien recibe el golpe y lo deja embarrado. Gracias a las reservas de grasa de sus jorobas y su cola, puede pasar meses sin comer ni beber y permanecer activo durante mucho tiempo pese al calor."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±2.116,05 cm",
+    "±4.454,84 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha adaptado a las duras condiciones de los Llanos Arenosos, un entorno insólito para una bestia tan grande y pesada, donde vaga por las zonas arenosas.",
+   "iconos": [
+    "desertRound",
+    "canyon2"
+   ]
+  },
+  "comportamiento": "Es herbívoro y recorre las zonas arenosas en busca de árboles secos que desentierra con la cola para alimentarse. Como no lo recubren el musgo y las algas de los bosques, el adulto conserva en gran medida su aspecto juvenil. Al parecer, su color varía según el terreno en el que vive."
+ }
+]

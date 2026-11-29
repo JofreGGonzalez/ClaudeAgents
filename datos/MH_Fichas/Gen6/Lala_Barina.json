@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Lala Barina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lala Barina.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Lala_Barina_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un temnoceran que habita el Bosque Escarlata. Su tórax, que puede abrir a voluntad, parece una rosa floreciente. Si se altera, abre sus cerdas como una flor letal y con ellas paraliza todo lo que toca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un temnoceran de tamaño parecido al Nerscylla, pero de aspecto mucho más elegante: exoesqueleto negro y un denso pelaje blanco en el cuerpo y las patas. Sus patas son finas y llenas de espinas, y el primer par se abre en tres garras afiladas. Tiene una cabeza de avispa con grandes ojos y quelíceros, y un aguijón retráctil en el abdomen. Al enfurecerse, este se abre y muestra un mechón de pelos rojos con forma de rosa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se mueve con rápidas piruetas, como una bailarina, y se detiene a menudo antes de atacar con garras, patas, mandíbulas y aguijón. Sus fluidos contienen un agente neurálgico que, mezclado con agua, forma los flósculos, cerdas en forma de pétalo que dispara para paralizar. Teje una seda roja y luminosa con la que ata a sus presas, se desplaza y se cuelga en su nido para balancearse y lanzarse sobre su víctima."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±621,88 cm",
+    "±866,44 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Bosque Escarlata, donde teje enormes nidos de seda roja, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "forest",
+    "thicket",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un depredador que construye grandes nidos rojos en el Bosque Escarlata y marca su territorio esparciendo flósculos paralizantes, cuya presencia delata que anda cerca. Atrapa a sus presas con la seda o las paraliza con sus cerdas. Compite con el Doshaguma por el territorio."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Giggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Giggi.png",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Giggi.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Larvas de wyvern. Muy fecundas. Sobreviven en cualquier entorno oscuro. Son sensibles a la luz y el calor, por lo que evitarán las antorchas. También absorben la sangre de otros animales y la convierten en toxinas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son la forma larval del Gigginox, y por eso se clasifican como wyverns voladores pese a no tener alas: son los únicos monstruos pequeños de esta clase. Parecen sanguijuelas, con el cuerpo gris azulado con marcas moradas, unos bracitos rechonchos y una boca redonda llena de dientes pequeños y afilados, que se abre de par en par al atacar. Nacen de grandes glóbulos orgánicos llamados «sacos de Giggi»."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Detectan a sus presas por el calor corporal, saltan sobre ellas y se aferran con sus dientes para succionarles la sangre. Producen un veneno propio muy débil, así que la sangre les sirve para alimentarse, crecer y fabricar sus toxinas: tras succionar lo suficiente llegan a doblar su tamaño y atacan con veneno. Se desplazan reptando y, si se les golpea con una antorcha, se entierran."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±98,6 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Aunque sus progenitores viven sobre todo en la Tundra, los Giggi y sus sacos aparecen en todo tipo de lugares oscuros y húmedos: cuevas, charcas y carroña, desde el Volcán hasta el Bosque Inundado.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo",
+    "lakeRound",
+    "volcano"
+   ]
+  },
+  "comportamiento": "No son especialmente agresivos, pero sí muy glotones: persiguen e intentan engancharse a cualquier criatura que consideren una presa, incluidos los cazadores. Rehúyen la luz y el calor, por lo que huyen ante una antorcha. Son muy fecundos, lo que les permite proliferar con rapidez en cualquier rincón oscuro."
+ }
+]

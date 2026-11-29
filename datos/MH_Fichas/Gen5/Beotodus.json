@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Beotodus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Beotodus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Beotodus_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un wyvern nadador que usa la afilada cresta de su cabeza para cortar el suelo helado y nadar libremente por la nieve. A menudo se le ve lanzando nieve a sus presas con las aletas de sus patas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Comparte la estructura corporal del Lavasioth y del Jyuratodus, con los que está estrechamente emparentado: cuerpo rechoncho y aletas cortas. Su cráneo, en cambio, es único: una cabeza estrecha, de intensos ojos verdes, armada con un gran cuerno negro que apunta hacia delante y hacia arriba. Sus escamas son negras, amarillas en el vientre y la cabeza, y tiene una aleta dorsal de tiburón y dos pequeñas aletas como orejas. Se recubre de nieve para proteger sus puntos débiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada a través del hielo y la nieve profunda como si fueran agua, abriéndose paso con su cuerno, y emerge a gran velocidad para lanzar ataques fugaces y potentes, como el Agnaktor. Lanza nieve con las aletas de las patas para provocar la plaga de hielo. Su capa de nieve le protege; si la pierde queda mucho más expuesto hasta que vuelve a cubrirse. Es sensible a los ruidos fuertes."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.945,78 cm",
+    "±2.044,26 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en el Arroyo de Escarcha, cuyos campos de nieve profunda recorre como si fueran un mar.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un depredador agresivo que caza por sorpresa: acecha bajo la nieve y salta sobre las presas que avanzan con dificultad por ella. Los jóvenes Boaboa demuestran su valor cazándolo en un rito de iniciación, y en su aldea se conserva un cráneo gigante de Beotodus."
+ }
+]

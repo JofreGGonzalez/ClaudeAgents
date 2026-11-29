@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gran Jagras",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Jagras.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Great_Jagras_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "El líder de una manada de Jagras. Son muy voraces: cuando tienen hambre atacan incluso a monstruos más fuertes que ellos, y tras engullir una presa su vientre se hincha hasta alcanzar proporciones increíbles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es mucho más grande que los Jagras y recuerda a una iguana: escamas amarillas con detalles naranjas, vientre azulado, patas robustas con grandes garras y largas espinas en el lomo. Lleva una melena de pelo en forma de rastas y tiene un gran saco en la garganta, como un sapo. Su boca se abre enormemente para tragar presas enteras y su estómago tiene una capacidad asombrosa, hasta el punto de deformar todo su cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con el estómago vacío ataca con mordiscos, zarpazos y coletazos; tras devorar una presa, aprovecha su enorme peso para aplastar a sus enemigos rodando o dejándose caer sobre ellos. Si recibe demasiado daño con el vientre hinchado, escupe todo lo que ha comido, y en raras ocasiones vomita sobre sus agresores. Al arrastrar la barriga deja surcos en el suelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±976,60 cm",
+    "±1.590,99 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es uno de los depredadores del Bosque Primigenio, donde caza entre la espesura junto a su manada; también aparece en las Tierras Destino.",
+   "iconos": [
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Lidera la manada de Jagras y regurgita parte de lo que come para alimentarla. Es tranquilo con los cazadores y solo ataca si se le provoca, pero agrede al Anjanath en cuanto lo ve. Caza Aptonoth y Kestodon. Ocupa un lugar bajo en la cadena alimentaria del bosque: pierde sus disputas territoriales con el Anjanath y el Rathalos, y el Deviljho llega a usarlo como arma."
+ }
+]

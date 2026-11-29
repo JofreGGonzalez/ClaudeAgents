@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Ibushi de Viento",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ibushi la Serpiente Viento.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Wind_Serpent_Ibushi_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "¿Dónde está mi reina? ¿Dónde está mi señora?\nSoy tempestad encarnada y desataré furia asoladora\npara encontrarnos por fin en el filo de la aurora.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el macho de la especie de la Narwa de Trueno, inspirado en el fūjin, el dios del viento japonés. Tiene un cuerpo largo de leviatán, brazos desarrollados, patas traseras como aletas y fauces dobles que se abren en varias partes. Su piel lisa está adornada por una coraza dura, espinosa y azul clara, con cuernos estrechos que apuntan hacia arriba y hacia delante. En los brazos, el lomo, el pecho y la cola tiene sacos de viento marcados por «branquias» luminosas. Es la menor de las dos serpientes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus sacos producen un gas especial que expulsa por las branquias para volar libremente, incluso boca abajo, y controlar el viento. Combinado con el elemento dragón que genera, lanza ráfagas de viento dracónico, un chorro de aire a presión por la boca, tornados y corrientes ascendentes que lanzan por los aires a sus enemigos, y levanta rocas para arrojarlas. Es también muy fuerte físicamente y allí donde va desata tormentas que arrancan árboles y arrasan el paisaje."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.068,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Surca los cielos sin rumbo fijo en busca de su pareja; se le ha visto sobre la Fortaleza y en el Palacio Coralino, donde se reúne con la Narwa.",
+   "iconos": [
+    "castle",
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Cada cincuenta años emerge para aparearse y vaga sin descanso buscando a su «reina», ajeno a todo lo demás salvo a lo que se cruce en su camino. Sus vientos aterrorizan a los monstruos, que huyen en masa hacia Kamura y causan el Frenesí; los pocos que sobreviven a sus tormentas se convierten en monstruos Apex, que aun así le temen. Al reunirse con la Narwa custodia el nido y le cede su fuerza vital, lo que probablemente le cuesta la vida."
+ }
+]

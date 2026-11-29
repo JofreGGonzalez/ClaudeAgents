@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Raphinos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Raphinos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Raphinos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Dracoalados que viven en los Altiplanos Coralinos. Se agrupan para robar los huevos de otros animales, pero al hacerlo se exponen a la atención de depredadores más grandes y feroces.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerdan a un loro o a un pterosaurio tapejárido. Son parientes de los Mernos y los Noios, pero tienen el cuerpo más rechoncho, cubierto de un pelaje rosado claro, y las alas más cortas. De sus alas y su cola cuelgan unos mechones alargados con forma de cinta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen armas naturales destacables y su principal defensa es la bandada. Vuelan en grupo coordinado: si uno cambia de rumbo, los demás lo siguen, lo que los cazadores aprovechan para guiar a la bandada, y con ella a sus depredadores, hacia donde les interesa. Como otros dracoalados, pueden cargar a un cazador en vuelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en los Altiplanos Coralinos, donde se alimentan de los huevos de los corales terrestres; algunos ejemplares, afectados por el efluvio, se encuentran en el Valle Putrefacto.",
+   "iconos": [
+    "coral",
+    "forest"
+   ]
+  },
+  "comportamiento": "Son sociales y pacíficos: recorren los corales en grandes bandadas, comen fruta de los árboles y los huevos que liberan los corales, y asaltan los nidos de monstruos grandes para robar huevos. Por su posición baja en la cadena alimentaria, son la presa favorita del Legiana y también los caza el Tzitzi-Ya-Ku. Los del Valle Putrefacto, enfermos por el efluvio, se vuelven agresivos con los cazadores."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Chatacabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chatacabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Chatacabra_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Una gran especie de anfibio que aprovecha su pegajosa saliva para adherirse piedras a las extremidades delanteras con el fin de potenciar sus ataques. Con su larga lengua atrapa y devora presas como los Bulaqchi.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un anfibio de patas delanteras enormemente fuertes, con una postura y una forma de moverse que recuerdan a las bestias con colmillos simiescas, como el Rajang. A diferencia de los anfibios pequeños, su piel está cubierta de escamas rígidas de color turquesa con dibujos negros, que le evitan perder humedad. Su mandíbula inferior tiene púas, como la de un Deviljho, y en la boca esconde una lengua larguísima. Por su forma parece pariente del Tetsucabra."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con la lengua azota a sus enemigos y se lame los brazos para cubrirlos de una saliva adhesiva. Cuando se agita, frota los brazos contra el suelo y se le pegan piedras y mineral, lo que lo acoraza y aumenta el alcance y la fuerza de sus puñetazos; si se rompe esa capa, cae derribado. También carga con la boca abierta. Su lengua pegajosa le permite capturar Bulaqchi por docenas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±443,48 cm",
+    "±617,89 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive casi siempre en los valles y cañones profundos del noroeste de los Llanos Barlovento; rara vez se aventura por las dunas o las praderas.",
+   "iconos": [
+    "canyon1",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es un depredador menor que evita competir con monstruos más fuertes, como el Balahara o el Doshaguma. Se refugia en cañones donde estos no caben ni encuentran alimento, y se alimenta sobre todo de insectos, en especial de Bulaqchi. No es muy agresivo, pero se defiende si alguien permanece demasiado tiempo cerca."
+ }
+]

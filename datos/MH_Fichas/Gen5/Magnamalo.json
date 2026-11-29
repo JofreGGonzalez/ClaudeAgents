@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Magnamalo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Magnamalo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Magnamalo_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Su rostro exuda una temible malicia y su piel es tan dura como una armadura, como si fuera la manifestación física del rencor de los guerreros caídos. El gas púrpura que se eleva de su cuerpo al devorar a otros monstruos, el «fuego infernal», vuelve sus feroces ataques aún más destructivos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un corpulento wyvern de colmillos con aspecto de tigre, inspirado en una armadura de samurái fantasma. Está revestido de placas púrpuras y amarillas, con el vientre rojo. Su cabeza, de hocico corto, tiene dos colmillos plegables bajo las mejillas, grandes cuernos dentados amarillos y orejas largas. Cada pata delantera lleva una gran hoja dentada plegada junto a la pata, su cola acaba en una lanza de tres puntas que se abre como un tridente y en el lomo oculta púas óseas que surgen al enfurecerse."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al metabolizar los huesos de sus presas produce el fuego infernal, un gas volátil que expulsa por los brazos, el lomo, la boca y la cola. Con él lanza orbes y llamaradas, deja nubes que estallan, potencia sus golpes con explosiones e incluso se propulsa por el aire; el gas pasa del púrpura al rosa al acumularse y causa la plaga de fuego infernal. Es ágil y fuerte, ataca con hojas, cuernos y cola, y su elevado metabolismo le permite recuperarse rápido de las heridas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.602,38 cm",
+    "±2.276,11 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es un depredador territorial que habita numerosos entornos: el Templo Olvidado, las Islas Heladas, las Grutas de Lava y la Fortaleza, entre otros.",
+   "iconos": [
+    "mountain",
+    "SnowMountainRedondo",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es beligerante, territorial y extremadamente hostil con monstruos y cazadores. Ve a cualquier criatura como una presa, sin importar su tamaño, y se le ha visto llevándose en las fauces a Tobi-Kadachi o Arzuros. Su metabolismo y la necesidad de alimentar su fuego infernal le obligan a cazar sin descanso, por eso aparece allí donde se concentran monstruos, como durante el Frenesí de Kamura, donde se le considera un mal augurio."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Barioth Arenoso",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BariothArena.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Sand_Barioth_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Subespecie de Barioth que vive en los Llanos Arenosos. Tan fuerte es su respiración que crea tornados que usa para viajar rápido. Su caparazón amarillo está teñido de rojo y sus colmillos desprenden un brillo azul cuando están pulidos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Barioth, por lo tanto, comparte casi todas sus características. Se diferencia por su color amarillo anaranjado, que le ayuda a camuflarse en la arena y se vuelve rojo sangre en la cabeza, por el vientre oliváceo y las rayas oscuras de los costados de sus alas. Sus grandes colmillos son de color azul índigo con las puntas rojas y brillan en azul intenso cuando están limpios."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus púas le permiten estabilizarse sobre la arena sin hundirse y moverse por las paredes rocosas. Conserva la velocidad y agilidad de su pariente, pero su capacidad para crear tornados está mucho más desarrollada: genera un pequeño remolino de arena que se desplaza por la zona y un gran torbellino que aprovecha para ganar velocidad y lanzarse en picado contra sus enemigos. De día entorna los ojos para protegerse del reflejo del sol en la arena."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.730,62 cm",
+    "±2.277,13 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha adaptado a la vida en el desierto: habita en los Llanos Arenosos y en el Desierto de Trese, lejos de las tierras heladas de su pariente.",
+   "iconos": [
+    "desertRound",
+    "canyon2"
+   ]
+  },
+  "comportamiento": "Es bastante más agresivo que su primo de la Tundra. Se sabe que se empapa en la sangre de sus presas para refrescarse en el calor abrasador del desierto. Caza Rhenoplos y Aptonoth, y cuando está débil se retira a dormir a su guarida, como otros monstruos del desierto."
+ }
+]

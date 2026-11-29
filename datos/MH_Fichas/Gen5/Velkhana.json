@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Velkhana",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Velkhana.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Velkhana_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano que congela todo lo que encuentra. Según la leyenda, controla el frío y con su aliento helado hace surgir de la nada enormes agujas de hielo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón de aspecto clásico, con el cuerpo esbelto y erguido de dragones ancianos como el Kushala Daora. Sus escamas y su caparazón tienen un brillo cristalino único, en tonos azules y morados, y su cabeza luce una corona de pequeños cuernos como una tiara. Suele cubrirse con una armadura de finas agujas de hielo que forma un cuerno en su cabeza y protege sus alas, patas y cola, larga y flexible como una lanza. Sus escamas de cristal son, en realidad, magma enfriado de golpe."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Controla el frío gracias a sus escamas cargadas de mineral: exhala un fluido superenfriado que se congela al instante, con el que lanza rayos de hielo, levanta muros y espinas que estallan y forma su armadura. También dispersa nubes heladas que congela de golpe para hacer llover bloques de hielo. Es ágil y escurridizo, y apuñala desde varios ángulos con su cola de lanza; si se la cortan, se fabrica otra de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±2.336,45 cm",
+    "±3.245,06 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Aunque domina el hielo, recorre el Viejo y el Nuevo Mundo, desde bosques y tundras hasta desiertos y volcanes, sin que su armadura se derrita; necesita zonas volcánicas para formar sus escamas.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "volcanic",
+    "lakeRound",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Hasta hace poco se le tenía por un mito. Como muchos dragones ancianos, es muy territorial y ataca con saña a los intrusos; congela a criaturas más pequeñas y a sus rivales y deja sus cadáveres helados en su dominio como advertencia. Se descubrió que mudaba sus escamas en el Lecho de los Ancianos."
+ }
+]

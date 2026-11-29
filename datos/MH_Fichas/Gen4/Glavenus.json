@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Glavenus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Glavenus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Wyvern de gran tamaño que descarga su enorme cola sobre sus enemigos como si fuera una espada gigantesca y los aniquila en un estallido de llamas creado por los componentes volátiles de sus escamas. Si el hollín acumulado mella su cola, el Glavenus la vuelve a afilar con los colmillos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern bruto de escamas rojo oscuro y vientre color crema, con dos hileras de placas óseas azules en forma de llama que le recorren el lomo desde los ojos hasta la cola. Su cabeza, con dos cuernos y protegida por fuertes placas, recuerda a la de un carnotauro, y sus proporciones, a las de un tiranosaurio: patas traseras potentes y brazos pequeños. Su rasgo más llamativo es su enorme cola en forma de espada, de un azul metálico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Afila su cola raspando con los dientes el hollín y los minerales que se acumulan en ella. Con cada golpe la hoja se calienta hasta ponerse al rojo vivo, y entonces cada tajo provoca explosiones y oleadas de fuego; al enfriarse se vuelve de color óxido y vuelve a afilarla. Los residuos que traga se acumulan en un órgano de la garganta, donde se funden en una sustancia como el magma que escupe en proyectiles explosivos. También muerde con las fauces en llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.234,75 cm",
+    "±3.174,36 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es nativo de la Fronda Arcaica y de selvas profundas como la Jungla, pero también se ha visto en desiertos, como las Dunas, y en volcanes, como el Hoyo Volcán. Marca su territorio con los cortes de su cola.",
+   "iconos": [
+    "travelRedondo",
+    "thicket",
+    "desertRound",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Es implacable y agresivo. Para intimidar a sus enemigos arrastra la cola por el suelo y ruge mostrando el fuego que brilla en su garganta. Está considerado uno de los wyverns brutos más fuertes y, según se cree, también el más inteligente. Su presa habitual es el Larinoth, y en los volcanes y desiertos caza Apceros."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Gran Maccao",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Maccao.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Great_Maccao_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Líder de los grupos de Maccao, el Gran Maccao es reconocible por su gran tamaño y por su cresta de plumas amarilla. Suele ayudarse de la cola para impulsarse y atacar, pero si lo debilitas, sus primos Maccao ponen pies en polvorosa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parece a los Maccao de su manada, pero es más grande y robusto y tiene un plumaje más vistoso, verde y amarillo brillante, con la cabeza y el vientre de un rojo intenso. Lo distingue una gran cresta de plumas amarillas. Sus patas, protegidas por duras escamas, son fuertes y acaban en garras, y su cola es musculosa, ancha en la punta y salpicada de protuberancias como garras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es rápido y ataca con todo el cuerpo: da puñetazos con las patas delanteras y, como un canguro, se sostiene sobre la cola para lanzar patadas con las traseras. Su cola es tan fuerte que le sirve de resorte para propulsarse hacia delante, saltar con enorme fuerza o golpear el suelo; si se le daña, pierde buena parte de su movilidad y de su capacidad de ataque. Puede llamar a los Maccao para que le ayuden."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±701,63 cm",
+    "±1.275,7 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en la Fronda Arcaica, donde lidera a la manada de Maccao, y también se ha visto en la Estepa Otoñal y en el Pico de las Ruinas.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "A diferencia de otros líderes de los wyverns ave, apenas controla a su manada: prefiere huir antes que quedarse a pelear junto a los Maccao, que a su vez lo abandonan si lo ven en peligro. Aun así, coopera con ellos para cazar presas grandes. Por su tamaño reducido prefiere comer monstruos pequeños o robar huevos de monstruos grandes, como los de la Rathian."
+ }
+]

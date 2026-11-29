@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Bishaten",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bishaten.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Bishaten_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un monstruo de cola inconfundible. Aunque es omnívoro, prefiere la fruta y guarda en su bolsa ventral frutos con efectos de todo tipo. Siente curiosidad por todo y disfruta gastando bromas a la gente; incluso se le ha visto arrojar fruta a sus víctimas con la cola.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una bestia con colmillos de aspecto simiesco con rasgos de pájaro, inspirada en el tengu del folclore japonés. Tiene el pelaje color crema y azul, la cara roja, grandes orejas y mandíbulas acabadas en un pico óseo. Como su pariente el Kecha Wacha, tiene membranas en los brazos, cubiertas de plumas cian, que le sirven de alas para planear. Su cola, muy fuerte, acaba en una «mano» de cinco lóbulos con placas duras. En el vientre tiene una bolsa para almacenar fruta. Los machos lucen una melena mayor."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es increíblemente acrobático: se sostiene durante mucho tiempo sobre la cola, como un canguro, gira todo el cuerpo, se balancea agarrado con ella y planea hacia sus enemigos con las alas. Lanza con la cola los frutos de su bolsa, cuyo efecto depende del color: unos envenenan, otros aturden con un destello o paralizan. También golpea con fuerza con la cola y las alas."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±832,30 cm",
+    "±1.054,26 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas boscosas con abundantes árboles frutales: el Templo Olvidado y el Bosque Inundado en Kamura, y la Jungla y la Fortaleza en Elgado.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es un monstruo muy curioso y bromista, que disfruta molestando a otras criaturas y gastando jugarretas tanto a personas como a sus presas. Es omnívoro con preferencia por la fruta y tiene la costumbre de acumular cosas en su bolsa ventral."
+ }
+]

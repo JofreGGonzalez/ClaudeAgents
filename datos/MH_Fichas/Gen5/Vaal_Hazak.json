@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Vaal Hazak",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Vaal Hazak.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Vaal_Hazak_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano de aspecto grotesco que habita en lo más profundo del Valle Putrefacto. Utiliza los letales efluvios del valle en lo que parece ser una relación simbiótica.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano largo y esbelto, de tamaño similar al Teostra o al Kushala Daora. Sus escamas plateadas o verdosas quedan ocultas bajo un manto carnoso y rojizo de carne en descomposición, sujeto por púas en forma de gancho, que también le cubre las alas. Su rasgo más extraño es su mandíbula inferior doble, cada mitad armada con larguísimos colmillos como los de un pez abisal. Tiene ojos rojos, dos marcas amarillas brillantes en la cabeza y garras en forma de hoz en los dedos y las alas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se envuelve en el efluvio, un miasma que absorbe la vida y debilita la fuerza y la resistencia de quien lo acumula. Lo lanza en un chorro concentrado por la boca o lo extiende como una nube tóxica, incluso desde el aire, y puede reabsorberlo de sus víctimas para curarse mientras las mata. Ataca con cargas, mordiscos y coletazos; pese a su tamaño es ágil y da grandes saltos. Aunque tiene alas, rara vez vuela."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.843,95 cm",
+    "±2.598,30 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita lo más profundo del Valle Putrefacto, cuyo vapor letal aprovecha en una aparente simbiosis y entre cuyos osarios se entierra.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Vive en solitario y no permite que otros monstruos invadan su territorio: no siempre reacciona ante un cazador, pero se vuelve agresivo en cuanto se encuentra con un monstruo grande, y vence al Odogaron. Se alimenta de criaturas infectadas por el efluvio y suele enterrarse entre los montones de huesos del valle."
+ }
+]

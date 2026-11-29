@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Najarala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Najarala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Najarala_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Monstruo que aturde a su presa con la vibración de sus escamas para luego enroscarse sobre ella y estrangularla. Si un Najarala se enrosca a tu alrededor, una huida rápida o acabar pronto con él son tus únicas posibilidades.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern serpiente, fácil de reconocer por su cuerpo larguísimo de piel verde brillante. El lomo y la punta de la cola están cubiertos de grandes placas que van del amarillo al naranja. Tiene patas delanteras y traseras pequeñas pero funcionales, que lo sostienen cuando se enrosca y lo ayudan en terreno irregular, y un gran pico ganchudo, como el de un loro, del que sobresalen colmillos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Intenta rodear a su presa con su largo cuerpo para estrangularla o golpearla con el pico. Para inmovilizarla lanza las escamas de la cola y las hace estallar con vibraciones o con su rugido, como un cascabel, lo que aturde; sus colmillos inyectan un veneno paralizante. Excava con su fuerte pico para atacar desde abajo, se desliza a gran velocidad y puede lanzar una explosión sónica por la boca que hace estallar todas las escamas sueltas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern serpiente",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±3.568,4 cm",
+    "±5.068,75 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita sobre todo en la Selva Jurásica y el Vergel Eterno, donde abundan las presas, aunque también se ha visto en el Bosque Rocoso y en la Ciénaga.",
+   "iconos": [
+    "thicket",
+    "travelRedondo",
+    "forest"
+   ]
+  },
+  "comportamiento": "Es el depredador dominante de la Selva Jurásica, donde merodea reptando o excavando bajo tierra. Es un cazador agresivo, territorial y astuto que embosca a sus presas: aprovecha la niebla y las nubes de polvo de su entorno para acercarse sin ser visto y ataca en cuanto están a su alcance. Cuando está cansado caza Slagtoth."
+ }
+]

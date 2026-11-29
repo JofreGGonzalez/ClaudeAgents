@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Pukei-Pukei",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pukei-Pukei.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Pukei-Pukei_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Wyvern ave conocido por las toxinas que acumula en su cuerpo. Usa su lengua como un látigo, estirándola y encogiéndola a voluntad para atrapar comida, y se defiende de las amenazas con numerosos ataques venenosos desde la boca y la cola.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Aunque es un wyvern ave, no tiene pico: su cabeza recuerda a la de un camaleón o una rana, con enormes ojos amarillos y saltones y dos crestas triangulares. Está cubierto de escamas verdes con aspecto de plumas, que cambian ligeramente de color, y el vientre lo protegen placas blancas. Tiene plumas vistosas en el cuello y las alas, patas zigodáctilas, una larga lengua morada bífida y una cola elástica, anillada, con un orificio en la punta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Mezcla su veneno con lo que come y lo almacena en la boca y la cola: según el alimento, escupe nubes tóxicas (hierbasporas), proyectiles que estallan y aturden (fragmenueces) o disparos más rápidos (piedras), y cuando la cola se hincha expulsa el gas por ella. También ataca con embestidas, coletazos y latigazos de lengua. Sus plumas se vuelven rojas cuando se enfurece y pierden color cuando se agota."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±970,16 cm",
+    "±1.344,99 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las profundidades del Bosque Primigenio y en el Yermo de Agujas, y en Kamura en el Templo Olvidado y el Bosque Inundado, siempre cerca de las plantas y bayas de las que se alimenta.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "rain"
+   ]
+  },
+  "comportamiento": "Se alimenta de frutos y bayas, que alcanza con la lengua y de los que obtiene parte de su veneno. Es un abusón: acosa e intimida a los monstruos más débiles que él, pero se acobarda ante los más grandes y fuertes, como el Anjanath o el Rathalos, y tiende a retirarse a la primera señal de peligro."
+ }
+]

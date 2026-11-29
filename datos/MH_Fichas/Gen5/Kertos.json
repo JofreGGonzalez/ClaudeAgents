@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Kertos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Cortos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Cortos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Dracoalados del Arroyo de Escarcha. No suelen ser agresivos, pero atacan a los cazadores que se encuentran en un aprieto. Su aliento reduce la resistencia elemental.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños dracoalados emparentados con los del resto del Nuevo Mundo, pero adaptados al frío. Por su aspecto ofidio recuerdan a los Remobra: tienen la cabeza ancha, como la de una serpiente, y penetrantes ojos rojos. Su piel y sus escamas, blancas y azules, los camuflan en la nieve; sus alas, con marcas oscuras, recuerdan a las del Legiana. La cola acaba en una punta afilada en forma de pala y sus patas naranjas, en garras temibles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aunque son pacíficos, pueden defenderse con un aliento que debilita la resistencia elemental de su víctima, y aprovechan los momentos de vulnerabilidad de un cazador para atacarle. Como sus parientes, vuelan con soltura y pueden transportar a un cazador entre distintas zonas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en el Arroyo de Escarcha, donde anidan en los árboles cubiertos de nieve; también se han visto en las Tierras Destino.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son pasivos con los cazadores y solo atacan si se sienten en peligro o ven a su presa indefensa. Viven en pequeñas bandadas que anidan en los árboles; si uno de ellos se desplaza, el resto lo sigue."
+ }
+]

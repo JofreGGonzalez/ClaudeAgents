@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Uroktor",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uroktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Uroktor_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Leviatanes que habitan en volcanes. Suelen reunirse en masa en torno a presas de monstruos más grandes para alimentarse de ellas. No es común que el Uroktor cace por sí mismo, pero sí que ataque a su objetivo desde el suelo. Son muy agresivos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son la forma juvenil del Agnaktor, al que se parecen mucho aunque son más pequeños y carecen de su armadura de lava. Recuerdan a lagartos rojos: sus escamas son rojo oscuro o púrpura rojizo, mientras que las aletas, el vientre, las garras y el pico son amarillentos. Su piel los protege tanto del calor sofocante como de los depredadores volcánicos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los adultos, perforan la roca volcánica sólida con su duro pico y se desplazan bajo tierra. Su ataque principal es surgir de golpe bajo la presa con un salto perforador; también embisten, muerden dos veces seguidas o, medio enterrados, escupen un proyectil de lava ardiente, una versión inmadura del rayo calorífico del Agnaktor. Los ruidos fuertes los aturden cuando están bajo tierra."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±704 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven exclusivamente en volcanes, donde excavan túneles en la roca caliente, como el Volcán, el Volcán Activo o las Grutas de Lava.",
+   "iconos": [
+    "volcano",
+    "cave"
+   ]
+  },
+  "comportamiento": "Son carroñeros muy agresivos que se reúnen en masa alrededor de las presas abatidas por monstruos más grandes; rara vez cazan por su cuenta. Se comportan de forma parecida a las Ludroth, moviéndose en grupo. Cuando detectan a un enemigo hacen chocar ruidosamente el pico para alertar a sus compañeros."
+ }
+]

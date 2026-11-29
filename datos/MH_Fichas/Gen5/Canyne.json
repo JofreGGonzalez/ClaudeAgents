@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Canyne",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Canyne.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Bestias de aspecto canino, rápidas, ágiles e inteligentes. En la aldea Kamura se adiestran como compañeros de caza, los Canyne camaradas, capaces de luchar junto al cazador y de llevarlo a lomos por todo el territorio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una bestia con colmillos parecida a un perro y a su pariente salvaje, el lobo. El aspecto de cada individuo varía mucho: los hay de colores, marcas y formas de orejas y cola muy distintos. Su cuerpo, fuerte y atlético, les permite cargar con el peso de un cazador sin perder velocidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Corren a gran velocidad, dan grandes saltos y pueden incluso trepar por pendientes muy escarpadas. Son muy inteligentes y responden a las órdenes; los adiestrados aprenden a manejar armas diseñadas especialmente para ellos y a llevar armaduras adaptadas a su anatomía, como los Felynes."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se conocen sobre todo por los ejemplares domesticados de la aldea Kamura, que acompañan a los cazadores a cualquier territorio de caza.",
+   "iconos": [
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Son leales y colaboradores con las personas que los crían. En Kamura se entrenan desde jóvenes para convertirse en compañeros de caza, igual que los Felynes camaradas, y forman un vínculo estrecho con su cazador, al que sirven de montura y de apoyo en combate."
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Rafma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rafma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rafma_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros que viven sobre todo en regiones frías y forman manadas con un alfa enorme a la cabeza. Ante una amenaza, el alfa descarga la energía estática de su cuerno para paralizar a los enemigos. Se les ha visto caminar por acantilados vertiginosos, para asombro de los observadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños herbívoros cuadrúpedos parecidos a cabras, de cuerpo robusto, pezuñas y cola corta, y recuerdan bastante a los Anteka. Están cubiertos de un denso pelaje pardo, tienen el hocico chato y la frente protegida por escamas negras. Sus dos cuernos son planos; los del alfa son más grandes, en forma de yunque o de hacha. Unas escamas alineadas sobre el cuello, conectadas con los cuernos, brillan cuando se cargan de electricidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son extraordinariamente ágiles: saltan por los campos nevados y escalan paredes casi verticales sin resbalar. Todos se defienden con cabezazos antes de huir, pero el cuerno de los alfas acumula electricidad estática y sus embestidas descargan una corriente capaz de paralizar incluso a monstruos grandes. Ese cuerno puede arrancarse con la eslinga para obtener munición paralizante."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Adaptados al frío y a la montaña, recorren en pequeñas manadas los Acantilados del Témpano, y también se ven en las Ruinas de Wyveria.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Viven en manadas pequeñas encabezadas por un alfa y se alimentan de hierbas y brotes que quedan latentes bajo la nieve. Donde la flora y la fauna escasean son una presa codiciada. El alfa es mucho más belicoso que el resto y arriesga la vida distrayendo a los depredadores mientras la manada escapa. Los machos son más grandes que las hembras y tienen el pelaje más anaranjado."
+ }
+]

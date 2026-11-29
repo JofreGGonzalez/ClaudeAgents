@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Maccao",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Maccao.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Maccao_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns muy coloridos, rojos y verdes, que viven en grandes grupos. Es normal verlos en la Fronda Arcaica. Aunque suelen atacar sin piedad con sus fuertes patas, si su líder está en peligro corren despavoridos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns ave con la silueta de un dinosaurio raptor. Su cuerpo está cubierto de plumaje verde oscuro, con la cabeza y el vientre rojizos y pequeños penachos de plumas en la cabeza y el pecho. Las patas y las manos están protegidas por duras conchas marrones, que también recubren su gruesa cola, salpicada de pequeñas protuberancias."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su nombre japonés combina las palabras tailandesas para «puño» y «rodilla», en referencia a su forma de pelear. Atacan sobre todo con sus fuertes patas y con la cola, propinando patadas y golpes a sus presas y a los intrusos. Las duras conchas de las extremidades y la cola refuerzan esos golpes y les sirven de protección."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven sobre todo en las zonas boscosas de la Fronda Arcaica, aunque también se han avistado en la Estepa Otoñal y en el Pico de las Ruinas.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Forman grandes grupos liderados por el Gran Maccao y atacan sin piedad a sus presas. Aunque obedecen las órdenes del líder, no le son tan fieles como otros wyverns ave a los suyos: si ven que su líder está en peligro, huyen despavoridos y lo dejan solo."
+ }
+]

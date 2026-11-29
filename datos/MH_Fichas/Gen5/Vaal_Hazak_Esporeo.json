@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Vaal Hazak Espóreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Vaal Hazak Espóreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Blackveil_Vaal_Hazak_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una variante de Vaal Hazak cubierta de esporas, que escupen un torrente de efluvio tóxico a cualquiera que se acerque.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Vaal Hazak común en su aspecto general, pero en lugar de los tonos rojo oscuro y plata luce una coloración verde y blanca lechosa. Está cubierto de hongos pálidos, como bolas peludas parecidas al musgo, que liberan sin cesar un aura de esporas blancas muy tóxicas; recubren su cabeza, pecho, lomo y cola y llegan a taparle los ojos y dejarlo ciego, aunque recupera la vista si se le rompen. En conjunto, su aspecto recuerda al de un Khezu."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como el Vaal Hazak, ataca sobre todo con el efluvio, pero lo usa además para localizar presas e infectar a otros monstruos. Las pústulas han convertido su aliento en un gas como el esmog que se adhiere al suelo durante un tiempo. Al potenciarse, rejuvenece sus musgos, que expulsan efluvio volátil y explosivo, cada vez con más violencia, y puede llenar la zona de concentraciones letales de gas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas muy húmedas donde pueda proliferar el hongo con el que vive en simbiosis: el Bosque Primigenio, el Valle Putrefacto y la zona boscosa de las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es pasivo y solo ataca si se le provoca. Su musgo no solo infecta a los monstruos, sino también el entorno, que transforma en su terreno ideal; su cercanía se delata por una espesa niebla verde de esporas eflúvicas."
+ }
+]

@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Hirabami",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Hirabami.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Hirabami_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Leviatán que habita en los Acantilados del Témpano. Las zarpas afiladas de su cola y la membrana de su cuello, capaz de atrapar el viento para mantenerlo a flote, hacen del Hirabami un enemigo inusualmente peligroso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán serpentino de cuerpo largo y plano, parecido al del Somnacanth, que mezcla rasgos de lagarto y de pez. Es de color violeta oscuro con tonos cian. Tiene la cabeza puntiaguda y acorazada, como la de un tiburón, con la mandíbula inferior bifurcada y ojos blancos sin pupila. Una gran membrana le recorre los lados de la cabeza y el cuello hasta los hombros. Cada brazo tiene una aleta y una garra en forma de hoz, y la cola acaba en once pares de pinzas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Flota en el aire sin alas gracias a la membrana del cuello, que atrapa los vientos helados, y se mueve con agilidad entre el suelo y el cielo. Ataca sobre todo con las pinzas de la cola y con barridos del cuerpo, y escupe proyectiles helados que congelan a sus víctimas y las inmovilizan. Si se le daña mientras flota, cae al suelo y queda torpe un tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.476,81 cm",
+    "±1.908,24 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los Acantilados del Témpano, sobre todo en sus cumbres heladas, donde aprovecha los vientos fríos para planear; también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Vive en grupos que anidan en los acantilados y duermen colgados de paredes y techos, agarrados con las escamas, las garras delanteras o las pinzas de la cola. Usa su sustancia congelante para inmovilizar a las presas. Compite con el Blangonga, y en las cumbres heladas convive con el Jin Dahaad, que domina la zona."
+ }
+]

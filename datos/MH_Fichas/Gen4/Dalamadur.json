@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Dalamadur",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dalamadur.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Dalamadur-Head_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Un dragón anciano enorme, de un tamaño que escapa a la comprensión humana. La única mención de su existencia está en los cuentos, que dicen que puede deformar la faz del mundo y arrasar montañas con un solo movimiento.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano serpentino de tamaño descomunal, parecido al Najarala: con más de 440 metros, es el mayor monstruo conocido de la saga principal. Escamas gris claro y espinas negras en forma de garfio, más densas en el cuello, le cubren todo el cuerpo. Tiene enormes patas delanteras con garras negras, pero de las traseras solo le quedan espolones, como a las pitones. Su cabeza de serpiente tiene ojos rojos y varias filas de dientes. Su pecho tiene respiraderos que emanan calor."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus garras y su cuerpo espinoso le permiten excavar la roca y aferrarse al terreno con facilidad; su tamaño es tal que al excavar provoca grandes temblores y sus golpes derrumban montañas. Su lengua contiene un agente paralizante y escupe una sustancia desconocida que arde como el fuego, en bolas o en torbellinos. Enfurecido, su pecho desprende un calor abrasador, y es capaz de hacer caer del cielo una lluvia de meteoros cuyo origen se desconoce."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±44.039,7 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en lo alto del Monte Cielo, en el Risco Afilado, un pico desolado cuyas rocas ha tallado en forma de espada al enroscarse en ellas. Se cree que su paso dio forma a todo el Monte Cielo.",
+   "iconos": [
+    "mountain"
+   ]
+  },
+  "comportamiento": "Durante mucho tiempo solo se conoció por las leyendas, porque su tamaño hacía impensable que fuera un ser vivo. Como muchos dragones ancianos, es muy territorial y ataca con violencia todo lo que entra en sus dominios. Se cree que los desprendimientos habituales del Monte Cielo se deben a que excava en él. Se han hallado esqueletos de su especie lejos de allí, lo que indica que a veces viaja."
+ }
+]

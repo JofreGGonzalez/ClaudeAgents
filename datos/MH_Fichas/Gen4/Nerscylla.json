@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Nerscylla",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nerscylla_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un temnoceran que teje redes para defender su territorio y cazar. Debilita a sus presas, las inmoviliza y las devora con sus grandes mandíbulas. También le gusta cubrirse con las pieles de los Gypceros que consume.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parece a una araña gigantesca, pero tiene tres pares de extremidades en lugar de cuatro: cuatro patas y dos pinzas delanteras de color naranja, todas rematadas en un fuerte garfio. Su exoesqueleto es blanco, con marcas azul oscuro y grises en las articulaciones y pelos anaranjados. Del lomo le salen púas moradas y translúcidas de veneno cristalizado, y en el abdomen tiene un gran aguijón. Sus enormes quelíceros son retráctiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Teje con gran rapidez una seda muy resistente y pegajosa con la que construye su nido, atrapa a sus presas y se balancea por el aire para reposicionarse. Ataca con rápidos golpes de sus patas delanteras y con mordiscos venenosos de sus quelíceros, que puede extender mucho hacia delante. Su aguijón contiene un líquido tranquilizante que duerme a la presa, y algunos ejemplares inyectan en su lugar un veneno mortal."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±651,63 cm",
+    "±1.126,57 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Teje sus nidos sobre todo en la Sima Hueca y la Selva Jurásica, aunque se adapta a entornos muy distintos, desde los gélidos Acantilados del Témpano hasta la Ciénaga.",
+   "iconos": [
+    "cave",
+    "thicket",
+    "SnowMountainRedondo",
+    "forest"
+   ]
+  },
+  "comportamiento": "Defiende su territorio con grandes telarañas que le sirven de nido y de despensa. Su presa principal es el Gypceros, del que obtiene el veneno con el que ataca y cuya piel se echa sobre el lomo, enganchada en las púas de sus patas, tras devorar el resto. Debilita a sus presas con venenos y somníferos antes de inmovilizarlas con su seda. Cuando está cansado se alimenta de carroña."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Tetsucabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tetsucabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Tetsucabra_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Anfibios de grandes mandíbulas y colmillos singulares que usan para remover las rocas en busca de presas. Sus poderosas patas traseras les permiten atravesar terrenos escarpados. La cola les ayuda a moverse, pero cuando hacen un gran esfuerzo queda vulnerable.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran anfibio con claro aspecto de rana, de potentes patas traseras y ojos de pupila horizontal. Su cuerpo está cubierto de escamas rojas o anaranjadas que se vuelven azul oscuro en las patas y la parte inferior, como las de una rana de dardo venenosa, y tiene el vientre amarillo. Su enorme mandíbula inferior está armada con dos colmillos gigantescos y fuertes muelas, y pequeños cuernos sobre los ojos le dan un aire demoníaco. Su cola es corta y espinosa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca con mordiscos, pisotones laterales y embestidas a saltos rematadas con los colmillos. Su habilidad característica es arrancar grandes rocas del suelo con la mandíbula, como una carretilla elevadora, para usarlas de escudo, levantar un muro, lanzarlas o triturarlas de un mordisco y provocar una lluvia de guijarros. Al hacer ese esfuerzo la cola se le hincha y se vuelve blanca, y queda vulnerable. También escupe una sustancia verde que agota la resistencia."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.582,25 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es habitual en la Sima Hueca y la Fronda Arcaica, donde acecha a sus presas desde las charcas, y se ha visto también en el Vergel Eterno, el Hoyo Volcán e incluso el Canal Helado.",
+   "iconos": [
+    "cave",
+    "travelRedondo",
+    "lake"
+   ]
+  },
+  "comportamiento": "Se alimenta de cualquier cosa que se mueva en sus dominios y suele emboscar a sus presas desde el agua. Cuando está cansado caza Aptonoth, Rhenoplos o Popo. Si un depredador lo amenaza, usa las rocas que desentierra para taparle la vista y huir. Como las ranas reales, empieza su vida como renacuajo. Cambia de zona excavando bajo tierra."
+ }
+]

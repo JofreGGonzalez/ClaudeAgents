@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Ahtal-Ka",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ahtal-Ka.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Ahtal-Ka_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "La emperatriz dorada reside en un enorme castillo en ruinas. Arrasa ciudades y fortalezas y usa sus restos para hacer su guarida cada vez más grande. Se rumorea que el Trono de la Emperatriz, como se le conoce, está cubierto de capullos dorados y de hilos que guardan tesoros robados.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un neopterón con aspecto de mantis gigante, parecido a la mantis flor del diablo, y con los colores de un faraón egipcio: su exoesqueleto es dorado con marcas moradas y azules, y sobre la cabeza lleva una pieza a rayas doradas y azules, como un nemes, que con sus cuatro cuernos parece una esfinge. Tiene cuatro patas para caminar y dos delanteras raptoras, rematadas en grandes ganchos, y ojos morados de pupila diminuta. Su abdomen tiene púas para sujetar objetos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Compensa su escasa fuerza física con astucia: con la seda dorada que produce se ata al lomo vigas de hierro, matadragones o una rueda gigante para golpear o lanzarlos, y suelta una feromona que debilita la defensa. Cuando se ve acorralada, con sus hilos levanta el Ahtal-Neset, un descomunal dragón mecánico hecho de chatarra y escombros, y lo maneja como una marioneta desde un capullo en su pecho para pisotear, provocar temblores y lanzar seda."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.504,11 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las ruinas del Bastión Perdido, una vieja fortaleza oculta tras una tormenta de arena en pleno desierto, que convierte en su nido con los materiales que encuentra.",
+   "iconos": [
+    "castle",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Se comporta como una reina que acumula riquezas: destruye pueblos y fortalezas, se lleva sus restos y sus tesoros y los incorpora a su gigantesco nido, que no deja de crecer. El Ahtal-Neset le sirve a la vez de nido móvil, de refugio y de arma, y solo lo despliega para defenderse cuando se siente amenazada."
+ }
+]

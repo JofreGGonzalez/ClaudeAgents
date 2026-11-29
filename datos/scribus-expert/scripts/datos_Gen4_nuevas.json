@@ -1,0 +1,159 @@
+[
+ {
+  "nombre": "Yian Garuga Cíclope",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Yian garuga Ojo Muerto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Deadeye_Yian_Garuga_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "El Yian Garuga Cíclope es un curtido veterano de incontables duelos a muerte. Su único ojo arde con el fervor de mil victorias. Un famoso cazador dijo una vez: «¡Es el único colega con mejor rango de cazador que yo!». Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Yian Garuga común, aunque, a diferencia de la mayoría de los mutantes, es claramente más pequeño que él; sus púas, en cambio, son mayores. Como indica su nombre, le falta un ojo, y el que le queda brilla y deja una estela roja, como la de un Nargacuga enfurecido. Tiene una oreja recortada, de borde anaranjado, sus garras y su cola tienen un tono rojizo por el veneno, y las membranas de sus alas y la punta de la cola están cubiertas de un musgo verde."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lanza bolas de fuego más grandes que las del Yian Garuga común y produce un veneno mucho más letal, capaz de causar un envenenamiento mortal. Ataca con más frecuencia con las patas, y su golpe más temible consiste en perseguir a su objetivo, embestirlo con las patas y rematarlo con un coletazo venenoso. Cuando se enfurece, su rugido es tan potente que llega a herir, como el del Tigrex."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.150,74 cm",
+    "±1.482,91 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos lugares que el Yian Garuga común, sobre todo en el Bosque Rocoso, y también en zonas más apartadas, como la Zona Sagrada o la Torre.",
+   "iconos": [
+    "lakeRound",
+    "travelRedondo",
+    "volcano",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un veterano marcado por innumerables combates a muerte, de los que conserva la cicatriz de su ojo perdido y su oreja mutilada. Es un monstruo muy agresivo y letal, por lo que el Gremio solo permite cazarlo a los cazadores más habilidosos, provistos de una licencia especial."
+ },
+ {
+  "nombre": "Nef-Garmat",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un misterioso dragón anciano de cabeza de chacal y coraza dorada que habita en una isla perdida en el océano. Allí donde hunde su cola, la tierra pierde su vida y se convierte en desierto, y su energía se condensa en cristales azules.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene la estructura típica de los dragones ancianos, parecida a la del Kushala Daora, y está cubierto de placas y escamas doradas y gris oscuro que le dan un aspecto casi mecánico. Su cabeza recuerda a la de un chacal, con ojos rojos, lengua azul oscuro, grandes orejas azules y una protuberancia en la mandíbula como la barba postiza de un faraón; unas placas doradas a los lados del cuello forman una especie de nemes. Sus alas, de halcón, tienen el último dedo curvado hacia atrás. Su cola, larga, ancha y plana, acaba en una abertura."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al hundir la cola en la tierra absorbe la energía y la vitalidad de su entorno, convierte cualquier paisaje en un desierto estéril y condensa esa energía en cristales azules. Así controla la arena: provoca explosiones, crea arenas movedizas para atrapar a sus presas y lanza un aliento que forma un torbellino explosivo. Con un cristal encajado en la cola se carga de energía azul, sus ataques se vuelven más potentes y levanta columnas de roca que estrella contra sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha encontrado en una isla desértica en medio del océano, la isla Taburadin, en una zona que recuerda mucho al Gran Desierto.",
+   "iconos": [
+    "desertRound",
+    "beach"
+   ]
+  },
+  "comportamiento": "Como muchos monstruos, no tolera intrusos en su territorio. Es tristemente célebre porque sus poderes provocan la desertificación de todo lugar por el que pasa, alterando y remodelando el entorno. Apenas se sabe nada más de él, aunque parece estar relacionado con la Civilización Antigua."
+ },
+ {
+  "nombre": "Zerureusu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un wyvern volador de un blanco ceniciento, pariente del Rathalos, cuyo cuerpo brilla con una misteriosa luz azul. Solo se le ha visto en la Torre, y es el único monstruo conocido capaz de usar la luz como arma.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador bípedo de aspecto muy parecido al Rathalos, pero de color blanco ceniciento y gris, con formaciones de cristal y púas repartidas por su caparazón que emiten un brillo azul interior. Las púas de sus alas son más cortas y numerosas, y la punta de sus dedos alares está afilada como una hoja, con una estructura en forma de hacha. Sus membranas tienen un dibujo hexagonal que les da aspecto de alas de ave. Su cola, más grande y sin púas, acaba en un robusto cristal afilado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es muy ágil y rápido y conserva ataques parecidos a los del Rathalos, como el picado, pero ataca con el elemento luz: lanza un rayo luminoso de barrido, una lluvia de proyectiles de luz y ondas que imitan las luces de los terremotos, y dispara las púas de sus alas como pararrayos para dirigir orbes de luz. Puede hacer crecer las protuberancias de su cabeza, alas, patas y cola para potenciar sus ataques. Al volar deja una estela de partículas azules y sus ojos, una estela roja."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.579,4 cm",
+    "±2.428,3 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Hasta ahora solo se le ha visto en la Torre, donde el Gremio lo mantiene bajo control.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Apenas se sabe nada de su ecología, salvo que es un monstruo extremadamente poderoso. Aprende de la forma en que se le ataca y reacciona en consecuencia: cristaliza la cabeza, las alas o las patas según el tipo de daño que más recibe, lo que le da nuevos ataques. Parece guardar una relación de complementariedad con el misterioso Unknown, blanco y azul frente a rojo y negro."
+ },
+ {
+  "nombre": "Duremudira",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un misterioso dragón anciano de hielo descubierto en las ruinas del Corredor Celeste, conocido como el «Guardián de la Torre». Luchará hasta la muerte para detener a cualquier intruso que ose entrar en sus dominios.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene la estructura típica de los dragones ancianos, con escamas y placas azul oscuro y grises surcadas de rayas blancas como el hielo. Sus ojos brillan en naranja, dos pares de cuernos con forma de ala de murciélago coronan su cabeza y de la mandíbula le salen dos púas. Sus alas, de dedos casi unidos, tienen membranas blancas con líneas azules que parecen vidrieras y tres espinas como guadañas. Su larguísima cola acaba en cinco lanzas unidas. Lo envuelve un aura de aire gélido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es muy fuerte y ágil: ataca con zarpazos, golpes de cola y embestidas mientras se mueve a gran velocidad por la sala. Domina el hielo: exhala decenas de esquirlas y potentes rayos de viento helado, hace brotar carámbanos a su alrededor, se encierra en grandes caparazones de hielo para caer sobre sus enemigos e incluso congela una sala entera y la hace añicos de un golpe. Muy enfurecido, combina el hielo con un veneno corrosivo que destroza las armaduras y tiñe su cuerpo de rojo rosado."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en el ruinoso Corredor Celeste de la Torre, donde actúa como un guardián especialmente peligroso frente a los intrusos.",
+   "iconos": [
+    "tower",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca en cuanto alguien invade su territorio. Una vez que ve a un intruso no deja de atacar hasta matarlo, e incluso sella su cámara con hielo para impedirle escapar. Se dice que los Antiguos lo colocaron allí como mecanismo para defender la Torre. Algunos ejemplares parecen derrumbarse heridos para luego desatar un poder y una velocidad aún mayores."
+ }
+]

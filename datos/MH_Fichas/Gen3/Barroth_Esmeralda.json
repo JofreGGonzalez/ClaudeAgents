@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Barroth Esmeralda",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BarrothJade.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Jade_Barroth_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Barroth que habita en climas más fríos. A falta de barro, se revisten con nieve y hielo, que pueden lanzar ante posibles amenazas. Se los conoce por golpear sus coronas contra el hielo y se alimentan de Bnahabra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Barroth, por lo tanto, comparte casi todas sus características. Se diferencia por su color verde azulado con partes grises, el vientre amarillo y los ojos rojos. Su corona es más grande que la de su pariente del desierto y lo bastante fuerte para pulverizar el hielo. En lugar de barro, se recubre de nieve y hielo, que le sirven de protección."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su corona, más grande, hace sus embestidas aún más potentes, y puede trazar cargas en forma de U por la nieve para sorprender por detrás. Golpea el suelo helado con la corona, a veces dos veces seguidas, haciendo saltar bloques de hielo, y con ella lanza grandes bloques de nieve. Al sacudirse la nieve del cuerpo puede convertir a quien la recibe en un muñeco de nieve y provoca la plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.266 cm",
+    "±1.744,31 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A diferencia de sus parientes de los barrizales del desierto, vive en el páramo helado de la Tundra, donde el alimento escasea y debe convivir con grandes depredadores.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es algo temperamental: prefiere que se le deje espacio y puede ser dócil si no se le provoca, pero enfurecido se convierte en una pesadilla que embiste, muerde, da coletazos y pisotea sin descanso hasta acabar con su objetivo. Se alimenta sobre todo de Bnahabra, cuyos nidos derriba, y suele permanecer enterrado en la nieve, como su pariente en el barro."
+ }
+]

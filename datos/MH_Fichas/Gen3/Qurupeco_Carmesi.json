@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Qurupeco Carmesí",
+  "titulo_png": "Monster Hunter/Frames/Titulo_QurupecoCarmesi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Crimson_Qurupeco_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Qurupeco con plumaje carmesí intenso y con la misma habilidad para imitar y bailar. El sílex de las alas le permite crear electricidad, que sirve para producir fuertes impactos o luz intensa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Qurupeco, por lo tanto, comparte casi todas sus características. En lugar del plumaje verde y morado de su pariente, predomina en él un rojo intenso con marcas turquesas y amarillas y el vientre blanco. Su pico es menos colorido, tiene rayas rojas en las mejillas y su bolsa vocal apenas se distingue hasta que se infla. Sus pedernales, de un azul intenso, son exclusivos de esta subespecie y generan electricidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En lugar de explosiones de fuego, al chocar sus pedernales y gracias a una mucosidad conductora produce fuertes descargas eléctricas que provocan la plaga de trueno, o destellos cegadores, como los del Gypceros, que deslumbran a cazadores y monstruos. Su bolsa vocal le permite rugir como un wyvern grande y llamar a varios monstruos a la vez, además de cantos que curan o refuerzan a los monstruos de la zona e incluso los enfurecen al instante."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.085,4 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A diferencia de su pariente, que prefiere entornos templados o áridos, vive en junglas y volcanes, como el Bosque Inundado y el Volcán, y también en la Isla Desierta.",
+   "iconos": [
+    "rain",
+    "volcano",
+    "beach"
+   ]
+  },
+  "comportamiento": "Se comporta como el Qurupeco común: cuando se siente en peligro imita las llamadas de otros monstruos para atraerlos, aunque por sus hábitats llama a especies distintas, como el Nargacuga o el Nargacuga Verdoso. Parece ser más grande y agresivo que su pariente."
+ }
+]

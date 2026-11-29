@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Lagiacrus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lagiacrus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Lagiacrus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Leviatanes que están en la cima de la cadena alimenticia acuática. Temidos por los marineros, y conocidos como «Señores de los Mares», los Lagiacrus almacenan suficiente electricidad como para sobrecargar los océanos. A veces los verás descansando en tierra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran leviatán de cuerpo alargado y serpentino que recuerda a un cocodrilo de cuello largo. Su cabeza, lomo y base de la cola están cubiertos de un caparazón azul, y su vientre es claro. Luce un par de cuernos y tres pares de espinas dorsales, y sus escamas forman en el cuello una «capucha», como la de las cobras, que le ayuda a tomar el sol. Su cola se aplana y termina en aleta. Fuera del agua su piel se seca y se vuelve gris azulada."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Genera una enorme cantidad de electricidad que almacena en las espinas del lomo, capaz de provocar oleajes. Bajo el agua crea escudos y explosiones eléctricas, carga de electricidad sus ataques y lanza proyectiles eléctricos; es muy ágil nadando y combina coletazos, embestidas, mordiscos y golpes laterales. En tierra se ve más limitado: se desliza, cae en plancha y lanza bolas eléctricas. Al usar sus descargas más fuertes, las espinas brillan en blanco."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno",
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.330,7 cm",
+    "±3.310,6 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es el señor de los mares que rodean la Isla Desierta, aunque también vive en aguas dulces, como las del Bosque Inundado, y se ha visto en las Cumbres Borrascosas. Se siente más cómodo bajo el agua, pero lucha igual de bien en tierra.",
+   "iconos": [
+    "wave",
+    "beach",
+    "lake"
+   ]
+  },
+  "comportamiento": "Es el mayor depredador de los mares y un monstruo territorial que no duda en atacar a quien entra en sus aguas. Se alimenta de Epioth y de grandes peces, y sale a tierra para cazar o tomar el sol, aunque después debe volver al agua para no secarse. Su rugido bajo el agua aturde a otros monstruos como una bomba sónica."
+ }
+]

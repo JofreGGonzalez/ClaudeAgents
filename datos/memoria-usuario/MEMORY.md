@@ -1,0 +1,3 @@
+- [Apex y Frenéticos en Gen5](mh-apex-frenesi-gen5.md) — incluirlos como fichas propias en la 5.ª generación
+- [Imágenes faltantes](mh-imagenes-faltantes.md) — icono Interrogante si falta imagen; título por defecto sigue siendo Agnaktor
+- [División en 2 documentos si >50](mh-division-50-monstruos.md) — ClaudeGenN_Parte1/Parte2.sla

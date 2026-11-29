@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Uth Duna",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uth Duna.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Uth_Duna_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un leviatán que domina el Bosque Escarlata como depredador alfa. Se ha adaptado a los entornos con abundante agua y suele verse con más frecuencia durante el aguacero. Aprovecha la humedad y sus propios fluidos corporales para crear un velo protector a su alrededor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán gigantesco y robusto, de cuatro patas y aspecto de varano o de foca. Sus escamas son rojas, anaranjadas y moradas, con un patrón a rayas como el del pez arapaima, y tiene marcas amarillas tras los ojos. La cabeza es estrecha, de pez, con branquias y mandíbulas extensibles de dientes pequeños. De la cabeza, el lomo, las patas y la cola le salen tentáculos con finos cilios que sostienen unas grandes aletas de agua translúcidas e iridiscentes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los cilios segregan una mucosidad que, mezclada con agua, forma un velo que absorbe los golpes y le añade peso. Con él aplasta a sus enemigos con barrigazos y golpes de cuerpo que levantan olas capaces de barrer la zona. Muerde, da zarpazos y coletazos, y en el agua es rápido y ágil. Si pierde el velo, se vuelve más ligero y agresivo, aunque menos protegido, hasta que lo regenera."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.681,36 cm",
+    "±3.426,18 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Bosque Escarlata, siempre cerca de los ríos y de las aguas profundas del gran lago del norte; su nido está en lo alto de la presa del bosque.",
+   "iconos": [
+    "forest",
+    "lake",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es el superdepredador del Bosque Escarlata y aparece sobre todo durante el aguacero, cuando sube el nivel de los ríos. Es agresivo y pelea con otros monstruos que comparten sus aguas, como el Mizutsune o el Lagiacrus; solo el Arkveld lo supera. En el lago caza grandes peces, como el atún gastrónomo."
+ }
+]

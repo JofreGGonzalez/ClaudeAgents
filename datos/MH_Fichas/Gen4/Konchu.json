@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Konchu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Konchu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Konchu_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Neopterones que viajan largas distancias para alimentarse y que pueden sobrevivir en casi cualquier entorno. Los Konchu se enrollan en una bola y ruedan para protegerse y para espantar a sus enemigos. Sus robustas corazas son fáciles de obtener y muy valoradas por los herreros.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños neopterones parecidos a cochinillas, con un caparazón muy duro de tono cobrizo cuyo color cambia según el entorno: rojizo en los volcanes, azul en las zonas frías, verde en las selvas y amarillo arena en el desierto. A diferencia de otros neopterones tienen cinco pares de patas en lugar de tres, y el par delantero tiene forma de abanico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su defensa principal es el exoesqueleto, tan resistente que las armas poco afiladas rebotan contra él; su parte inferior, en cambio, es vulnerable si quedan panza arriba. Al ver a un intruso agitan las patas delanteras, se enrollan en una bola y ruedan contra él a gran velocidad. Gracias a sus patas trepan por las paredes, pueden subirse a monstruos grandes y enterrarse para escapar."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±195 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en casi cualquier entorno, desde bosques, selvas y desiertos hasta volcanes y regiones heladas, donde rebuscan comida entre la maleza.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son carroñeros que viajan en pequeños grupos y recorren grandes distancias en busca de comida. Se defienden en grupo, aunque son la presa favorita del Yian Kut-Ku y del Yian Garuga, que se los tragan enteros. A veces se suben encima de un monstruo grande para protegerse, y le sirven así de armadura."
+ }
+]

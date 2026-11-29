@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Epítome",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Epítome.png",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Epioth.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros sumisos que habitan en el agua y subsisten con hierbas y musgo. Salen a menudo a la superficie a tomar el sol. Son muy tímidos; les entra pánico ante el peligro y se ponen a nadar sin control.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son herbívoros acuáticos de tamaño mediano que recuerdan a un plesiosaurio, con cuello largo y cuerpo ancho. Sus patas se han transformado en cuatro aletas con púas en el borde, tienen dos aletas en el centro del lomo y una cola de pez. El vientre y el cuello son blancos, la mitad superior del cuerpo es verde y presentan marcas anaranjadas en aletas y costados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Están perfectamente adaptados a la vida bajo el agua, donde pastan en el lecho y suben a la superficie cada cierto tiempo para respirar. No tienen armas reales: si se les ataca suelen huir, aunque a veces se defienden con golpes del cuerpo y coletazos poco potentes. Su mejor defensa es la huida, nadando a gran velocidad y sin rumbo fijo."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±1.008,6 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nadan en las aguas marinas que rodean la Isla Desierta y en las zonas sumergidas del Bosque Inundado, donde abundan las hierbas acuáticas y el musgo de los que se alimentan.",
+   "iconos": [
+    "wave",
+    "coral",
+    "lake"
+   ]
+  },
+  "comportamiento": "Son pacíficos y viven en grupos reducidos de dos o tres individuos. Pasan el día pastando y tomando el sol en la superficie. Son la presa habitual de grandes depredadores marinos como el Lagiacrus, y cuando un Gobul o un Lagiacrus entra en la zona huyen despavoridos. Sus tripas son muy apreciadas por los humanos."
+ }
+]

@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Banbaro",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Banbaro.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Banbaro_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un monstruo provisto de dos cuernos gigantescos: un verdadero muro con patas. Carga contra sus enemigos con los cuernos hundidos en la tierra, arrancando incluso los árboles que encuentra a su paso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto grande y macizo que recuerda por su tamaño y sus cuernos al Duramboros. Está cubierto en su mayor parte de un denso pelaje blanco, con zonas de escamas grises en la cabeza y las patas. Su rasgo distintivo son sus gigantescos cuernos rosados, rematados en amplias palas como las de un alce. Tiene unas patas poderosas, una cola enorme y, cuando se enfurece, despliega un pequeño cuerno sobre el hocico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha cargando con toda su fuerza y arrasando lo que tiene delante, como el Barroth. Al embestir con los cuernos clavados en el suelo recoge tierra, rocas o troncos: con la tierra forma una bola que estrella en una gran explosión de escombros, y los troncos amplían el alcance de su carga o le sirven de proyectiles. Si arrastra roca volcánica deja rastros de lava. Barre los escombros con su cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Arroyo de Escarcha, cerca de las aguas termales, aunque por motivos desconocidos aparece en casi cualquier región del Nuevo Mundo.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "lakeRound",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Pese a su ferocidad es herbívoro: excava la nieve con sus cuernos para alimentarse de plantas y bayas enterradas. Suele pasar el tiempo junto a las aguas termales, donde toma el sol. Es dócil en general, pero territorial, y se vuelve muy agresivo cuando se le provoca."
+ }
+]

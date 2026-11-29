@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Bombadgy",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bombadgy.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Bombadgy_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Pequeño monstruo omnívoro de forma redondeada. Por todo su cuerpo fluye un gas inflamable que expulsa si se ve amenazado. Dicho gas tiene propiedades explosivas, por lo que muchos cazadores astutos lo han usado en combate a lo largo de la historia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una pequeña bestia con colmillos inspirada en el tanuki: parece un tejón o mapache obeso de piel gris y flácida, con orejas puntiagudas, una cola corta y abultada y unas cejas largas, como zarcillos, que le dan un aire de anciano. El lomo y los costados están recorridos por hileras de escamas triangulares, y sus patas escamosas terminan en cinco dedos con largas garras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Después de comer, hincha su cuerpo con un gas inflamable hasta volverse casi esférico y lo expulsa para defenderse; al salir, el gas estalla, lo que lo convierte en una auténtica bomba viviente. Los cazadores aprovechan esta peculiaridad golpeándolo para lanzarlo contra otros monstruos, donde provoca una potente explosión."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Templo Olvidado, las antiguas ruinas cercanas a la aldea Kamura, que patrulla en pequeños grupos o en solitario.",
+   "iconos": [
+    "mountain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "No es agresivo y solo ataca si se le provoca, aunque tampoco rehúye la confrontación: ladra y gruñe a las criaturas cercanas hasta que lo dejan en paz o lo atacan. Se mueve en solitario o en pequeños grupos."
+ }
+]

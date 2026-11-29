@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Noios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Noios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Noios_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Dracoalados cuyo grito, cuando se asustan, suena como el de una cápsula chillona. Pueden atraerse con carne para cazarlos por sus materiales o utilizarlos como medio de transporte.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son muy parecidos a los Mernos, pero con una coloración marrón claro adaptada al desierto. Combinan rasgos de pterosaurio y de buitre: tienen la cabeza de un buitre, con un gran pico ganchudo, y una bolsa colgante en la garganta. El lomo está cubierto de pequeñas espinas y su larga cola termina en una aleta. Esa bolsa es la vesícula con la que producen sus gritos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Cuando se asustan lanzan un chillido estridente que sobresalta a quienes están cerca y desencadena una reacción en cadena en la bandada. Son capaces de imitar el bramido de un Diablos, con lo que pueden atraerlo cuando se sienten amenazados. Como otros dracoalados, soportan el peso de un cazador en vuelo durante breves trayectos."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en grandes bandadas en las zonas abiertas del Yermo de Agujas, donde vuelan alrededor de sus altas agujas de roca; también aparecen en las Tierras Destino.",
+   "iconos": [
+    "desertRound",
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Son asustadizos y no atacan a los cazadores. Se alimentan de hormigas y bajan al suelo atraídos por la carne cruda. Sus chillidos sirven de alarma para el resto de la bandada, pero a menudo acaban atrayendo a monstruos como el Diablos o la Diablos Negra."
+ }
+]

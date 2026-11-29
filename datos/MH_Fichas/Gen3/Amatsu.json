@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Amatsu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Amatsu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Amatsu_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un dragón anciano avistado en el Pináculo Sagrado. Un portador de tormentas, según el folclore de Yukumo. La aparición de Amatsu viene acompañada de furiosos huracanes y horribles tormentas. Se dice que su apabullante poder es el peor desastre natural posible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene una estructura corporal parecida a la de un leviatán y flota en el aire igual que estos nadan. Su cuerpo, blanco pálido con tonos verdes por las algas, está cubierto de grandes aletas que recorren sus cuatro extremidades y su lomo; el vientre es gris y escamoso. Su cabeza es pequeña, con largos bigotes carnosos y dos grandes cuernos dorados. Como nunca se posa, sus patas traseras son pequeñas y casi vestigiales."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Controla a voluntad el viento y las tormentas: «nada» por el cielo con sus aletas sobre las corrientes que genera, levanta vendavales y tornados, se protege con una barrera de viento y provoca lluvias torrenciales. Almacena grandes cantidades de agua que dispara en chorros a presión capaces de partir la roca. A diferencia del Kushala Daora, su poder no disminuye con las heridas, sino que aumenta con su furia, y llega a lanzar los rayos de la tormenta."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±3.133,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cree que vive solo en el Pináculo Sagrado y los alrededores de la aldea Yukumo, patrullando a gran altura en el cielo, aunque también se ha visto en los Manantiales Infernales de Kamura.",
+   "iconos": [
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es una calamidad viviente: su sola presencia arrasa el paisaje y expulsa a los demás monstruos de su territorio. Muy territorial, ataca a cualquier intruso, sobre todo a monstruos voladores y aeronaves humanas, y arrasa con sus tormentas a toda competencia al reclamar un territorio. Llega a descender para destruir poblaciones humanas: se sabe que en el pasado arrasó la ciudad de Tsukito."
+ }
+]

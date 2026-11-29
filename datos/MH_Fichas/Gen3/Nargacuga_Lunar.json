@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Nargacuga Lunar",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lucent Nargacuga.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Lucent_Nargacuga_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Especie rara de Nargacuga cuyas costumbres y hábitat son todo un misterio. La leyenda cuenta que aparece en las noches de niebla en un lugar recóndito, pero el Gremio aún no ha comprobado la veracidad de tal historia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Nargacuga; conserva las características típicas de la especie, pero es de mayor tamaño que sus parientes. Su pelaje y sus escamas son de un azul metálico, con mechones de pelo blanco, el pecho dorado, alas violáceas y un lomo que refleja un blanco plateado. Su cabeza y su pecho son mucho más duros que los de las otras variedades."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su habilidad principal es volverse invisible: las escamas metálicas de su cuerpo reflejan la luz de la luna y lo ocultan por completo, hasta el punto de que solo lo delatan la estela roja de sus ojos al enfurecerse y el polvo que levanta al saltar. Le basta con agitar la cola para erizar sus púas, que lanza con cualquier coletazo y contienen un veneno potentísimo. También asesta dobles golpes de cola, como el Nargacuga Verdoso."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.503,8 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cree que habita en algún lugar oculto de la Torre y solo sale de noche; también se ha visto en el Gran Bosque y en la Arena Abandonada.",
+   "iconos": [
+    "tower",
+    "eyes"
+   ]
+  },
+  "comportamiento": "Es extremadamente territorial. Acecha a intrusos y presas al amparo de la noche y la niebla, oculto por la luz de la luna, y los abate con ataques astutos y agresivos de efectos venenosos. Por lo demás, sus costumbres siguen siendo un misterio incluso para el Gremio."
+ }
+]

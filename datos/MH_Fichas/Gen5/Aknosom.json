@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Aknosom",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Aknosom.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Aknosom_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Cuando este gigantesco wyvern ave se yergue sobre una pata, su peculiar collar le da el aspecto de una monstruosa sombrilla. Es fieramente territorial: en cuanto detecta intrusos, extiende las alas y despliega su cresta en forma de ojo con un efecto aterrador.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern ave con aspecto de grulla, inspirado en el kasa-obake, el paraguas con un ojo y una sola pierna del folclore japonés. Alrededor de la cabeza tiene un gran collar rojo y dorado en forma de sombrilla, con los mismos colores que sus alas y que su cresta con forma de ojo. Tiene un pico largo, ojos amarillos, el cuerpo cubierto de escamas y plumas blancas, patas largas y finas y una cola acabada en gancho. Suele descansar sobre una sola pata."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Despliega o pliega su collar para intimidar, usarlo como escudo o golpear con él, y clava con fuerza su duro pico en el suelo sin dañarse. Gracias a su dieta produce un fluido inflamable con el que escupe bolas de fuego que rebotan y dejan llamas duraderas en el suelo. Es ágil: corre a gran velocidad, da tajos con sus alas afiladas, salta, patea y ataca en vuelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±763,72 cm",
+    "±1.043,75 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra en el Templo Olvidado y en las Islas Heladas, y en Elgado en la Jungla y en la Fortaleza.",
+   "iconos": [
+    "mountain",
+    "SnowMountainRedondo",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es muy territorial e intenta ahuyentar a cualquier intruso exhibiendo su collar y su cresta. Con su largo pico captura monstruos pequeños, como los Altaroth, y de esa dieta obtiene el fluido combustible que utiliza en combate."
+ }
+]

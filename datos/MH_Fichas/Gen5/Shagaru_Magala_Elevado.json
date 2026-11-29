@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Shagaru Magala Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shagaru Magala Elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Shagaru_Magala_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Shagaru Magala que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: libera mayores cantidades de virus del Frenesí, que estallan con un radio mayor, y aplasta con sus poderosas alas-brazo a todo lo que se cruza en su camino.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Shagaru Magala común, pero con la mayor parte del cuerpo oscurecida; solo las alas y la cabeza conservan su color blanco tostado. En la punta de las alas, de la cola y de los cuernos presenta heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su afinidad con el virus del Frenesí lo hace inmune al de los Qurio, cuya energía absorbe con facilidad. Con más fuerza y velocidad, usa sus alas-brazo con efectos aún más devastadores y produce enormes cantidades de virus: sus golpes dejan charcos de Frenesí explosivos y réplicas, y su ataque más fuerte invoca varios pilares de virus que convergen sobre su objetivo y estallan."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.561,98 cm",
+    "±2.030,58 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en las Fuentes Infernales, el Bastión y la Arena Olvidada.",
+   "iconos": [
+    "volcanic",
+    "castle",
+    "tower"
+   ]
+  },
+  "comportamiento": "Se le considera una amenaza mayor que el Shagaru Magala común e incluso que el Gore Magala Caótico, porque combina el poder de los Qurio con el del virus del Frenesí. Es, junto al Valstrax Carmesí Elevado, el más fuerte de los dragones ancianos elevados."
+ }
+]

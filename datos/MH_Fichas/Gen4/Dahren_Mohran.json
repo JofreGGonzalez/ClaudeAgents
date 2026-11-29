@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Dah'ren Mohran",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dahren Mohran.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Dahren_Mohran_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Dragones ancianos colosales que nadan por el Gran Desierto, rompiendo los obstáculos con sus cuernos en espiral. Su peculiar color proviene de una capa de metales oxidados y otros minerales raros que se acumulan en su piel a lo largo de sus longevas vidas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gigantesco dragón anciano con forma de ballena, pariente del Jhen Mohran, del que se distingue por estar aún más acorazado y por su intenso color rojizo. Su cuerpo es más afilado y espinoso, con protuberancias picudas en el lomo y en las patas delanteras. En lugar de los dos colmillos del Jhen Mohran, de su cara sale un único cuerno descomunal, como un cuchillo o un taladro, que se prolonga varios metros. En el lomo tiene un espiráculo y una aleta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada bajo la arena del desierto como una ballena en el mar y tritura con su cuerno en espiral todo obstáculo que encuentra. Su tamaño colosal le permite golpear de lado y embestir barcos de arena enteros con el cuerno. También levanta rocas y puede lanzar desde el lomo una enorme roca con forma de cuerno que se clava allí donde cae. Sus capas de mineral le sirven de coraza natural."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±11.446,5 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en el Gran Desierto, un mar de arena distinto del que recorre el Jhen Mohran, por el que nada sin descanso.",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es un dragón anciano de vida muy larga: cuanto más viejo es, más gruesa es la capa de minerales que lleva adherida, y bajo ella pueden acumularse menas muy valiosas. Por eso su paso por el Gran Desierto atrae a las flotas de cazadores, que lo persiguen en barcos de arena. Es más agresivo que el Jhen Mohran y ataca con mayor frecuencia."
+ }
+]

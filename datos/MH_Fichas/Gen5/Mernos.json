@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Mernos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mernos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Mernos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Dracoalados que devoran fragmenueces. Si se asustan, sus bandadas pueden desplazarse largas distancias, lo que los convierte en un medio de transporte ideal para los cazadores más listos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son dracoalados de cuerpo delgado que recuerdan a los Remobra o a pterosaurios primitivos como el dimorfodonte. Tienen un pico en forma de hacha, un cuerno amarillo en la cabeza y una barbilla puntiaguda. Su piel es azul, sus grandes alas son verdosas y cuentan con dos pequeñas garras, y su larga cola termina en una punta triangular amarilla."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son voladores resistentes, capaces de recorrer grandes distancias cargando con el peso de un cazador. Por ello, los cazadores del Nuevo Mundo los usan como montura: se agarran a ellos con la eslinga para desplazarse por las zonas de caza o regresar al campamento. No tienen medios de ataque destacables."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en zonas boscosas, sobre todo en el Bosque Primigenio, y también se ven en el Yermo de Agujas y en las Tierras Destino.",
+   "iconos": [
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Son pacíficos con los cazadores. Forman pequeñas bandadas de tres a cinco ejemplares que recorren el bosque en busca de frutos secos; si uno de ellos se desplaza, los demás lo siguen. Son los primeros wyverns domesticados como medio de transporte. Cada región del Nuevo Mundo tiene un pariente cercano: Noios, Raphinos y Barnos."
+ }
+]

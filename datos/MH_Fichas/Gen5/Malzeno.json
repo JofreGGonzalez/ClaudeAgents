@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Malzeno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malzeno.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Malzeno_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón recubierto de elegantes escamas plateadas. Ataca a su presa por la espalda y de noche para extraerle la energía vital con los Qurio. Aunque tiene un aspecto casi regio, tras extraer energía puede tornarse de un agresivo y sangriento color carmesí: esta forma, temida por muchos, se conoce como Sanguinación.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Inspirado en los vampiros europeos, tiene la silueta de un dragón europeo, parecida a la del Velkhana, con escamas oscuras y plateadas y enjambres de Qurio, pequeñas criaturas voladoras parecidas a sanguijuelas, en el cuello, el pecho y las patas delanteras. Sus alas, grises por encima y rojas por debajo, rematan en una gran garra, y puede envolverse en ellas como en una capa. Luce dos grandes cuernos dorados, una gorguera en el cuello y una cola acabada en tres puntas móviles. Al absorber energía, sus ojos y alas brillan y su cuerpo se oscurece."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vive en simbiosis con los Qurio: los dirige para drenar la vida de sus presas y dispara racimos de su energía, y muchos de sus golpes causan la plaga sangrienta, que merma poco a poco la salud. Exhala energía de dragón en rayos y ondas que provocan erupciones. Es muy acrobático y, pese a su delgadez, golpea con fuerza brutal; su cola puede levantar y lanzar a un Lunagaron. Se teletransporta tras cubrirse con las alas, y en la Sanguinación se mueve aún más rápido y sus ataques estallan."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.843,47 cm",
+    "±2.477,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su dominio principal son las ruinas del Bastión, en Elgado, pero también aparece en el Templo Olvidado y en las Grutas de Lava de Kamura.",
+   "iconos": [
+    "castle",
+    "volcanic",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es un dragón solitario, poderoso y agresivo. Caza Capabras o Slagtoth y envía a los Qurio a drenar su energía vital para rematarlas con la cola. Se adueñó del Bastión, al que atacó y convirtió en su dominio. Antaño fue pacífico y convivía con los humanos, pero, tras enfrentarse al Archidemonio del Abismo, quedó forzado a la simbiosis con los Qurio y cambió de forma."
+ }
+]

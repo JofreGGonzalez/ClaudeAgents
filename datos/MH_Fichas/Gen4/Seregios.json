@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Seregios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seregios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Seregios_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Wyverns voladores con escamas afiladas como cuchillas que cubren su cuerpo. Los Seregios son conocidos por su carácter extremadamente territorial y belicoso, y por su movilidad aérea y sus potentes patas traseras en intensos combates contra otros grandes monstruos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador bípedo de tamaño medio, cubierto de lustrosas escamas doradas y afiladas, orientadas hacia delante, que puede mover una a una y erizar como una piña. Tiene marcas rojas alrededor de los ojos que se prolongan por el cuerpo, un único cuerno curvado hacia atrás y una cola en forma de lanza. Sus patas son zigodáctilas, con dos dedos hacia delante y dos hacia atrás, perfectas para agarrar a sus presas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un cazador aéreo muy desarrollado que se mueve con la agilidad y la velocidad de un halcón. Ataca sobre todo con sus patas traseras, con zarpazos y barridos en vuelo, y sus fuertes garras le permiten atrapar a monstruos pequeños o a cazadores y lanzarlos. Lo que lo hace temible son sus filoescamas: corta con ellas y las dispara desde el cuello o la cola, causando heridas que sangran profusamente. Enfurecido, eriza todas sus escamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.520,73 cm",
+    "±2.246,53 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es originario de una remota región montañosa poco documentada, pero hoy se encuentra en toda clase de entornos, sobre todo en desiertos como las Dunas, y también en el Vergel Eterno, el Monte Cielo o el Canal Helado.",
+   "iconos": [
+    "desertRound",
+    "mountain",
+    "lakeRound",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es feroz con presas y rivales, intenta arrebatar su territorio a otros monstruos y se impone como superdepredador allá donde va. Sus luchas territoriales con otros Seregios son siempre a muerte, por lo que es una especie muy escasa. Rara vez se había visto hasta que un Seregios Ápice, superviviente del virus del Frenesí, desplazó a su población por todo el mundo. Cansado, caza Apceros, Aptonoth o Popo."
+ }
+]

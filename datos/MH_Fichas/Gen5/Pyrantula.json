@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Pyrantula",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pyrantula.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Pyrantula_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Prole de la Rakna-Kadaki Pira. Suelen quedarse quietas y dependen casi por completo de su progenitora para moverse, pero consideran una amenaza a cualquiera que se acerque. Sus cuerpos contienen gases explosivos que su madre detona a través de sus telarañas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son las crías de la Rakna-Kadaki Pira y tienen la misma forma que los Rachnoid: pequeñas arañas envueltas en una bola de seda. Se diferencian por el color: su exoesqueleto es gris oscuro o negro, sus ojos son amarillos y la tela que las recubre brilla con un naranja intenso, como el magma. En su interior almacenan un gas explosivo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Liberan su gas explosivo para provocar la plaga explosiva (nitro) a quien esté cerca, atacan con fuego y lanzan telarañas pegajosas. Su madre las usa como armas: las esparce por el campo de batalla para que acosen a sus enemigos o las une a ella con un hilo de seda que prende como una mecha, haciéndolas estallar a distancia."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan las Grutas de Lava y también se encuentran en el Bastión, siempre en las mismas zonas que su madre.",
+   "iconos": [
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Son muy agresivas y atacan con fervor a cualquier intruso que se acerque a su territorio. Viven en libertad o junto a la Rakna-Kadaki Pira, de la que dependen para moverse; son lo bastante inteligentes como para obedecer sus llamadas y coordinarse con ella en el combate."
+ }
+]

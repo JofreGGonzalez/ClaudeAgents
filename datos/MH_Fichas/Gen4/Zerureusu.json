@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Zerureusu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un wyvern volador de un blanco ceniciento, pariente del Rathalos, cuyo cuerpo brilla con una misteriosa luz azul. Solo se le ha visto en la Torre, y es el único monstruo conocido capaz de usar la luz como arma.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador bípedo de aspecto muy parecido al Rathalos, pero de color blanco ceniciento y gris, con formaciones de cristal y púas repartidas por su caparazón que emiten un brillo azul interior. Las púas de sus alas son más cortas y numerosas, y la punta de sus dedos alares está afilada como una hoja, con una estructura en forma de hacha. Sus membranas tienen un dibujo hexagonal que les da aspecto de alas de ave. Su cola, más grande y sin púas, acaba en un robusto cristal afilado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es muy ágil y rápido y conserva ataques parecidos a los del Rathalos, como el picado, pero ataca con el elemento luz: lanza un rayo luminoso de barrido, una lluvia de proyectiles de luz y ondas que imitan las luces de los terremotos, y dispara las púas de sus alas como pararrayos para dirigir orbes de luz. Puede hacer crecer las protuberancias de su cabeza, alas, patas y cola para potenciar sus ataques. Al volar deja una estela de partículas azules y sus ojos, una estela roja."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.579,4 cm",
+    "±2.428,3 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Hasta ahora solo se le ha visto en la Torre, donde el Gremio lo mantiene bajo control.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Apenas se sabe nada de su ecología, salvo que es un monstruo extremadamente poderoso. Aprende de la forma en que se le ataca y reacciona en consecuencia: cristaliza la cabeza, las alas o las patas según el tipo de daño que más recibe, lo que le da nuevos ataques. Parece guardar una relación de complementariedad con el misterioso Unknown, blanco y azul frente a rojo y negro."
+ }
+]

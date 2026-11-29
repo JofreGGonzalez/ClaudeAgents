@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Quematrice",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Quematrice.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Quematrice_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Wyvern bruto con una cola desproporcionadamente larga. Lanza una sustancia inflamable que luego prende arrastrando la cola por el suelo. Suele verse luchando contra otros carnívoros de menor tamaño por la carroña.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto de cuerpo rechoncho que combina rasgos de reptil y de ave, inspirado en la cocatriz. Está cubierto de escamas verdes con rayas rojas y azules, y, como otros wyverns brutos, tiene brazos cortos y grandes patas traseras. Alrededor de los ojos tiene crestas anaranjadas que parecen una máscara, y en la cabeza y la garganta lleva una cresta y una barba carnosas como las de un gallo. Su cola, enorme, está envuelta en capas de piel suelta que segregan un aceite muy inflamable."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha sobre todo con la cola: golpea el suelo, da coletazos laterales o en círculo y suelta un fluido combustible que se vaporiza enseguida y arde al rozar el suelo, creando oleadas de fuego e incendiando la hierba. Así amplía mucho su alcance. También da picotazos y embiste a quien se pone delante."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.107,3 cm",
+    "±1.542,76 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las praderas y zonas secas de los Llanos Barlovento, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "lakeRound",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un monstruo agresivo pero relativamente débil, que rara vez caza: se alimenta sobre todo de los cadáveres de herbívoros que dejan otros depredadores. Por eso suele enfrentarse a carnívoros más pequeños, a los que ahuyenta de la carroña con las llamas de su cola. A veces cae en las trampas de arena de los Balahara."
+ }
+]

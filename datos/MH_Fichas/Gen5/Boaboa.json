@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Boaboa",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Boaboa.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Boaboa_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "La «tribu que viste de bestia»: lynians del Arroyo de Escarcha que se disfrazan de Popo para acompañar a sus manadas y darles caza, y que reciben a los intrusos con armas impregnadas de venenos y somníferos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tienen la forma básica de un Grimalkyne, pero con una complexión más robusta y un pelaje blanco mucho más denso, adaptado al frío. Llevan máscaras toscas que imitan la cabeza de un Popo y armas hechas con sus restos; las puntas de los colmillos de la máscara están pintadas del color que corresponde al estado que provoca cada individuo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los Gajalaka, combaten con armas que causan parálisis, veneno o sueño según el color de su máscara. Su disfraz de Popo no es solo ritual: les permite mezclarse con las manadas y acercarse a sus presas sin levantar sospechas."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en el Arroyo de Escarcha, la gélida región del Nuevo Mundo, donde viajan junto a las manadas de Popo.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Su relación con los Popo es doble: se alimentan de ellos, pero también los veneran, se visten como ellos y viajan con sus manadas. Los jóvenes de la tribu pasan un rito de iniciación que consiste en cazar un Beotodus; quienes sobreviven son considerados héroes."
+ }
+]

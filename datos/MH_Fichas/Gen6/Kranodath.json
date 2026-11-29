@@ -1,0 +1,35 @@
+[
+ {
+  "nombre": "Kranodath",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kranodath.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Karanodath_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Carnívoros que habitan en la Cuenca Oleosa. Sus cráneos han evolucionado para expandir y retraer la coraza y embestir a su presa con golpes contundentes. Se alimentan de Gelidron y forman pequeñas manadas, y a veces se encaraman a la cabeza de grandes monstruos para aturdirlos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tienen la silueta de un dromeosáurido, parecida a la de los Talioth: cuerpo delgado, patas largas, brazos flexibles y una cola larga y rígida. Su cuerpo es oscuro, con tonos grisáceos o negros y bordes dorados en el lomo, y la cabeza tiende al morado. Los ojos son diminutos, casi imperceptibles, y la boca está llena de dientes afilados. Sobre el hocico tienen un casco rojo y, de la cabeza y el cuello, salen cuatro gruesas placas reforzadas con pirita."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pueden abrir y cerrar a voluntad las cuatro placas del cráneo. Al juntarlas, la cabeza adopta forma de martillo y la usan para dar cabezazos contundentes. Atacan incluso a monstruos grandes: se aferran a su cráneo y lo golpean una y otra vez hasta aturdirlo. Los cazadores aprovechan a veces esta conducta para que aturdan a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se conocen en la Cuenca Oleosa, donde merodean por las zonas de pozas en las que viven sus presas, los Gelidron.",
+   "iconos": [
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son depredadores que cazan en manadas reducidas. Su presa principal es el Gelidron, al que matan en gran número en una sola cacería y cuyos cadáveres dejan amontonados para otros carroñeros. No dudan en enfrentarse a monstruos grandes que se acercan demasiado mientras comen."
+ }
+]

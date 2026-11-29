@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Odogaron Ébano",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Odogaron Ébano.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Ebony_Odogaron_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Odogaron que recorre el territorio en busca de su próxima comida y a menudo lleva presas recién cazadas en la boca. Es mucho más feroz que su pariente y se le ha visto exhalar humo negro por la boca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Odogaron, por lo tanto, comparte casi todas sus características. Como él, tiene escamas y protuberancias óseas que parecen tejido muscular, pero de un azul oscuro y negro azabache, de ahí su nombre. Sus garras aserradas son de un rojo sangre más intenso, quizá por la sangre de sus presas, su cola brilla como la obsidiana, sus ojos brillan en rojo y de su boca brota un humo negro con propiedades de elemento dragón, como el del Deviljho Salvaje."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Combate con la misma precisión letal que el Odogaron común: zarpazos, coletazos y mordiscos con sus poderosas mandíbulas en cuanto ve un hueco. Además, suma barridos y ataques de área, el humo que genera en la boca provoca la plaga de dragón y escupe trozos de la carne que va comiendo impregnados de energía dragón. Lleva siempre su última presa en la boca como reserva con la que potenciar sus capacidades cuando lo necesita."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.249,88 cm",
+    "±1.722,05 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita sobre todo el Valle Putrefacto y los Altiplanos Coralinos, como su pariente, pero merodea por casi todo el Nuevo Mundo, hasta el Arroyo de Escarcha, en busca de presas.",
+   "iconos": [
+    "lakeRound",
+    "coral",
+    "forest",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es agresivo y está siempre de caza. Su ferocidad le lleva a atacar incluso a los Odogaron comunes: se le vio matar a uno en los Altiplanos Coralinos y arrojar su cadáver al Valle Putrefacto."
+ }
+]

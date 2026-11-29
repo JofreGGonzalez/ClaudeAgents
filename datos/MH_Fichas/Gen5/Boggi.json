@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Boggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Boggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Boggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns ave que viven en el Bastión. Estas astutas criaturas cazan con ingenio y suelen aguardar a que su presa se debilite antes de atacar. Son peligrosas, de grandes garras y tienden a atacar en grupo, así que no conviene acercarse a ellas a la ligera.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tienen la estructura de un pequeño dinosaurio terópodo, como los Wroggi o los Baggi, pero su cabeza recuerda a la de una hiena o a la de un duende del folclore europeo: grandes orejas puntiagudas y caídas, caninos inferiores enormes y ojos dorados. Su piel escamosa es amarilla con manchas marrones, y una franja de pelo oscuro les recorre los hombros, el lomo y la cola. Suelen llevar la larga lengua colgando."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Atacan con mordiscos y con saltos en los que descargan sus grandes garras. Su estrategia se basa en la resistencia y la paciencia: usan su velocidad para agotar a la presa, la rodean en grupo y esperan el momento de mayor debilidad para golpear. Llegan a atacar a monstruos grandes cuando caen derribados."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en grupos en las zonas boscosas y en las tierras altas del Bastión, en el reino de Elgado.",
+   "iconos": [
+    "lakeRound",
+    "castle"
+   ]
+  },
+  "comportamiento": "Son astutos y calculadores, y cazan en manada aunque no parecen tener un jefe definido. Atacan al cazador en cuanto lo ven, pero huyen ante el peligro. Están en un escalón bajo de la cadena alimentaria y deben evitar a grandes depredadores como el Garangolm, el Goss Harag o el Gore Magala."
+ }
+]

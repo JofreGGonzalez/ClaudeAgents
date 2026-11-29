@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Narwa de Trueno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Narwa la Serpiente del Trueno.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Thunder_Serpent_Narwa_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "¡Mi rey, oh, mi rey! Venid deprisa.\nCon mi grácil relámpago partamos la tierra indivisa.\nCercenemos el cielo, desgajemos los terrenos.\nAlcancemos el paraíso entre vendavales y truenos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la hembra de una especie de dragón anciano formada por ella y el Ibushi de Viento, inspirada en el raijin, el dios del trueno japonés. Como el Amatsu, tiene un cuerpo largo de leviatán, brazos desarrollados, pequeñas patas traseras como aletas y una larga cola; sus fauces dobles se abren en varias partes. Es amarilla y naranja, con tentáculos dorados de la cabeza a la cola, dos grandes cuernos hacia atrás y un enorme saco dorado entre las patas traseras. Es la mayor de las dos serpientes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus vesículas de trueno moradas, en la cabeza, el pecho, el lomo, los brazos y la cola, generan y acumulan electricidad y crean el campo electromagnético con el que levita, incluso boca abajo, y eleva rocas y objetos metálicos a su alrededor. Prefiere atacar a distancia con descargas, anillos y rayos de energía morada, y su cuerpo electrificado abrasa a quien lo toca. Su carga crece durante el combate y su sola presencia desata violentas tormentas eléctricas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±3.875,05 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Aguarda a su pareja en el Palacio Coralino, un lugar remoto y elevado donde ambos dragones establecen su nido.",
+   "iconos": [
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Cada cincuenta años, ella y el Ibushi emergen para aparearse: él vaga buscándola mientras ella espera en el lugar que ha elegido. La perturbación que causan enloquece a otros monstruos y desencadena el Frenesí que asola Kamura. Es menos móvil que el Ibushi, pero más inteligente y agresiva. Ambos se comunican con ondas que algunos wyverianos perciben («resonancia»). Al aparearse, absorbe la bioenergía del Ibushi y se convierte en Narwa la Creadora."
+ }
+]

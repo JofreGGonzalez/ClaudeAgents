@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Harpios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Harpios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Harpios_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns alados que destacan por el largo y afilado cuerno de la cabeza. Por grandes que sean, jamás atacan a los cazadores y prefieren permanecer junto al agua en busca de peces. Cuando los peces grandes empujan a los pequeños a la superficie, se dan auténticos banquetes de Harpios.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son dracoalados de un hermoso color azul celeste y azul oscuro. En la cabeza tienen una cresta amarilla parecida a la aleta dorsal de un pez vela y un cuerno largo y afilado que pueden plegar hacia atrás o alinear con el hocico, como la punta de un arpón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son pescadores expertos: sobrevuelan los bancos de peces y se lanzan en picado al agua para ensartarlos por sorpresa con el cuerno. Este cuerno es tan duro y afilado que los cazadores lo arrancan con la eslinga para usarlo como munición perforante. No tienen otra forma de defenderse y huyen cuando se les ataca."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan sobre todo junto a las aguas del Bosque Escarlata, aunque también anidan en los acantilados de la Cuenca Oleosa.",
+   "iconos": [
+    "forest",
+    "lake",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son piscívoros y pacíficos: nunca atacan a los cazadores y prefieren huir. Al atardecer se reúnen sobre la presa del Bosque Escarlata durante el frenesí de los peces; vuelan en círculo sobre el banco y van cayendo en picado uno tras otro para arponearlos."
+ }
+]

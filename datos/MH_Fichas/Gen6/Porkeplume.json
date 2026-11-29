@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Porkeplume",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Porkeplume.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Porkeplume_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro que viven en manada en el corazón de las Ruinas de Wyveria. Son muy tímidos y, al mínimo indicio de peligro, se protegen hinchando las cerdas de la cabeza. Si la cosa va a más, un miembro de la manada carga contra el enemigo para que los demás puedan huir.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns ave bípedos con la silueta de un dinosaurio terópodo, parecidos a un Oviraptor e inspirados en la gallina sedosa. Están cubiertos de un plumaje blanco y esponjoso, pardo en las patas y la cola y anaranjado en la cabeza y el vientre. Tienen pico, y un gran copete de plumas blancas en la cabeza oculta unas cerdas afiladas que se erizan cuando se sienten amenazados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su única defensa son las cerdas del copete: las erizan para disuadir a los atacantes y, si hace falta, embisten con ellas a cabezazos. Son tan afiladas que provocan heridas sangrantes, y por eso los cazadores las usan como cápsulas de sangrado para la eslinga."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en el corazón de las Ruinas de Wyveria, aunque también se ven en los Acantilados del Témpano.",
+   "iconos": [
+    "tower",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son muy asustadizos y viven en pequeñas manadas. Huyen ante cualquier peligro, cazadores incluidos. Cuando la amenaza persiste, un ejemplar se arriesga a cargar contra el enemigo para que el resto del grupo pueda escapar."
+ }
+]

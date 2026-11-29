@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Tigrex Ígneo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_TigrexFundido.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Molten_Tigrex_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante poco común de Tigrex cuya existencia se supuso tras descubrirse huellas y marcas de garras mucho mayores que las de un Tigrex normal. Como no hay testigos directos fiables que hayan sobrevivido, su existencia sigue siendo objeto de debate entre los cazadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Tigrex; conserva las características típicas de la especie. Se distingue por sus escamas de un rojo sangre intenso, salpicadas de púas y garras azul metálico, y por la parte superior de las membranas alares, de un gris apagado. Es algo más grande que el Tigrex común y que el Tigrex Pardo. Su metabolismo es tan alto que desprende continuamente piel muerta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "La piel muerta que suelta forma un polvo explosivo que estalla al prender: sus cargas, giros y mordiscos provocan explosiones y dejan en sus presas un polvo que acaba estallando. Sus garras lanzan chispas al correr, como pedernales. Tiene dos estados de furia: en el primero se le marcan en rojo las venas de la cabeza, las patas y la cola y gana velocidad; en el segundo se le enrojecen los ojos, lanza rugidos explosivos y esparce nubes de polvo explosivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.313,9 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en la cima de la Torre, quizá por el clima fresco y la abundancia de presas grandes en los alrededores.",
+   "iconos": [
+    "tower",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Se sabe muy poco de su comportamiento, pero es sin duda muy agresivo y feroz con quienes invaden su territorio. En la cima de la Torre no hay fuentes de alimento a su alcance, por lo que, cuando se cansa, permanece así hasta que vuelve a enfurecerse."
+ }
+]

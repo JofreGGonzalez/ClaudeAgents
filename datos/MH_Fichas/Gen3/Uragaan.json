@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Uragaan",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uragaan.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Uragaan_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Enormes wyverns brutos que comen minerales, usando sus poderosas mandíbulas para pulverizar rocas. Fijan piedras en su piel con lava y las sueltan con vibraciones para que exploten. Los minerales se pueden extraer cuando se les derriba.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto enorme, de aspecto tosco y pesado. Su piel brilla como el oro o el bronce y su lomo está cubierto de duras protuberancias cristalinas, planas por encima. Su rasgo más característico es una gran mandíbula de aspecto metálico, como un martillo, de la que sobresalen dos colmillos. Tiene patas delanteras muy pequeñas y una cola larga y ancha, y su vientre está cubierto de una sustancia pegajosa, parecida al alquitrán, con la que se adhiere rocas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su habilidad más famosa es enrollarse como una rueda y rodar a gran velocidad para aplastar a sus enemigos, incluso trazando ochos. Golpea el suelo con la barbilla, provocando temblores y un eco metálico, y barre con la cola esparciendo rocas explosivas que estallan con la vibración de sus golpes. Además libera gases procedentes de su dieta mineral: uno somnífero, azulado, y otro ardiente cuando se enfurece, como el Gravios."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±3.344,48 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en volcanes ricos en minerales, a sus anchas entre la roca y la lava; a veces aparece en la templada Isla Desierta y, en el Nuevo Mundo, en el Lecho de los Ancianos.",
+   "iconos": [
+    "volcano",
+    "volcano2",
+    "beach"
+   ]
+  },
+  "comportamiento": "Se alimenta de minerales, que tritura hasta convertir la roca en polvo con sus potentes mandíbulas; cuando está cansado roe las paredes de roca. Tiene la costumbre de pegarse mineral al cuerpo con lava, por lo que al abatirlo se pueden extraer minerales de él. Defiende su territorio y libra disputas con otros habitantes del volcán, como el Lavasioth."
+ }
+]

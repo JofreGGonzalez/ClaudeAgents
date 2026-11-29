@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Fulmen Astalos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Boltreaver_Astalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Quien queda atrapado en el rayo de este singular Astalos desaparece sin dejar rastro, salvo su sombra. Las propiedades eléctricas de su caparazón le permiten planear y crear cargas electromagnéticas con las que da caza a sus presas. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Astalos común, aunque más fornido y con un ligero tono turquesa en las escamas y el caparazón. Las garras de sus alas, más grandes y afiladas, las pinzas de su cola y la cresta de su cabeza son mucho mayores que las de su pariente. Sus órganos eléctricos se han desarrollado de forma desmesurada, por lo que en estado normal ya parece un Astalos totalmente cargado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tiene una capacidad de carga mayor que la del Astalos común y puede sobrecargarse más allá de su límite, momento en que su electricidad pasa del verde a un azul pálido como el cielo despejado. Manipula en cierta medida el electromagnetismo para crear orbes que atrapan a sus presas y planear por el aire. Con su cresta genera durante unos instantes una hoja de energía eléctrica con la que acuchilla, y lanza descargas por la cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±2.108,45 cm",
+    "±2.441,36 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha visto en los mismos entornos templados que el Astalos común, como el Bosque Rocoso, la Ciénaga o la Estepa Otoñal, y también en la Isla Ingel y la Zona Sagrada.",
+   "iconos": [
+    "lakeRound",
+    "forest",
+    "volcano2",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Astalos común, que ya es hiperagresivo: ataca sin cesar a sus enemigos aunque los haya perdido de vista. El brillo azul de su energía le ha dado el título de «Lord Trueno Azul» entre quienes lo han visto. Por su peligro, el Gremio exige una licencia especial para cazarlo."
+ }
+]

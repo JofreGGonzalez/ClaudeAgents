@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Seltas Sílice",
+  "titulo_png": "Monster Hunter/Frames/Titulo_SeltasDesierto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Desert_Seltas_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un neopterón de tamaño medio al que sus cuernos bifurcados y el amplio alcance de sus patas delanteras distinguen de sus parientes. Los Seltas Sílice son conocidos por su capacidad para excavar vastas galerías bajo tierra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Seltas, por lo tanto, comparte casi todas sus características. Su exoesqueleto es amarillento, con marcas naranjas, verdes y marrones, y sus ojos brillan de color verde. En lugar del único cuerno aserrado del Seltas común, tiene un cuerno de dos puntas con bordes dentados, parecido al de un escarabajo atlas o a los cuernos de un toro. Su capacidad de vuelo parece más reducida que la de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa su cuerno bifurcado para abrirse paso bajo la arena y la tierra y atacar a sus presas desde abajo. Es más agresivo que el Seltas común: carga con sus cuernos, más fuertes y peligrosos, con mayor habilidad, ataca desde el aire con embestidas y dispara desde el abdomen tres bolas de un fluido que contiene un veneno paralizante para inmovilizar a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±594,9 cm",
+    "±754,4 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las Dunas, donde excava sus galerías bajo la arena junto a la Seltas Sílice Reina, y también se le ha visto solo en la Estepa Otoñal, la Sima Hueca y el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Como el Seltas común, es la pareja de su reina, la Seltas Sílice Reina, con la que solo aparece en las Dunas. Ella lo somete y llega a usarlo como proyectil: lo dispara con su cañón de agua contra sus enemigos, aunque eso le cueste la vida."
+ }
+]

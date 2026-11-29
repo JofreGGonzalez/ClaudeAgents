@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Seltas",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seltas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Seltas_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Un neopterón de tamaño medio que ataca velozmente a todo intruso desde las alturas. Se caracteriza por almacenar un líquido corrosivo en su cuerpo, que dispara desde su abdomen en forma de aguijón.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el macho de su especie, un gran neopterón con rasgos de escarabajo, avispa y mantis. Su exoesqueleto, muy resistente y cubierto de púas y protuberancias, es verde oscuro con rayas claras, con la cabeza y las patas anaranjadas. Tiene seis patas, la primera pareja con forma de cuchilla, alas plegables y un abdomen terminado en aguijón. Su cabeza queda oculta bajo un enorme cuerno aserrado, y posee ojos compuestos y fuertes mandíbulas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus alas muy desarrolladas le permiten moverse por el aire con gran precisión, y sus ojos compuestos le dan un campo de visión amplísimo. Embiste con su enorme cuerno como si fuera una lanza, a veces con tanto ímpetu que choca contra el suelo o se queda clavado en una pared, y corta con las patas delanteras. Desde el abdomen dispara tres bolas de un líquido corrosivo que reduce la defensa."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±541,99 cm",
+    "±769,88 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas tropicales y templadas como la Estepa Otoñal, la Sima Hueca, el Monte Cielo, la Selva Jurásica o el Vergel Eterno, donde abundan las presas y la temperatura es suave.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "mountain",
+    "cave"
+   ]
+  },
+  "comportamiento": "En solitario es un depredador que caza desde el aire monstruos pequeños e incluso cazadores. Es la pareja de la Seltas Reina, que lo atrae con sus feromonas: al principio forcejea, pero una vez unido a ella pelea a su lado como hipnotizado, la transporta volando y no se resiste ni cuando ella lo devora. Duerme agarrado a las paredes y, cansado, se alimenta de cadáveres."
+ }
+]

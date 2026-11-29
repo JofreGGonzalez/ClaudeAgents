@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Líder Gajalaka",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lider Gajalaka.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Gajalaka_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Jefe de la tribu Gajalaka, más grande y fuerte que sus súbditos. Corona su máscara con un montón de objetos metálicos y gobierna su aldea oculta en el Lecho de los Ancianos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una versión más grande de un Gajalaka común, con marcas amarillas brillantes en el torso. Lleva una gran máscara roja con largos bigotes blancos y, sobre la cabeza, una pila de objetos metálicos (un candelabro y varias ollas) que le sirve de corona. Como arma empuña un timón de barco roto."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tiene mejores dotes de combate que el resto de la tribu: encadena rápidas series de golpes con su arma y puede entrar en un estado de furia. Su forma de luchar recuerda a la del Rey Shakalaka, el otro gran caudillo de los lynians tribales."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Reside en la aldea de los Gajalaka, escondida en las cavernas del Lecho de los Ancianos, la región volcánica del Nuevo Mundo.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es el único caudillo conocido entre las tribus de lynians del Nuevo Mundo. Recibe con hostilidad a los forasteros y su aldea está bien vigilada, pero el cazador que logra llegar hasta él sin ser descubierto puede hablarle y ganarse su favor; desde entonces, toda la tribu se muestra amistosa y colabora con él."
+ }
+]

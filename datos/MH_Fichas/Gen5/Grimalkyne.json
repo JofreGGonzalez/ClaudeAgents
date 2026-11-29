@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Grimalkyne",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Grimalkyne.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Grimalkyne_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Lynians del Nuevo Mundo emparentados con los Felynes, organizados en tribus repartidas por distintas regiones. Recelan de los extraños, pero ayudan de buen grado a quien se gana su confianza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Parecen linces bípedos: son parientes cercanos de los Felynes, pero más esbeltos, con orejas largas, puntiagudas y rematadas en penachos, como las de un caracal, y un pelaje denso alrededor del cuello. El color depende de la tribu: naranja con rayas marrones, negro con rayas blancas, verde con rayas blancas o gris con rayas negras, siempre con el símbolo de una huella en el pecho. Suelen portar armas hechas con mandíbulas de monstruo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son hábiles con las herramientas: tienden trampas de lianas capaces de inmovilizar a monstruos grandes (aunque no a los dragones ancianos) y comparten sus utensilios con los cazadores que se hacen amigos suyos. También pueden enseñar a un camarada Felyne la lengua de los monstruos para domarlos y convertirlos en aliados temporales."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Cada tribu ocupa una región: los Pillabichos el Bosque Primigenio, los Protectores el Yermo de Agujas, los Trovadores los Altiplanos Coralinos y los Saqueadores el Valle Putrefacto.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "coral",
+    "forest"
+   ]
+  },
+  "comportamiento": "Desconfían de los forasteros, pero ayudan sin reservas a quien demuestra su valía ante la tribu. Marcan su territorio con garabatos y esconden muy bien sus madrigueras. Una vez que han trabado amistad con un cazador, pueden acompañarlo en sus misiones incluso fuera de su territorio y le ayudan a capturar monstruos."
+ }
+]

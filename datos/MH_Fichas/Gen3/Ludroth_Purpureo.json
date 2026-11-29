@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Ludroth Purpúreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_LudrothPurpura.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Purple_Ludroth_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Ludroth Real con una melena púrpura que almacena y esparce una poderosa toxina. Humedecerse la melena los revitaliza, por eso prefieren vivir en zonas acuáticas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Ludroth Real, por lo tanto, comparte casi todas sus características. Se diferencia por su melena esponjosa de un intenso color rosa morado, igual que el resto de sus partes esponjosas; su color se debe a la gran cantidad de toxinas que almacena en el cuerpo. Sus escamas son más pálidas, grisáceas, y sus garras y púas tienen un tono anaranjado rojizo intenso."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce un veneno potente que almacena en su melena como una esponja. Escupe bolas de mucosidad venenosa, lo salpica alrededor al golpear el suelo o lanzarse en plancha, y sus garras también lo inoculan. Se mueve en tierra con más soltura que su pariente: se desliza y enlaza carreras con saltos en plancha. Humedecer la melena le ayuda a recuperarse del cansancio. Al enfurecerse expulsa un vaho morado."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.467,94 cm",
+    "±1.939,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en entornos húmedos como su pariente, la Isla Desierta o el Bosque Inundado, pero al no depender de las grandes masas de agua se adentra más en tierra, hasta las Cumbres Borrascosas.",
+   "iconos": [
+    "beach",
+    "lake",
+    "mountain"
+   ]
+  },
+  "comportamiento": "A diferencia del Ludroth Real, suele llevar una vida solitaria, sin harén ni seguidores. Tiene hábitos más terrestres y no se le conoce el hábito de meterse en el agua, aunque prefiere las tierras con abundantes fuentes, ya que empapar la melena, por ejemplo bajo una cascada, le devuelve las fuerzas."
+ }
+]

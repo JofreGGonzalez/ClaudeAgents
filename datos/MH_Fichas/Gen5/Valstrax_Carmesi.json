@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Valstrax Carmesí",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax Resplandor Carmesí.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Crimson_Glow_Valstrax_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Valstrax mutante que recibe el terrible apodo de «brillo carmesí». Este dragón anciano suele retirarse a grandes alturas, pero su propia energía lo ha enloquecido y ahora acomete contra todo cuanto ve: una vez elige una presa, se abalanza sobre ella y la sacude entre sus alas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Valstrax común, pero la energía dracónica desbocada que recorre su cuerpo le deja marcas rojas brillantes permanentes que van del pecho a las alas. Sus alas tienen otro diseño, más parecido a toberas de escape, y brillan en rojo como las de un Valstrax enfurecido; al inhalar aire se iluminan y expulsan energía dragón. Enfurecido, la energía le brota por las fosas de la nuca, el pecho y los hombros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su mutación le impide contener y controlar su elemento dragón, que se le escapa del cuerpo sin cesar: en vuelo suelta cascadas de bolas de fuego explosivas y en combate llena el terreno de zonas de energía dracónica que estallan. Sus ataques de energía son menos controlados pero mucho más potentes y volátiles, y puede descargar un rayo masivo de elemento dragón. Cae en picado desde la alta atmósfera para sorprender a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.796,06 cm",
+    "±2.551,22 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en todas partes, de las Islas Heladas y los Llanos Arenosos a las Grutas de Lava, la Jungla y el Bastión, pues desciende desde las alturas allí donde ve una presa.",
+   "iconos": [
+    "mountains",
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Valstrax común y menos esquivo: el dolor constante que le provoca su energía desbocada ha alterado su conducta y ataca sin discriminar, incluso a dragones ancianos peligrosos como el Amatsu. Se le considera una amenaza equivalente a la Narwa y a los Apex más fuertes."
+ }
+]

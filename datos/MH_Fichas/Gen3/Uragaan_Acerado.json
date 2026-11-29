@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Uragaan Acerado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_UragaanAcero.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Steel_Uragaan_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Subespecie metálica de Uragaan con una dieta inusual que le permite crear un poderoso gas nocivo. El gas impregna las rocas de su cuerpo, que luego emiten humos tóxicos cuando se esparcen. Como los Uragaan, viaja rápido rodando.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Uragaan, por lo tanto, comparte casi todas sus características. Se diferencia por su coraza de un azul metálico intenso en lugar del dorado de su pariente, por su barbilla de un rojo brillante y por las protuberancias de su lomo, de brillo amarillo verdoso. Se cree que su color se debe a su dieta de minerales ricos en azufre, que oxida su coraza y le da ese tono cromado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Rueda como su pariente para desplazarse a gran velocidad y aplastar a sus enemigos, y puede rematar el giro con un golpe de mentón mientras expulsa gas. En lugar del gas somnífero del Uragaan común, su organismo produce un gas sulfuroso amarillo y pestilente que impregna de hedor a sus víctimas. Las rocas que esparce con la cola arden durante unos segundos y, al estallar con sus golpes de barbilla, liberan también ese gas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.922,58 cm",
+    "±3.449 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pasa la mayor parte de su vida en el Volcán, donde abundan los minerales de los que se alimenta; sorprendentemente, a veces se encuentra también en la templada Isla Desierta.",
+   "iconos": [
+    "volcano",
+    "volcano2",
+    "beach"
+   ]
+  },
+  "comportamiento": "Comparte territorio y costumbres con el Uragaan común: vive ligado a las fuentes de mineral del volcán, que tritura con sus mandíbulas. Como él, es territorial y se defiende rodando contra cualquier intruso. Cuando está malherido se retira a dormir a una zona apartada del volcán."
+ }
+]

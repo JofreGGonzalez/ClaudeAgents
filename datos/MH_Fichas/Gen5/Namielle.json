@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Namielle",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Namielle.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Namielle_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano supuestamente capaz de controlar el agua y utilizarla como escudo. Ha sido avistado en contadas ocasiones, y los informes hablan de «explosiones de agua» y «luces brillantes». Su existencia permanece rodeada de misterio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano de aspecto anfibio que combina rasgos de manta raya, pez abisal y medusa. Sus enormes alas son negras por encima y azul claro por debajo, con franjas de bioluminiscencia irisada que palpitan sin cesar. Su cabeza, roja y azul, tiene dos crestas y largos bigotes como los de un pez gato, y sus patas son cortas, como las de una salamandra. Cuando se queda sin agua y se seca, su cuerpo adquiere un tono beis lechoso."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se recubre de una mucosa acuosa que produce absorbiendo agua y mezclándola con sus fluidos, y la dispara en chorros a presión. Planea por el aire como una manta raya sin batir las alas y, en tierra, se desliza sobre el agua que esparce. Un órgano especial genera electricidad con la que electrifica su cuerpo y hace estallar en vapor los charcos que ha creado. Su reserva de agua es limitada: si la agota, se seca y queda vulnerable."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Agua",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.822,94 cm",
+    "±2.560,31 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en el Nuevo Mundo, donde es el dragón anciano dominante de los Altiplanos Coralinos; también habita las Tierras Destino.",
+   "iconos": [
+    "coral",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es aparentemente pasivo y solo lucha cuando se le provoca. Incluso amenazado, al principio se limita a intentar alejar a su agresor, hasta que se ve obligado a combatir con todas sus fuerzas."
+ }
+]

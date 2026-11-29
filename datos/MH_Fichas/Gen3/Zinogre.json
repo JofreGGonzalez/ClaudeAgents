@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Zinogre",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zinogre.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Zinogre_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Wyverns de colmillos con el cuerpo cargado de electricidad. Sus extremidades y sus fuertes garras les permiten prosperar en zonas montañosas. En las cacerías, a menudo reúnen muchos bichos eléctricos, lo que les da un estado de sobrecarga.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern cuadrúpedo de aspecto lobuno, con un cuerpo musculoso, un gran torso, potentes patas delanteras y una cabeza pequeña con dos cuernos rectos. Sus garras delanteras tienen espolones que son vestigios de alas. Está cubierto de escamas azul turquesa, conchas y púas óseas amarillentas y mechones de pelaje blanco. Sus cuernos y las púas del lomo son porosos, al parecer para alojar a los bichos eléctricos cuando se carga."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pese a su tamaño es muy ágil: corre, salta largas distancias y despista a su presa antes de golpearla con las patas delanteras, capaces de matar de un solo zarpazo, o con la cola. Vive en simbiosis con los bichos eléctricos: los llama con aullidos y los usa para acumular carga. Al cargarse por completo eriza púas y pelaje, brilla en azul y añade a sus golpes descargas y rayos, e incluso lanza enjambres de bichos electrificados."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.217,4 cm",
+    "±2.144,49 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita sobre todo en regiones montañosas y boscosas de clima templado y húmedo, como las Cumbres Borrascosas o el Monte Cielo; se ha llegado a encontrar incluso en el Canal Helado.",
+   "iconos": [
+    "mountain",
+    "lakeRound",
+    "forest"
+   ]
+  },
+  "comportamiento": "Es uno de los mayores depredadores de su entorno. Aunque los Zinogre viven en grupo, los machos cazan en solitario, recorriendo su territorio en busca de presas como los Gargwa o los Aptonoth. Son muy agresivos y atacan a los intrusos nada más verlos. Cuando reciben suficiente daño pierden su carga y deben pasar un tiempo más pasivos mientras se recargan."
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Tigrex Pardo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_TigrexBruto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Brute_Tigrex_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Tigrex de individuos tan brutales como famélicos. Predominan en zonas volcánicas, pero pueden habitar en muchos climas. Sus aullidos son aún más desgarradores que los del Tigrex normal, y se oyen a grandísimas distancias.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Tigrex, por lo tanto, comparte casi todas sus características. Se diferencia por su coloración más oscura y apagada, en tonos marrones, grises y beis, con rayas claras en lugar de la piel naranja con rayas azules del Tigrex común; sus membranas alares son amarillentas y sus garras, negras. Tiene unas patas delanteras más poderosas y unos pulmones mucho más desarrollados. Al enfurecerse, sus patas y su cara se enrojecen."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Gracias a su potente sistema respiratorio ruge con mucha más violencia que el Tigrex común: sus rugidos producen ondas de choque capaces de lanzar por los aires los objetos cercanos. Con sus fuertes patas delanteras pisotea y embiste de forma enloquecida, y es más ágil que su pariente: remata sus cargas saltando sobre el rival o finge terminarlas para soltar de repente un rugido devastador."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.579,21 cm",
+    "±2.169,38 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha adaptado a entornos más duros que cualquier otro Tigrex: predomina en los volcanes, aunque también vive en desiertos y otros climas.",
+   "iconos": [
+    "volcano",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Se comporta como el Tigrex común, pero es aún más brutal y agresivo con presas y rivales, y tiene un apetito prácticamente insaciable. Muy territorial, no duda en atacar incluso a Tigrex jóvenes que entren en su territorio. Caza Aptonoth, Rhenoplos o Slagtoth y, como su pariente, recorre enormes distancias en busca de presas."
+ }
+]

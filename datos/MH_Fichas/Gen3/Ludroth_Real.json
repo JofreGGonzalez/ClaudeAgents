@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Ludroth Real",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Royal Ludroth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Royal_Ludroth_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Usan las escamas tipo esponja de su cuello para absorber agua y no quedarse secos en tierra. Cuando la esponja se seca, intentan volver al agua. También escupen mucosidad para hacer tropezar a sus presas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el macho de los Ludroth, mucho más grande que las hembras. Tiene un cuerpo largo y serpentino con cuatro patas cortas: las traseras tienen forma de pala para nadar y las delanteras, más musculosas, terminan en largas garras negras. Lo distingue una voluminosa melena esponjosa de color amarillo anaranjado, presente también en la cola, y una cresta en forma de corona hecha de apéndices como dedos rematados en púas negras. En lugar de dientes, sus mandíbulas tienen placas cortantes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su melena absorbe grandes cantidades de agua, que lo mantiene húmedo en tierra y le sirve de munición: lanza bolas de agua, expulsa chorros a presión desde la melena y se arroja en plancha para salpicar. También escupe una mucosidad que hace tropezar a sus presas y provoca la plaga de agua. Es un nadador excelente y en tierra ataca con garras, coletazos, embestidas y giros para aplastar a su rival."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.359,78 cm",
+    "±1.931,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas húmedas próximas al agua, como la Isla Desierta o el Bosque Inundado, para que su melena no se seque; cuando está solo vaga por el océano.",
+   "iconos": [
+    "beach",
+    "wave",
+    "lake"
+   ]
+  },
+  "comportamiento": "Como macho alfa, recorre su territorio acompañado de un harén de Ludroth hembra y ataca con agresividad todo lo que amenace a su grupo. Le gusta tumbarse en la costa a tomar el sol y vuelve al agua cuando necesita humedecer de nuevo la melena; si está cansado, la empapa bajo una cascada. Se enfrenta a otros monstruos, como el Gobul, aunque a menudo rehúye al Gran Jaggi."
+ }
+]

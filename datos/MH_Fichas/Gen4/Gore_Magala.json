@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Gore Magala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gore Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gore_Magala_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un extraño wyvern que, al sentirse amenazado, esparce escamas semejantes al polen que agudizan sus sentidos y causan efectos nocivos al resto de criaturas que las inhalan. Tan elusivo como misterioso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene la silueta de un wyvern cuadrúpedo, pero seis extremidades como un dragón anciano, porque es la forma juvenil del Shagaru Magala. Está cubierto de placas negras y carece de ojos visibles; sus «fauces» con colmillos son en parte placas de su armadura, y a los lados de la cabeza esconde unas antenas plegadas. Sus grandes alas, cubiertas de un pelaje negro azabache, parecen una capa raída y acaban en garras rojas prensiles, casi con pulgar oponible."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como no tiene ojos, percibe su entorno con las escamas que suelta de las alas: se adhieren a presas y depredadores y le permiten sentirlos por el calor. Esas escamas transmiten el virus del Frenesí, que también propaga con su aliento explosivo. Al acumular escamas su percepción aumenta; en el máximo despliega las antenas, oscurece el cielo como un eclipse y camina sobre seis patas en el «modo frenético», mucho más fuerte y agresivo. Ataca con zarpazos y agarres de sus alas y puede volar."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.549,59 cm",
+    "±2.201,12 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "No tiene un hábitat fijo y aparece por sorpresa en lugares muy distintos, sobre todo en la Estepa Otoñal, pero también en la Selva Jurásica, el Vergel Eterno, la Fronda Arcaica o el Bastión.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "travelRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es muy agresivo y ataca con brutalidad casi a cualquier criatura, hasta el punto de matar a grandes wyverns; otros monstruos lo evitan por el virus que propaga, que vuelve más feroces a los infectados. También es inteligente: puede hacerse el muerto para escapar y guarda rencor a quien lo hiere o lo ahuyenta. Es aún más agresivo cuando se acerca su muda a Shagaru Magala. Cansado, caza Gargwa, Slagtoth o Kelbi."
+ }
+]

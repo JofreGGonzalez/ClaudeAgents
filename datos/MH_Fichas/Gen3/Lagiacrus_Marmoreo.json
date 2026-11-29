@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Lagiacrus Marmóreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lagiacrusmarfil.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Ivory_Lagiacrus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Lagiacrus con bello caparazón marmóreo. Se mueve fenomenal por la tierra y sus embestidas y ataques en área son devastadores. Cuando se enfada, emite descargas eléctricas aterradoras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Lagiacrus, por lo tanto, comparte casi todas sus características. Se diferencia por su caparazón de color blanco marfil con marcas azuladas, que le da un aspecto desteñido, mientras que sus cuernos, garras y espinas son de un intenso azul eléctrico, y su vientre y su cola, de color crema. Se cree que su color se debe a que el sol ha descolorido su caparazón azulado por el tiempo que pasa fuera del agua."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se mueve en tierra con mucha más soltura que el Lagiacrus común y caza sin problemas en tierra firme. A los ataques de su pariente añade mordiscos laterales y dobles golpes laterales, pero su verdadero peligro son sus ataques eléctricos, más potentes y amplios: descarga electricidad en tierra, carga sus golpes físicos de energía y lanza de varias formas proyectiles eléctricos que estallan cubriendo un área enorme."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno",
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.516 cm",
+    "±3.310,6 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pese a su vida casi del todo terrestre, habita en zonas con grandes masas de agua, como la Isla Desierta y el Bosque Inundado, los mismos lugares que su pariente azul.",
+   "iconos": [
+    "beach",
+    "lakeRound",
+    "lake"
+   ]
+  },
+  "comportamiento": "A diferencia de los demás Lagiacrus, prefiere la vida en tierra y pasa muy poco tiempo en el agua. Bajo su bello caparazón esconde una naturaleza feroz. Cuando está cansado caza Aptonoth o Slagtoth. Es el archienemigo del jefe de la aldea de Moga y una de las razones por las que este abandonó la caza."
+ }
+]

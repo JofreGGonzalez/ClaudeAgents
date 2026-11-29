@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Tengen Mizutsune",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune Vidente de almas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Soulseer_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Mizutsune que ha perdido la vista, pero se ha adaptado para usar sus burbujas como un sentido más. Dicen que en sus ojos cerrados arde el rencor de un odio inmortal. Quienes quedan atrapados en sus burbujas descubren el verdadero significado de su apodo. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Mizutsune común, aunque suele ser bastante más grande, con colores más pálidos, un pelaje plateado y aletas mayores y algo dañadas. Sus garras delanteras son mucho más largas y gruesas. Su rasgo más llamativo son las cicatrices que le cruzan la cara y lo han dejado ciego; cuando se enfurece, su ojo izquierdo se abre y desprende un vapor azul, como una llama, y sus aletas brillan en azul. Todos los ejemplares conocidos son machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Para compensar la ceguera, su tacto, sus aletas, sus fluidos y sus garras se han desarrollado de forma única: suelta burbujas que se extienden en espiral a su alrededor y le revelan la posición de quien las toca, y en cuanto eso ocurre se enfurece y ataca con rapidez. Enfurecido, lanza burbujas azules que estallan y causan plaga de fuego. Se cubre las garras o la cola de una sustancia roja que potencia sus golpes, y embiste girando como un taladro o cae en plancha desde el aire."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua",
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.355,64 cm",
+    "±2.792,77 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos lugares que el Mizutsune común, como los Picos Nublados, la Selva Jurásica, la Jungla y el Pináculo Sagrado.",
+   "iconos": [
+    "mountain",
+    "thicket",
+    "rain"
+   ]
+  },
+  "comportamiento": "Como el Mizutsune común, es de naturaleza tranquila mientras no se le provoca y pasa la mayor parte del tiempo durmiendo, envuelto en sus burbujas. Se dice que perdió la vista en una lucha territorial con un Zinogre, cuyos rayos lo cegaron para siempre. Su apodo, «Ojo Celestial», alude al vapor azul que brota de su ojo cuando se enfada."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Malfestio",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malfestio.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Malfestio_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un wyvern ave que se siente a gusto en la oscuridad. Atrapa a sus presas con sus alas y garras. Su cuello giratorio es su rasgo más característico y merece la pena verlo girarse por completo hacia atrás. Las escamas de sus alas esparcen un polen que confunde al enemigo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda a un búho. Su plumaje es azul oscuro, con el vientre grisáceo, un collar de plumón amarillo y la cara blanca con marcas como lágrimas, un pequeño pico y grandes ojos rojos. Sobre la cabeza tiene largos mechones, como orejas, con la punta amarilla. Sus alas revelan su origen wyvern: tienen membranas azul brillante con marcas de ojos y largas garras como cuchillas, normalmente ocultas. Su cola aplanada acaba en tres puntas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los búhos, tiene una vista aguda, vuela en silencio y puede girar la cabeza para mirar directamente hacia atrás. Ataca con las garras de sus patas y, enfurecido, despliega las de las alas y yergue los mechones de la cabeza. Al sacudir el plumón del cuello suelta nubes de escamas amarillas que dirige con las alas y que desorientan y confunden a sus presas, y emite un rayo ultrasónico que las duerme. Puede rugir en pleno vuelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±758,46 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefiere las zonas boscosas, como las de la Fronda Arcaica, la Isla Desierta o la Selva Jurásica, donde encuentra árboles en los que dormir y presas que sorprender en la oscuridad.",
+   "iconos": [
+    "eyes",
+    "travelRedondo",
+    "beach"
+   ]
+  },
+  "comportamiento": "Es un depredador nocturno que sorprende a sus presas desde el aire y las atrapa con las garras de las patas y de las alas. Como el Nargacuga, duerme en los árboles para estar a salvo de los depredadores terrestres."
+ }
+]

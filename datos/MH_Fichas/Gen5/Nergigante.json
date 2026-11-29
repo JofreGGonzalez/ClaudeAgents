@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Nergigante",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nergigante.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Nergigante_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un terrible dragón anciano que aparece cuando hay otros dragones ancianos en las cercanías. Erizado de afiladas púas, solo vive para sembrar la destrucción, y su asombroso poder de regeneración le permite recuperarse de las heridas casi al instante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano robusto, de aspecto demoníaco o de gárgola, con escamas negras y detalles morados y naranjas. Tiene dos enormes cuernos retorcidos como los de un toro, grandes alas de murciélago y unas patas delanteras muy desarrolladas que maneja de forma casi humana. Todo su cuerpo está cubierto de púas que vuelven a crecer al romperse: brotan blancas y blandas y, con el tiempo, se endurecen y oscurecen hasta volverse negras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Carece de poderes elementales: abruma a sus rivales con una fuerza y una velocidad extremas, con mordiscos, zarpazos, coletazos, cabezazos, embestidas y violentas caídas en picado. Su regeneración le permite ignorar el daño; las púas endurecidas potencian sus golpes y salen disparadas como metralla al quebrarse. Cuando todo su cuerpo está cubierto de púas negras, se eleva y se estrella contra el suelo, rompiéndolas todas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.626,35 cm",
+    "±2.310,14 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viaja cada década al Nuevo Mundo durante la Migración de los Ancianos; se le ha visto en el Gran Desfiladero, el Torrente Eterno, el Lecho de los Ancianos y el Yermo de Agujas.",
+   "iconos": [
+    "canyon1",
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo: lucha aunque se dañe a sí mismo y se vuelve más feroz cuanto más herido está. Ataca todo lo que ve, pero se ensaña sobre todo con otros dragones ancianos, a los que caza y devora para obtener energía; por eso perseguía al Zorah Magdaros, y se cree que es la forma que tiene la naturaleza de mantenerlos a raya. Vence al Kushala Daora, al Teostra y a la Lunastra."
+ }
+]

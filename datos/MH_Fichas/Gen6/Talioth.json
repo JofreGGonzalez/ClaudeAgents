@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Talioth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Talioth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Talioth_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Carnívoros que merodean por los Llanos Barlovento. Sus inconfundibles mandíbulas están diseñadas para aferrar y retener a sus presas, y cazan y se defienden en grupo. No es raro ver a una manada enfrentarse a monstruos más grandes y vencer por superioridad numérica.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son wyverns ave largos y esbeltos, parecidos a los Velociprey pero más delgados y de extremidades más largas. Sus escamas son de color arena con motas azules y anaranjadas, y por el lomo les corre una hilera de escamas cobrizas y rojizas, afiladas como un cuchillo de sierra. Su rasgo más característico es el pico alargado y cruzado, en forma de tijera, con dientes curvos en los bordes; los ojos son pequeños y quedan cerca de la comisura."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus mandíbulas cruzadas sirven para agarrar a la presa y no soltarla. Saltan sobre monstruos grandes, se aferran a ellos con las fauces y los desgastan atacando en manada. Los cazadores astutos aprovechan esta conducta para que distraigan o debiliten a su objetivo principal."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en manadas en las zonas de sabana y de desierto de los Llanos Barlovento.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Son carnívoros gregarios que cazan y se defienden en grupo. Suelen descansar lejos de otros monstruos, pero atacan a cualquier criatura que se acerque demasiado. La forma de su pico, parecida a la de los piquituertos, hace pensar que podría servirles para abrir presas acorazadas como los Ceratonoth, aunque es una hipótesis de la comunidad."
+ }
+]

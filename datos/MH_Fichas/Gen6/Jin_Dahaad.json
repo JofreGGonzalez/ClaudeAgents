@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Jin Dahaad",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jin Dahaad.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Jin_Dahaad_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un leviatán que está en la cima del ecosistema de los Acantilados del Témpano. Mantiene su enorme cuerpo a baja temperatura gracias a las crestas refrigerantes que lo recorren. La escarcha de sus patas le sirve de arma poderosa y para desplazarse por muros y rocas flotantes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán colosal y serpentino de aspecto tétrico, uno de los más grandes de la saga. Su piel gris y correosa está protegida por placas cobrizas, que en el cuello y las patas recuerdan a costillas y vértebras, y por crestas en forma de varilla sobre hombros, caderas y cola. La cabeza es pequeña, con ojos casi ocultos bajo placas, la mandíbula bifurcada y una capucha de cuernos metálicos. El pecho tiene grandes púas y las garras son angulosas, con dos puntas opuestas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cuerpo funciona como un disipador: lleva el calor a las crestas metálicas y enfría su interior y el entorno. Así congela sus garras para trepar por paredes y rocas flotantes, lanza un rayo helado que congela a los cazadores y aturde a otros monstruos, crea estallidos de hielo con patas y cola y se cubre de una armadura de hielo. Su ataque final encierra la zona en hielo, atrae a sus enemigos y estalla en una explosión de nieve y vapor."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±4.560,89 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en los Acantilados del Témpano y suele residir en sus cumbres heladas más altas, de donde baja a los acantilados durante la inclemencia.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de los Acantilados del Témpano y está más activo durante los vientos helados de la inclemencia. Por su tamaño no tiene competidores ni depredadores naturales; solo el invasor Omega Planetes le hace frente. Es muy territorial y ataca a los cazadores y a los Hirabami que entran en su territorio, a veces con su aliento helado desde lo alto."
+ }
+]

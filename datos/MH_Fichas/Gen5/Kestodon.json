@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Kestodon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kestodon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Kestodon_Male_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Las hembras de Kestodon alertan al grupo de cualquier peligro, mientras que los machos cargan violentamente contra cualquier posible amenaza. Los machos son más fuertes y se distinguen de las hembras por su color y por la forma de su cabeza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a un paquicefalosaurio: tienen un cuerpo robusto, el vientre azulado y el cráneo protegido por un domo óseo con una cresta dirigida hacia atrás. Sus orejas son alargadas y la punta de la cola termina en un pequeño abanico. Presentan un marcado dimorfismo sexual: los machos son de un naranja vivo y lucen una gran cresta, mientras que las hembras son de color bronce y apenas la tienen."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los machos usan su cráneo reforzado para embestir con violencia a cualquier amenaza y para golpear a sus rivales con la cabeza. Sus cargas son potentes, pero si se bloquean quedan expuestos. Las hembras cumplen la función de vigías y avisan al rebaño cuando detectan un peligro."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefieren los lugares áridos, como el Yermo de Agujas y los Llanos Arenosos, aunque también viven en el Bosque Primigenio y en la Ciudadela.",
+   "iconos": [
+    "desertRound",
+    "canyon1",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Viven en pequeños rebaños formados por uno o dos machos y un grupo de hembras. Son territoriales y se vuelven hostiles con los intrusos en cuanto los ven acercarse, pero no atacan a otros monstruos y huyen si aparece uno grande en las cercanías."
+ }
+]

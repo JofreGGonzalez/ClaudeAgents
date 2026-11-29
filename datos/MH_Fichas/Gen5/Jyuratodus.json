@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Jyuratodus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jyuratodus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Jyuratodus_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un gran wyvern nadador que habita en los pantanos y usa el barro para cazar y sobrevivir. Se revuelca en el fango para mantener la humedad de sus escamas y respirar mejor a través de la piel. El lodo que escupe es tan viscoso que atrapa a quien lo pisa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Está emparentado con el Lavasioth y tiene su mismo aspecto de celacanto bípedo, con una cabeza que recuerda a la de un tiburón, dos aletas dorsales, pectorales y pélvicas y una cola larga y gruesa. Sus escamas son marrones en el dorso y de color crema en el vientre, y sus aletas, amarillentas. En lugar de lava, se recubre de barro y fango, que endurece sobre su cuerpo como una armadura."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su coraza de barro lo protege de los golpes y del trueno, su principal debilidad; cuando la pierde, se revuelca de nuevo en el lodo. Mezcla barro con una sustancia viscosa que guarda en su cuerpo y la escupe para inmovilizar a sus presas. Nada y se entierra en el fango para atacar por sorpresa desde abajo con mordiscos, embestidas y coletazos; fuera del lodo es más torpe y lanza proyectiles de barro."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.327,66 cm",
+    "±1.885,89 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Domina los lodazales y corrientes de fango del Yermo de Agujas y vive también en el Bosque Inundado. Prefiere nadar: en tierra firme se arrastra con dificultad.",
+   "iconos": [
+    "forest",
+    "desertRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "No es especialmente agresivo: si no se le molesta, tolera a otros habitantes de su territorio, como los Gajau, pero ataca con ferocidad a quien lo perturbe. Choca a menudo con el Barroth, con quien comparte los lodazales: lo embosca desde abajo e intenta enroscarse a su alrededor, aunque el wyvern bruto acaba quitándoselo de encima violentamente."
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Valstrax",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Valstrax_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano que surca los cielos a gran altura, lejos de los humanos. Sus llameantes alas rojas suelen ser lo único que se ve de él, de ahí su apodo de «Cometa Argénteo». Sus alas no son solo para volar: también las usa para apuñalar, cortar y derribar a sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano esbelto, con una estructura parecida a la del Gore Magala, cubierto de relucientes escamas plateadas que reflejan la luz. Sus alas se han fusionado en una estructura de tridente cuyos segmentos acaban en aberturas que expulsan dracoenergía, como motores a reacción. Su cabeza, con una pequeña cresta y pico ganchudo, recuerda a la de un halcón. Tiene aletas en el lomo, una cola muy larga y, en el pecho, tres hendiduras que aspiran y comprimen el aire."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vuela a enorme velocidad aspirando aire por el pecho, mezclándolo con energía dracónica y expulsándolo por las alas como el propulsor de un cohete; también puede flotar en cualquier dirección. Sus alas, muy flexibles, se extienden como lanzas para acuchillar, se pliegan como hojas o se abren como palmas para golpear, y lanzan ráfagas y explosiones dracónicas. Su ataque más temible consiste en elevarse envuelto en energía roja y caer en picado como un meteorito."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±2.267 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es nómada y se ha avistado en todo el mundo, desde selvas y desiertos hasta el Canal Helado y las Cimas Árticas, aunque su hogar se encuentra en el Pico de las Ruinas.",
+   "iconos": [
+    "mountain",
+    "tower",
+    "desertRound",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un monstruo solitario que pasa casi todo el tiempo a gran altitud y solo desciende para cazar. No es especialmente agresivo, pero suele chocar sin querer con todo lo que se cruza en su espacio aéreo, como las aeronaves, y destrozarlo. Evita a cazadores y monstruos, aunque se defiende con ferocidad si lo atacan o amenazan su territorio. A veces deja a su paso escamas chamuscadas."
+ }
+]

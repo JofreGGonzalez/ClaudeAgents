@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Zamtrios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zamtrios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Zamtrios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Anfibios que atacan desde aguas congeladas, aprovechando el frío para aturdir a sus presas. Segregan un líquido especial que cubre su cuerpo con una armadura de hielo y congela a cualquier enemigo cercano. Su comida favorita son las ranas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran anfibio cuadrúpedo con rasgos de rana y de tiburón: hocico largo y puntiagudo, una boca enorme con varias filas de dientes afilados, una gran aleta dorsal y una cola en forma de hoja. Su piel es gris azulada y sus aletas, amarillas. Como forma adulta del Zamite, tiene las extremidades totalmente desarrolladas y muy potentes. Su piel es extraordinariamente elástica, lo que le permite inflarse como un pez globo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Acecha agazapado antes de embestir con las fauces, dar zarpazos o saltar, y escupe proyectiles y chorros de agua helada. Enfurecido, segrega por la piel un fluido que se solidifica en una afilada armadura de hielo: el hocico se convierte en una lanza y las aletas y la cola en cuchillas; así protegido, excava bajo el hielo y emerge como un taladro. También puede llenarse de fluido e hincharse hasta convertirse en una mole que rueda y salta para aplastar."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo",
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.367,64 cm",
+    "±3.039,2 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Domina las aguas del Canal Helado y de la Zona Polar, donde vive junto a sus crías, los Zamite. Aunque parece limitado a las zonas heladas, puede alejarse hacia aguas más cálidas.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es un depredador que prefiere moverse y cazar en el agua: ataca por sorpresa desde debajo de la banquisa y usa el frío para dejar indefensas a sus presas. De vez en cuando patrulla su territorio por tierra. Le encantan las ranas y se sabe que tiene cierto gusto por los Plesioth jóvenes. Cuando se siente amenazado se protege con su armadura de hielo."
+ }
+]

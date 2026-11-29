@@ -1,0 +1,2369 @@
+[
+ {
+  "nombre": "Konchu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Konchu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Konchu_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Neopterones que viajan largas distancias para alimentarse y que pueden sobrevivir en casi cualquier entorno. Los Konchu se enrollan en una bola y ruedan para protegerse y para espantar a sus enemigos. Sus robustas corazas son fáciles de obtener y muy valoradas por los herreros.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños neopterones parecidos a cochinillas, con un caparazón muy duro de tono cobrizo cuyo color cambia según el entorno: rojizo en los volcanes, azul en las zonas frías, verde en las selvas y amarillo arena en el desierto. A diferencia de otros neopterones tienen cinco pares de patas en lugar de tres, y el par delantero tiene forma de abanico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su defensa principal es el exoesqueleto, tan resistente que las armas poco afiladas rebotan contra él; su parte inferior, en cambio, es vulnerable si quedan panza arriba. Al ver a un intruso agitan las patas delanteras, se enrollan en una bola y ruedan contra él a gran velocidad. Gracias a sus patas trepan por las paredes, pueden subirse a monstruos grandes y enterrarse para escapar."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±195 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en casi cualquier entorno, desde bosques, selvas y desiertos hasta volcanes y regiones heladas, donde rebuscan comida entre la maleza.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son carroñeros que viajan en pequeños grupos y recorren grandes distancias en busca de comida. Se defienden en grupo, aunque son la presa favorita del Yian Kut-Ku y del Yian Garuga, que se los tragan enteros. A veces se suben encima de un monstruo grande para protegerse, y le sirven así de armadura."
+ },
+ {
+  "nombre": "Larinoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Larinoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Larinoth_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Gigantescos herbívoros, pacíficos hasta que el cazador amenaza a sus crías. Su largo cuello les permite comer hojas y nueces sin cesar para mantener su tamaño; si se les ataca mientras comen, sueltan esos frutos. Sus órganos producen un sonido muy peculiar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un herbívoro de tamaño enorme, mayor incluso que muchos monstruos grandes, con la silueta de un dinosaurio saurópodo como el braquiosaurio. Debe su gran altura a un cuello larguísimo. Su piel es verde oliva, con el vientre amarillo crema, y una hilera de placas con púas le recorre el lomo desde la cola, redondeada como una maza, hasta la cresta de la cabeza. Esas crestas tienen orificios, como una ocarina."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su largo cuello le permite alcanzar las hojas y los frutos de los árboles más altos, inaccesibles para otros herbívoros. La cresta perforada de la cabeza funciona como un órgano sonoro con el que emite sus llamadas características, de donde viene su título de «wyvern cuello cantor». Aunque es pacífico, cuando defiende a sus crías aplasta a los intrusos con las patas delanteras."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±2.151,59 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pasta en las praderas abiertas y los bosques de la Fronda Arcaica, donde abundan los árboles altos de los que se alimenta; también se ha visto en la isla de Hakolo.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Vive en grupos familiares, como los Aptonoth, y pasa el día comiendo para mantener su enorme cuerpo. Es pacífico con los cazadores y con otros monstruos, pero defiende ferozmente a sus crías de cualquier amenaza. Es la presa principal del Glavenus."
+ },
+ {
+  "nombre": "Maccao",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Maccao.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Maccao_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns muy coloridos, rojos y verdes, que viven en grandes grupos. Es normal verlos en la Fronda Arcaica. Aunque suelen atacar sin piedad con sus fuertes patas, si su líder está en peligro corren despavoridos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns ave con la silueta de un dinosaurio raptor. Su cuerpo está cubierto de plumaje verde oscuro, con la cabeza y el vientre rojizos y pequeños penachos de plumas en la cabeza y el pecho. Las patas y las manos están protegidas por duras conchas marrones, que también recubren su gruesa cola, salpicada de pequeñas protuberancias."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su nombre japonés combina las palabras tailandesas para «puño» y «rodilla», en referencia a su forma de pelear. Atacan sobre todo con sus fuertes patas y con la cola, propinando patadas y golpes a sus presas y a los intrusos. Las duras conchas de las extremidades y la cola refuerzan esos golpes y les sirven de protección."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven sobre todo en las zonas boscosas de la Fronda Arcaica, aunque también se han avistado en la Estepa Otoñal y en el Pico de las Ruinas.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Forman grandes grupos liderados por el Gran Maccao y atacan sin piedad a sus presas. Aunque obedecen las órdenes del líder, no le son tan fieles como otros wyverns ave a los suyos: si ven que su líder está en peligro, huyen despavoridos y lo dejan solo."
+ },
+ {
+  "nombre": "Moofah",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Moofah.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Moofah_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Pequeños herbívoros fáciles de divisar en la Isla Desierta. Su suave pelaje, de gran calidad, se usa desde tiempos inmemoriales para confeccionar ropa y herramientas ceremoniales. Son dóciles y sirven como ganado en muchas regiones.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerdan a una oveja o a una alpaca, con una lana densa y larga que les cubre el cuerpo y les tapa los ojos. Las partes sin lana tienen un pelaje marrón oscuro. Los ejemplares salvajes tienen la lana más oscura y rizada y pequeños cuernos, más largos en los machos que en las hembras, mientras que los domésticos tienen una lana más clara y lisa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen ningún talento ofensivo destacable. Su valor reside en la lana, suave y de gran calidad, que puede esquilarse con armas de corte sin necesidad de matar al animal; al hacerlo, a veces se desprende algún material valioso. Los ejemplares domésticos producen además bolas de lana que se recogen al acariciarlos."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±251,91 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "En estado salvaje viven en la Isla Desierta. Como ganado se crían en muchas regiones, como la aldea de Bherna, por cuyos pastos deambulan.",
+   "iconos": [
+    "beach",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Son animales de temperamento dócil y amistoso, criados como ganado de pastoreo en muchas regiones. Las crías son pequeñas y pueden tenerse como mascotas. En estado salvaje, si se sienten en peligro, huyen o incluso atacan."
+ },
+ {
+  "nombre": "Zamite",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zamite.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Zamite_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Zamtrios jóvenes que usan sus afilados dientes para perforar la piel de sus presas y consumirlas desde dentro. Rueda sin parar para sacarte a este monstruo de encima lo antes posible. Los Zamite crecen rápidamente tras alimentarse, aunque sea una sola vez.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños anfibios con aspecto de tiburón, de color azul, con patas y cola amarillentas y una característica cabeza en forma de flecha. Su boca, relativamente grande, alberga varias filas de dientes afilados. Presentan dos formas: la larval, pequeña y parecida a un renacuajo, con solo las patas delanteras y una cola alargada, y la desarrollada, que cuadruplica su tamaño y ya tiene patas traseras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "De pequeños se arrastran por el hielo con los brazos delanteros y se impulsan con la cola para deslizarse a gran velocidad. Saltan sobre sus presas, se aferran a ellas como sanguijuelas y les perforan la piel con la cabeza puntiaguda para chuparles los fluidos. Al alimentarse crecen al momento y les salen las patas traseras, lo que los hace más rápidos; también escupen un líquido helado que provoca la plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±373 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en zonas costeras heladas, como el Canal Helado y las Islas Heladas, donde se ha visto también a su forma adulta, el Zamtrios.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave"
+   ]
+  },
+  "comportamiento": "Son la forma juvenil del Zamtrios. Como el entorno en que viven es hostil y la comida escasea, se han adaptado para desarrollarse muy deprisa tras cada comida. Se comportan como los Giggi: atacan con agresividad a cualquier posible fuente de alimento, sea un monstruo o un cazador, y la dejan sin fluidos vitales."
+ },
+ {
+  "nombre": "Ahtal-Ka",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ahtal-Ka.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Ahtal-Ka_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "La emperatriz dorada reside en un enorme castillo en ruinas. Arrasa ciudades y fortalezas y usa sus restos para hacer su guarida cada vez más grande. Se rumorea que el Trono de la Emperatriz, como se le conoce, está cubierto de capullos dorados y de hilos que guardan tesoros robados.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un neopterón con aspecto de mantis gigante, parecido a la mantis flor del diablo, y con los colores de un faraón egipcio: su exoesqueleto es dorado con marcas moradas y azules, y sobre la cabeza lleva una pieza a rayas doradas y azules, como un nemes, que con sus cuatro cuernos parece una esfinge. Tiene cuatro patas para caminar y dos delanteras raptoras, rematadas en grandes ganchos, y ojos morados de pupila diminuta. Su abdomen tiene púas para sujetar objetos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Compensa su escasa fuerza física con astucia: con la seda dorada que produce se ata al lomo vigas de hierro, matadragones o una rueda gigante para golpear o lanzarlos, y suelta una feromona que debilita la defensa. Cuando se ve acorralada, con sus hilos levanta el Ahtal-Neset, un descomunal dragón mecánico hecho de chatarra y escombros, y lo maneja como una marioneta desde un capullo en su pecho para pisotear, provocar temblores y lanzar seda."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.504,11 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las ruinas del Bastión Perdido, una vieja fortaleza oculta tras una tormenta de arena en pleno desierto, que convierte en su nido con los materiales que encuentra.",
+   "iconos": [
+    "castle",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Se comporta como una reina que acumula riquezas: destruye pueblos y fortalezas, se lleva sus restos y sus tesoros y los incorpora a su gigantesco nido, que no deja de crecer. El Ahtal-Neset le sirve a la vez de nido móvil, de refugio y de arma, y solo lo despliega para defenderse cuando se siente amenazada."
+ },
+ {
+  "nombre": "Astalos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Astalos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Astalos_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "El Astalos, conocido como «wyvern del rayo», se carga de electricidad con un violento movimiento de sus alas, cola y cresta. En ese estado, la membrana de sus alas brilla y desvela la bella y terrible naturaleza del monstruo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador esbelto, cubierto por una coraza de placas afiladas y espinosas de color verde oscuro, con el vientre más claro. Lo caracterizan su gran cuerno en forma de hacha sobre una cabeza pequeña y sus alas translúcidas, como las de una mariposa de alas de cristal. Su larga cola ocupa casi la mitad de su cuerpo y acaba en dos pares de pinzas moradas, como las de una tijereta. Sus ojos son rojos y se vuelven verdes al cargarse."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Unos órganos en forma de cresta en la cabeza, la cola y las alas le permiten generar gran cantidad de electricidad verde al hacerlos vibrar o frotarlos; cada parte que carga gana fuerza y alcance. Usa la cresta como un hacha con una cuchilla de corriente, golpea y se lanza en picado con las garras de sus alas, paraliza con la cola y dispara rayos y descargas que se dividen en columnas. Totalmente cargado, se eleva y cae con una gran explosión eléctrica."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.544,63 cm",
+    "±2.194,07 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en zonas templadas como el Bosque y Colinas, la Estepa Otoñal o la Ciénaga, y se ha visto también en la Jungla, el Pico de las Ruinas y las Ruinas Sagradas.",
+   "iconos": [
+    "lakeRound",
+    "forest",
+    "rain",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es hiperagresivo con los cazadores y con los demás monstruos: ataca con violencia todo lo que ve aunque no lo haya provocado, e incluso busca pelea con otros monstruos sin necesidad de comer ni de defender su territorio, que protege con todo su poder. Su nombre alude a su rivalidad con el Rathalos. Cuando se cansa, se alimenta de cadáveres de Aptonoth."
+ },
+ {
+  "nombre": "Gammoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gammoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Gammoth_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Herbívoros de las regiones más heladas del mundo: los Gammoth. Estos mastodontes de extraordinarios colmillos se valen de su trompa y de su peso para aplastar a su rival si se les provoca. Además, pueden sacudir la nieve de sus patas y utilizarla para atacar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda a un mamut lanudo y es, con diferencia, la mayor bestia de colmillos conocida. Su pelaje es azulado, con tonos blancos y rojo intenso en la trompa, las patas, el lomo y el vientre. En la cabeza tiene un casco óseo de placas en forma de muela, del mismo material, muy resistente, que sus dos grandes colmillos en forma de pala y que la coraza ocre de sus gruesas patas. La parte inferior de la trompa está escamada y llena de púas. Sus ojos son pequeños."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con la trompa absorbe la nieve y el hielo del entorno para lanzarlos como proyectiles o como un chorro helado que deja a sus enemigos convertidos en muñecos de nieve. También se cubre las patas de nieve, a modo de armadura, y la hace estallar con sus pisotones. Puede crear un torbellino con la trompa para atraer a sus presas. Aun así, se vale sobre todo de su fuerza bruta y su tamaño: carga con los colmillos, pisotea o se alza sobre las patas traseras para aplastar."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±2.617,48 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las regiones polares, como las Cimas Árticas, la Zona Polar y el Canal Helado, donde su denso pelaje la protege del frío y la nieve le sirve de arma.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Aunque es herbívora y suele merodear tranquila por su territorio, tiene pocos rivales y es hostil con casi cualquier intruso. Odia especialmente al Tigrex, depredador natural de las crías de Gammoth: con la edad, su miedo hacia él se convierte en rabia y agresividad. Todos los ejemplares cazados hasta ahora han sido hembras."
+ },
+ {
+  "nombre": "Glavenus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Glavenus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Wyvern de gran tamaño que descarga su enorme cola sobre sus enemigos como si fuera una espada gigantesca y los aniquila en un estallido de llamas creado por los componentes volátiles de sus escamas. Si el hollín acumulado mella su cola, el Glavenus la vuelve a afilar con los colmillos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern bruto de escamas rojo oscuro y vientre color crema, con dos hileras de placas óseas azules en forma de llama que le recorren el lomo desde los ojos hasta la cola. Su cabeza, con dos cuernos y protegida por fuertes placas, recuerda a la de un carnotauro, y sus proporciones, a las de un tiranosaurio: patas traseras potentes y brazos pequeños. Su rasgo más llamativo es su enorme cola en forma de espada, de un azul metálico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Afila su cola raspando con los dientes el hollín y los minerales que se acumulan en ella. Con cada golpe la hoja se calienta hasta ponerse al rojo vivo, y entonces cada tajo provoca explosiones y oleadas de fuego; al enfriarse se vuelve de color óxido y vuelve a afilarla. Los residuos que traga se acumulan en un órgano de la garganta, donde se funden en una sustancia como el magma que escupe en proyectiles explosivos. También muerde con las fauces en llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.234,75 cm",
+    "±3.174,36 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es nativo de la Fronda Arcaica y de selvas profundas como la Jungla, pero también se ha visto en desiertos, como las Dunas, y en volcanes, como el Hoyo Volcán. Marca su territorio con los cortes de su cola.",
+   "iconos": [
+    "travelRedondo",
+    "thicket",
+    "desertRound",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Es implacable y agresivo. Para intimidar a sus enemigos arrastra la cola por el suelo y ruge mostrando el fuego que brilla en su garganta. Está considerado uno de los wyverns brutos más fuertes y, según se cree, también el más inteligente. Su presa habitual es el Larinoth, y en los volcanes y desiertos caza Apceros."
+ },
+ {
+  "nombre": "Gore Magala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gore Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gore_Magala_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un extraño wyvern que, al sentirse amenazado, esparce escamas semejantes al polen que agudizan sus sentidos y causan efectos nocivos al resto de criaturas que las inhalan. Tan elusivo como misterioso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene la silueta de un wyvern cuadrúpedo, pero seis extremidades como un dragón anciano, porque es la forma juvenil del Shagaru Magala. Está cubierto de placas negras y carece de ojos visibles; sus «fauces» con colmillos son en parte placas de su armadura, y a los lados de la cabeza esconde unas antenas plegadas. Sus grandes alas, cubiertas de un pelaje negro azabache, parecen una capa raída y acaban en garras rojas prensiles, casi con pulgar oponible."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como no tiene ojos, percibe su entorno con las escamas que suelta de las alas: se adhieren a presas y depredadores y le permiten sentirlos por el calor. Esas escamas transmiten el virus del Frenesí, que también propaga con su aliento explosivo. Al acumular escamas su percepción aumenta; en el máximo despliega las antenas, oscurece el cielo como un eclipse y camina sobre seis patas en el «modo frenético», mucho más fuerte y agresivo. Ataca con zarpazos y agarres de sus alas y puede volar."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.549,59 cm",
+    "±2.201,12 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "No tiene un hábitat fijo y aparece por sorpresa en lugares muy distintos, sobre todo en la Estepa Otoñal, pero también en la Selva Jurásica, el Vergel Eterno, la Fronda Arcaica o el Bastión.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "travelRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es muy agresivo y ataca con brutalidad casi a cualquier criatura, hasta el punto de matar a grandes wyverns; otros monstruos lo evitan por el virus que propaga, que vuelve más feroces a los infectados. También es inteligente: puede hacerse el muerto para escapar y guarda rencor a quien lo hiere o lo ahuyenta. Es aún más agresivo cuando se acerca su muda a Shagaru Magala. Cansado, caza Gargwa, Slagtoth o Kelbi."
+ },
+ {
+  "nombre": "Gran Maccao",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Maccao.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Great_Maccao_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Líder de los grupos de Maccao, el Gran Maccao es reconocible por su gran tamaño y por su cresta de plumas amarilla. Suele ayudarse de la cola para impulsarse y atacar, pero si lo debilitas, sus primos Maccao ponen pies en polvorosa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parece a los Maccao de su manada, pero es más grande y robusto y tiene un plumaje más vistoso, verde y amarillo brillante, con la cabeza y el vientre de un rojo intenso. Lo distingue una gran cresta de plumas amarillas. Sus patas, protegidas por duras escamas, son fuertes y acaban en garras, y su cola es musculosa, ancha en la punta y salpicada de protuberancias como garras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es rápido y ataca con todo el cuerpo: da puñetazos con las patas delanteras y, como un canguro, se sostiene sobre la cola para lanzar patadas con las traseras. Su cola es tan fuerte que le sirve de resorte para propulsarse hacia delante, saltar con enorme fuerza o golpear el suelo; si se le daña, pierde buena parte de su movilidad y de su capacidad de ataque. Puede llamar a los Maccao para que le ayuden."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±701,63 cm",
+    "±1.275,7 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en la Fronda Arcaica, donde lidera a la manada de Maccao, y también se ha visto en la Estepa Otoñal y en el Pico de las Ruinas.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "A diferencia de otros líderes de los wyverns ave, apenas controla a su manada: prefiere huir antes que quedarse a pelear junto a los Maccao, que a su vez lo abandonan si lo ven en peligro. Aun así, coopera con ellos para cazar presas grandes. Por su tamaño reducido prefiere comer monstruos pequeños o robar huevos de monstruos grandes, como los de la Rathian."
+ },
+ {
+  "nombre": "Kecha Wacha",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kecha Wacha.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Kecha_Wacha_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Bestias de colmillos con garras para zarandearse entre los árboles y membranas para planear. Si se les provoca, se tapan la cara con sus enormes orejas y se aíslan así de cualquier sonido o luz intensa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una bestia de colmillos de aspecto parecido a un lémur, cubierta de pelaje naranja y dorado sobre una piel azulada. Tiene grandes ojos amarillos y penetrantes, una nariz en forma de trompa y una cola larga con pequeñas púas en forma de garfio. Sus brazos, largos, acaban en garras como guadañas. Sus enormes orejas, con marcas en forma de ojo, pueden plegarse sobre la cara como una máscara. Entre las patas y la cola tiene una membrana."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es muy ágil: se cuelga de las ramas con las garras y la cola y se mueve rápidamente de un lado a otro, atacando desde arriba. Despliega su membrana para planear entre los árboles, como una ardilla voladora, y embestir; es una de las pocas bestias de colmillos capaces de «volar». Con la trompa dispara mocos acuosos que causan la plaga de agua. Enfurecido, se tapa la cara con las orejas y se vuelve inmune a los ruidos fuertes y a los destellos."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±779,77 cm",
+    "±1.019,01 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas boscosas como la Estepa Otoñal, el Vergel Eterno o la Sima Hueca, donde se desplaza por el dosel y su pelaje naranja lo camufla entre las hojas rojas.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es curioso por naturaleza e investiga cualquier cosa nueva de su entorno; a veces se deja caer desde los árboles sobre los que pasan por debajo. Es relativamente pacífico y prefiere huir antes que pelear, pero si no puede escapar se vuelve sorprendentemente agresivo. Cuando está cansado se alimenta de los nidos de Altaroth, y cuando está débil duerme colgado de los árboles."
+ },
+ {
+  "nombre": "Malfestio",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malfestio.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Malfestio_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un wyvern ave que se siente a gusto en la oscuridad. Atrapa a sus presas con sus alas y garras. Su cuello giratorio es su rasgo más característico y merece la pena verlo girarse por completo hacia atrás. Las escamas de sus alas esparcen un polen que confunde al enemigo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda a un búho. Su plumaje es azul oscuro, con el vientre grisáceo, un collar de plumón amarillo y la cara blanca con marcas como lágrimas, un pequeño pico y grandes ojos rojos. Sobre la cabeza tiene largos mechones, como orejas, con la punta amarilla. Sus alas revelan su origen wyvern: tienen membranas azul brillante con marcas de ojos y largas garras como cuchillas, normalmente ocultas. Su cola aplanada acaba en tres puntas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los búhos, tiene una vista aguda, vuela en silencio y puede girar la cabeza para mirar directamente hacia atrás. Ataca con las garras de sus patas y, enfurecido, despliega las de las alas y yergue los mechones de la cabeza. Al sacudir el plumón del cuello suelta nubes de escamas amarillas que dirige con las alas y que desorientan y confunden a sus presas, y emite un rayo ultrasónico que las duerme. Puede rugir en pleno vuelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±758,46 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefiere las zonas boscosas, como las de la Fronda Arcaica, la Isla Desierta o la Selva Jurásica, donde encuentra árboles en los que dormir y presas que sorprender en la oscuridad.",
+   "iconos": [
+    "eyes",
+    "travelRedondo",
+    "beach"
+   ]
+  },
+  "comportamiento": "Es un depredador nocturno que sorprende a sus presas desde el aire y las atrapa con las garras de las patas y de las alas. Como el Nargacuga, duerme en los árboles para estar a salvo de los depredadores terrestres."
+ },
+ {
+  "nombre": "Mizutsune",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Mizutsune_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Un leviatán evolucionado de forma única, con un cuerpo flexible y estilizado. El Mizutsune segrega un peculiar fluido que cubre a sus enemigos de burbujas inmovilizadoras. Una vez que la víctima queda incapacitada, se acerca a ella danzando.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Como otros leviatanes, tiene un cuerpo largo y esbelto de postura cuadrúpeda, pero es uno de los pocos con pelaje: un pelo morado le cubre el pecho, el vientre, las patas y la cola. Sus escamas, claras y rosadas, recuerdan a las de un pez. Su cabeza, de zorro y con bigotes, está adornada por aletas rosas con motas amarillas que también le recorren el lomo y la cola. Sus patas curvadas le dan agilidad en tierra. Las hembras tienen aletas más cortas y colores apagados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Segrega por todo el cuerpo una espuma jabonosa que, unida a su pelaje, le permite deslizarse por el terreno con elegancia y gran velocidad. Con ella crea burbujas que atrapan a sus enemigos y les impiden mantener el equilibrio; algunas, en cambio, curan o refuerzan a quien las toca. Ataca con coletazos, mordiscos y golpes de cuerpo, y dispara por la boca potentes chorros de agua a presión, como el Plesioth."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.385,05 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas con abundantes cursos de agua, como los Picos Nublados o la Selva Jurásica, aunque su cuerpo está mejor adaptado a la vida en tierra que el de otros leviatanes y patrulla a menudo lejos del agua.",
+   "iconos": [
+    "mountain",
+    "thicket",
+    "lake"
+   ]
+  },
+  "comportamiento": "No es muy agresivo con los cazadores: pasa el día descansando en la orilla y prefiere salir en las noches de luna llena. Solo ataca si se le provoca, salvo en la época de celo, cuando los machos se vuelven violentos con cualquiera que se cruce en su camino. Se alimenta de peces, pero también abate presas en tierra, como los Gargwa, entorpeciéndolas con su espuma. Solo se conocen ejemplares machos."
+ },
+ {
+  "nombre": "Najarala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Najarala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Najarala_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Monstruo que aturde a su presa con la vibración de sus escamas para luego enroscarse sobre ella y estrangularla. Si un Najarala se enrosca a tu alrededor, una huida rápida o acabar pronto con él son tus únicas posibilidades.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern serpiente, fácil de reconocer por su cuerpo larguísimo de piel verde brillante. El lomo y la punta de la cola están cubiertos de grandes placas que van del amarillo al naranja. Tiene patas delanteras y traseras pequeñas pero funcionales, que lo sostienen cuando se enrosca y lo ayudan en terreno irregular, y un gran pico ganchudo, como el de un loro, del que sobresalen colmillos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Intenta rodear a su presa con su largo cuerpo para estrangularla o golpearla con el pico. Para inmovilizarla lanza las escamas de la cola y las hace estallar con vibraciones o con su rugido, como un cascabel, lo que aturde; sus colmillos inyectan un veneno paralizante. Excava con su fuerte pico para atacar desde abajo, se desliza a gran velocidad y puede lanzar una explosión sónica por la boca que hace estallar todas las escamas sueltas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern serpiente",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±3.568,4 cm",
+    "±5.068,75 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita sobre todo en la Selva Jurásica y el Vergel Eterno, donde abundan las presas, aunque también se ha visto en el Bosque Rocoso y en la Ciénaga.",
+   "iconos": [
+    "thicket",
+    "travelRedondo",
+    "forest"
+   ]
+  },
+  "comportamiento": "Es el depredador dominante de la Selva Jurásica, donde merodea reptando o excavando bajo tierra. Es un cazador agresivo, territorial y astuto que embosca a sus presas: aprovecha la niebla y las nubes de polvo de su entorno para acercarse sin ser visto y ataca en cuanto están a su alcance. Cuando está cansado caza Slagtoth."
+ },
+ {
+  "nombre": "Nerscylla",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nerscylla_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un temnoceran que teje redes para defender su territorio y cazar. Debilita a sus presas, las inmoviliza y las devora con sus grandes mandíbulas. También le gusta cubrirse con las pieles de los Gypceros que consume.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parece a una araña gigantesca, pero tiene tres pares de extremidades en lugar de cuatro: cuatro patas y dos pinzas delanteras de color naranja, todas rematadas en un fuerte garfio. Su exoesqueleto es blanco, con marcas azul oscuro y grises en las articulaciones y pelos anaranjados. Del lomo le salen púas moradas y translúcidas de veneno cristalizado, y en el abdomen tiene un gran aguijón. Sus enormes quelíceros son retráctiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Teje con gran rapidez una seda muy resistente y pegajosa con la que construye su nido, atrapa a sus presas y se balancea por el aire para reposicionarse. Ataca con rápidos golpes de sus patas delanteras y con mordiscos venenosos de sus quelíceros, que puede extender mucho hacia delante. Su aguijón contiene un líquido tranquilizante que duerme a la presa, y algunos ejemplares inyectan en su lugar un veneno mortal."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±651,63 cm",
+    "±1.126,57 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Teje sus nidos sobre todo en la Sima Hueca y la Selva Jurásica, aunque se adapta a entornos muy distintos, desde los gélidos Acantilados del Témpano hasta la Ciénaga.",
+   "iconos": [
+    "cave",
+    "thicket",
+    "SnowMountainRedondo",
+    "forest"
+   ]
+  },
+  "comportamiento": "Defiende su territorio con grandes telarañas que le sirven de nido y de despensa. Su presa principal es el Gypceros, del que obtiene el veneno con el que ataca y cuya piel se echa sobre el lomo, enganchada en las púas de sus patas, tras devorar el resto. Debilita a sus presas con venenos y somníferos antes de inmovilizarlas con su seda. Cuando está cansado se alimenta de carroña."
+ },
+ {
+  "nombre": "Seltas",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seltas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Seltas_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Un neopterón de tamaño medio que ataca velozmente a todo intruso desde las alturas. Se caracteriza por almacenar un líquido corrosivo en su cuerpo, que dispara desde su abdomen en forma de aguijón.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el macho de su especie, un gran neopterón con rasgos de escarabajo, avispa y mantis. Su exoesqueleto, muy resistente y cubierto de púas y protuberancias, es verde oscuro con rayas claras, con la cabeza y las patas anaranjadas. Tiene seis patas, la primera pareja con forma de cuchilla, alas plegables y un abdomen terminado en aguijón. Su cabeza queda oculta bajo un enorme cuerno aserrado, y posee ojos compuestos y fuertes mandíbulas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus alas muy desarrolladas le permiten moverse por el aire con gran precisión, y sus ojos compuestos le dan un campo de visión amplísimo. Embiste con su enorme cuerno como si fuera una lanza, a veces con tanto ímpetu que choca contra el suelo o se queda clavado en una pared, y corta con las patas delanteras. Desde el abdomen dispara tres bolas de un líquido corrosivo que reduce la defensa."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±541,99 cm",
+    "±769,88 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas tropicales y templadas como la Estepa Otoñal, la Sima Hueca, el Monte Cielo, la Selva Jurásica o el Vergel Eterno, donde abundan las presas y la temperatura es suave.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "mountain",
+    "cave"
+   ]
+  },
+  "comportamiento": "En solitario es un depredador que caza desde el aire monstruos pequeños e incluso cazadores. Es la pareja de la Seltas Reina, que lo atrae con sus feromonas: al principio forcejea, pero una vez unido a ella pelea a su lado como hipnotizado, la transporta volando y no se resiste ni cuando ella lo devora. Duerme agarrado a las paredes y, cansado, se alimenta de cadáveres."
+ },
+ {
+  "nombre": "Seltas Reina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ReinaSeltas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Seltas_Queen_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Neopterones hembra incapaces de volar por sí solas, que liberan feromonas para atraer a los Seltas macho y someterlos. Aunque su caparazón es duro, las fauces con las que escupen mucosidad son débiles cuando quedan expuestas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un neopterón hembra enorme con aspecto de escarabajo, protegido por un exoesqueleto verde lustroso, a modo de armadura, con rayas claras y púas anaranjadas. A diferencia del macho, carece de alas, que perdió en el curso de su evolución. Cuatro de sus patas son como pilares que soportan su peso, y las delanteras, en forma de escudo, le sirven para excavar, sujetar presas y protegerse. Su larga cola segmentada acaba en una gran pinza, como la de una tijereta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es lenta, pero aprovecha su tamaño y su peso para defenderse. Ataca con su cola en pinza, con embestidas y con golpes laterales, y dispara ráfagas de proyectiles de agua, como un cañón, que causan plaga de agua y aturden. Sus feromonas atraen a los Seltas y también provocan mal olor. Unida a un Seltas, combina sus ataques con los de él: carga con su cuerno, usa sus alas como impulso o hace que la levante para dejarse caer sobre sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.271,42 cm",
+    "±1.791,55 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es uno de los monstruos dominantes del Monte Cielo, pero también vive en zonas templadas y tropicales como la Estepa Otoñal, la Selva Jurásica o el Vergel Eterno, siempre junto a algún Seltas.",
+   "iconos": [
+    "mountain",
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Vive en estrecha simbiosis con el Seltas: como no puede volar, él la transporta, y ambos se protegen mutuamente, sobre todo cuando ella duerme. Sin embargo, la Reina es muy violenta con su pareja: lo agarra por la fuerza y, cuando necesita energía, lo mata y lo devora, un caso único de canibalismo sexual. Si su Seltas muere, atrae enseguida a otro con sus feromonas."
+ },
+ {
+  "nombre": "Seregios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seregios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Seregios_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Wyverns voladores con escamas afiladas como cuchillas que cubren su cuerpo. Los Seregios son conocidos por su carácter extremadamente territorial y belicoso, y por su movilidad aérea y sus potentes patas traseras en intensos combates contra otros grandes monstruos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador bípedo de tamaño medio, cubierto de lustrosas escamas doradas y afiladas, orientadas hacia delante, que puede mover una a una y erizar como una piña. Tiene marcas rojas alrededor de los ojos que se prolongan por el cuerpo, un único cuerno curvado hacia atrás y una cola en forma de lanza. Sus patas son zigodáctilas, con dos dedos hacia delante y dos hacia atrás, perfectas para agarrar a sus presas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un cazador aéreo muy desarrollado que se mueve con la agilidad y la velocidad de un halcón. Ataca sobre todo con sus patas traseras, con zarpazos y barridos en vuelo, y sus fuertes garras le permiten atrapar a monstruos pequeños o a cazadores y lanzarlos. Lo que lo hace temible son sus filoescamas: corta con ellas y las dispara desde el cuello o la cola, causando heridas que sangran profusamente. Enfurecido, eriza todas sus escamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.520,73 cm",
+    "±2.246,53 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es originario de una remota región montañosa poco documentada, pero hoy se encuentra en toda clase de entornos, sobre todo en desiertos como las Dunas, y también en el Vergel Eterno, el Monte Cielo o el Canal Helado.",
+   "iconos": [
+    "desertRound",
+    "mountain",
+    "lakeRound",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es feroz con presas y rivales, intenta arrebatar su territorio a otros monstruos y se impone como superdepredador allá donde va. Sus luchas territoriales con otros Seregios son siempre a muerte, por lo que es una especie muy escasa. Rara vez se había visto hasta que un Seregios Ápice, superviviente del virus del Frenesí, desplazó a su población por todo el mundo. Cansado, caza Apceros, Aptonoth o Popo."
+ },
+ {
+  "nombre": "Tetsucabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tetsucabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Tetsucabra_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Anfibios de grandes mandíbulas y colmillos singulares que usan para remover las rocas en busca de presas. Sus poderosas patas traseras les permiten atravesar terrenos escarpados. La cola les ayuda a moverse, pero cuando hacen un gran esfuerzo queda vulnerable.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran anfibio con claro aspecto de rana, de potentes patas traseras y ojos de pupila horizontal. Su cuerpo está cubierto de escamas rojas o anaranjadas que se vuelven azul oscuro en las patas y la parte inferior, como las de una rana de dardo venenosa, y tiene el vientre amarillo. Su enorme mandíbula inferior está armada con dos colmillos gigantescos y fuertes muelas, y pequeños cuernos sobre los ojos le dan un aire demoníaco. Su cola es corta y espinosa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca con mordiscos, pisotones laterales y embestidas a saltos rematadas con los colmillos. Su habilidad característica es arrancar grandes rocas del suelo con la mandíbula, como una carretilla elevadora, para usarlas de escudo, levantar un muro, lanzarlas o triturarlas de un mordisco y provocar una lluvia de guijarros. Al hacer ese esfuerzo la cola se le hincha y se vuelve blanca, y queda vulnerable. También escupe una sustancia verde que agota la resistencia."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.582,25 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es habitual en la Sima Hueca y la Fronda Arcaica, donde acecha a sus presas desde las charcas, y se ha visto también en el Vergel Eterno, el Hoyo Volcán e incluso el Canal Helado.",
+   "iconos": [
+    "cave",
+    "travelRedondo",
+    "lake"
+   ]
+  },
+  "comportamiento": "Se alimenta de cualquier cosa que se mueva en sus dominios y suele emboscar a sus presas desde el agua. Cuando está cansado caza Aptonoth, Rhenoplos o Popo. Si un depredador lo amenaza, usa las rocas que desentierra para taparle la vista y huir. Como las ranas reales, empieza su vida como renacuajo. Cambia de zona excavando bajo tierra."
+ },
+ {
+  "nombre": "Zamtrios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zamtrios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Zamtrios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Anfibios que atacan desde aguas congeladas, aprovechando el frío para aturdir a sus presas. Segregan un líquido especial que cubre su cuerpo con una armadura de hielo y congela a cualquier enemigo cercano. Su comida favorita son las ranas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran anfibio cuadrúpedo con rasgos de rana y de tiburón: hocico largo y puntiagudo, una boca enorme con varias filas de dientes afilados, una gran aleta dorsal y una cola en forma de hoja. Su piel es gris azulada y sus aletas, amarillas. Como forma adulta del Zamite, tiene las extremidades totalmente desarrolladas y muy potentes. Su piel es extraordinariamente elástica, lo que le permite inflarse como un pez globo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Acecha agazapado antes de embestir con las fauces, dar zarpazos o saltar, y escupe proyectiles y chorros de agua helada. Enfurecido, segrega por la piel un fluido que se solidifica en una afilada armadura de hielo: el hocico se convierte en una lanza y las aletas y la cola en cuchillas; así protegido, excava bajo el hielo y emerge como un taladro. También puede llenarse de fluido e hincharse hasta convertirse en una mole que rueda y salta para aplastar."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo",
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.367,64 cm",
+    "±3.039,2 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Domina las aguas del Canal Helado y de la Zona Polar, donde vive junto a sus crías, los Zamite. Aunque parece limitado a las zonas heladas, puede alejarse hacia aguas más cálidas.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es un depredador que prefiere moverse y cazar en el agua: ataca por sorpresa desde debajo de la banquisa y usa el frío para dejar indefensas a sus presas. De vez en cuando patrulla su territorio por tierra. Le encantan las ranas y se sabe que tiene cierto gusto por los Plesioth jóvenes. Cuando se siente amenazado se protege con su armadura de hielo."
+ },
+ {
+  "nombre": "Dah'ren Mohran",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dahren Mohran.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Dahren_Mohran_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Dragones ancianos colosales que nadan por el Gran Desierto, rompiendo los obstáculos con sus cuernos en espiral. Su peculiar color proviene de una capa de metales oxidados y otros minerales raros que se acumulan en su piel a lo largo de sus longevas vidas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gigantesco dragón anciano con forma de ballena, pariente del Jhen Mohran, del que se distingue por estar aún más acorazado y por su intenso color rojizo. Su cuerpo es más afilado y espinoso, con protuberancias picudas en el lomo y en las patas delanteras. En lugar de los dos colmillos del Jhen Mohran, de su cara sale un único cuerno descomunal, como un cuchillo o un taladro, que se prolonga varios metros. En el lomo tiene un espiráculo y una aleta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada bajo la arena del desierto como una ballena en el mar y tritura con su cuerno en espiral todo obstáculo que encuentra. Su tamaño colosal le permite golpear de lado y embestir barcos de arena enteros con el cuerno. También levanta rocas y puede lanzar desde el lomo una enorme roca con forma de cuerno que se clava allí donde cae. Sus capas de mineral le sirven de coraza natural."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±11.446,5 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en el Gran Desierto, un mar de arena distinto del que recorre el Jhen Mohran, por el que nada sin descanso.",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es un dragón anciano de vida muy larga: cuanto más viejo es, más gruesa es la capa de minerales que lleva adherida, y bajo ella pueden acumularse menas muy valiosas. Por eso su paso por el Gran Desierto atrae a las flotas de cazadores, que lo persiguen en barcos de arena. Es más agresivo que el Jhen Mohran y ataca con mayor frecuencia."
+ },
+ {
+  "nombre": "Dalamadur",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dalamadur.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Dalamadur-Head_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Un dragón anciano enorme, de un tamaño que escapa a la comprensión humana. La única mención de su existencia está en los cuentos, que dicen que puede deformar la faz del mundo y arrasar montañas con un solo movimiento.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano serpentino de tamaño descomunal, parecido al Najarala: con más de 440 metros, es el mayor monstruo conocido de la saga principal. Escamas gris claro y espinas negras en forma de garfio, más densas en el cuello, le cubren todo el cuerpo. Tiene enormes patas delanteras con garras negras, pero de las traseras solo le quedan espolones, como a las pitones. Su cabeza de serpiente tiene ojos rojos y varias filas de dientes. Su pecho tiene respiraderos que emanan calor."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus garras y su cuerpo espinoso le permiten excavar la roca y aferrarse al terreno con facilidad; su tamaño es tal que al excavar provoca grandes temblores y sus golpes derrumban montañas. Su lengua contiene un agente paralizante y escupe una sustancia desconocida que arde como el fuego, en bolas o en torbellinos. Enfurecido, su pecho desprende un calor abrasador, y es capaz de hacer caer del cielo una lluvia de meteoros cuyo origen se desconoce."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±44.039,7 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en lo alto del Monte Cielo, en el Risco Afilado, un pico desolado cuyas rocas ha tallado en forma de espada al enroscarse en ellas. Se cree que su paso dio forma a todo el Monte Cielo.",
+   "iconos": [
+    "mountain"
+   ]
+  },
+  "comportamiento": "Durante mucho tiempo solo se conoció por las leyendas, porque su tamaño hacía impensable que fuera un ser vivo. Como muchos dragones ancianos, es muy territorial y ataca con violencia todo lo que entra en sus dominios. Se cree que los desprendimientos habituales del Monte Cielo se deben a que excava en él. Se han hallado esqueletos de su especie lejos de allí, lo que indica que a veces viaja."
+ },
+ {
+  "nombre": "Gogmazios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gogmazios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gogmazios_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Impregnado de un fluido pegajoso, a este gigantesco dragón anciano no parece pesarle el Matadragones clavado en su lomo. Los testigos afirman que, a pesar de su enorme tamaño, esta misteriosa bestia es capaz de alzar el vuelo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano colosal con una estructura parecida a la del Gore Magala y el Shagaru Magala, pero con las alas proporcionalmente mayores, armadas con enormes garras con las que camina y se yergue. Su cuerpo está protegido por gruesas escamas, caparazones y espinas de color índigo, y siempre recubierto de una sustancia pegajosa como el alquitrán. Su cabeza tiene una cresta en forma de alabarda, y bajo la mandíbula unos orificios incandescentes dibujan una segunda cara."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pese a su tamaño puede volar gracias a sus potentísimas alas y, al parecer, a un esqueleto ligero. El aceite que lo cubre es muy viscoso y volátil: deja charcos que atrapan a sus presas y que acaban prendiendo y estallando. Su cola y sus garras actúan como pedernales y prenden fuego al golpear. Escupe chorros de brea y un rayo de aceite hirviendo que provoca grandes explosiones, y aplasta a sus rivales con su peso."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.920,5 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hábitat de origen es desconocido; el Gremio sospecha que procede de los pantanos. Se le encontró hibernando bajo la ciudad de Azuz y vive en regiones volcánicas. Suele atacar la Caserna de Dundorma.",
+   "iconos": [
+    "volcano",
+    "castle",
+    "forest"
+   ]
+  },
+  "comportamiento": "Como el Teostra, tiene una dieta muy inusual de azufre y pólvora, que consume en grandes cantidades asaltando arsenales y almacenes; en esos ataques se le han quedado pegadas al cuerpo armas antiguas como el Matadragones de su lomo. Pese a su tamaño es muy esquivo y evita a los humanos, por lo que lo llaman «espectro», pero cuando hay un encuentro es muy agresivo y destruye todo lo que se interpone en su camino."
+ },
+ {
+  "nombre": "Nakarkos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nakarkos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Nakarkos_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Se sabe muy poco sobre este dragón anciano, lo cual es preocupante, ya que su apetito puede devastar ecosistemas enteros. Varios testigos afirman que, tras cubrir a su presa con una mucosidad repulsiva, la arrastra hasta un macabro nido de huesos y oscuridad conocido como la Fosa Wyvern.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A primera vista parece un gran dragón de huesos con dos cabezas, pero es un enorme dragón anciano parecido a un cefalópodo que se cubre con una coraza de huesos fabricada por él mismo para proteger su cuerpo blando y camuflarse. Sus dos «cabezas» son sus tentáculos principales, revestidos de vértebras y rematados en calaveras. Su verdadera cabeza, normalmente oculta, es como la de un calamar, de piel azul oscuro con manchas bioluminiscentes, ojos amarillos y un enorme pico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Cubre a sus enemigos con una mucosidad pegajosa, que lanza también por las puntas de los tentáculos, y que hace que se les adhieran los huesos de su guarida. Excava para atacar desde abajo y, como buen cefalópodo, es un gran nadador. Sustituye las calaveras de sus tentáculos por restos de otros monstruos, como la cola del Glavenus, para usar sus elementos. Concentra la energía dracónica de su cuerpo para disparar rayos y una devastadora ráfaga por la boca. Lo envuelve una niebla azul que drena la vida."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.547,57 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Está adaptado al medio acuático, pero también vive en tierra. Hace su guarida en cuevas subterráneas conectadas con el mar, como la Fosa Wyvern, fáciles de reconocer por la enorme cantidad de huesos que contienen.",
+   "iconos": [
+    "cave",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es un depredador voraz y solitario capaz de hacer desaparecer ecosistemas enteros para saciar su apetito insaciable. Atrapa con su mucosidad incluso a poderosos wyverns voladores y brutos, los arrastra a su nido para devorarlos y se adorna con sus huesos. Al principio se muestra bastante pasivo y solo revela su verdadera cabeza cuando se siente en peligro."
+ },
+ {
+  "nombre": "Shagaru Magala",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shagaru Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Shagaru_Magala_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "El brillo particular que irradia este Gore Magala adulto se ha avistado en la Zona Sagrada del Monte Cielo. Se cree que el Shagaru Magala era el «viento corrupto que marchitó una montaña», una calamidad que narran las antiguas escrituras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma adulta del Gore Magala, que alcanza al mudar su piel negra. Conserva su estructura corporal, pero ahora está cubierto de relucientes escamas doradas y blancas, y sus cuernos, garras y púas pasan de rojo o morado a marrón oscuro. Sus ojos, antes ocultos bajo los cuernos, quedan al descubierto. Sus alas raídas se convierten en grandes láminas escamosas, capaces de envolver todo su cuerpo, que desplegadas dibujan una estrella."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al madurar se vuelve mucho más fuerte, ágil y feroz; su estado normal equivale al de un Gore Magala enfurecido. Golpea e inmoviliza con las garras de las alas y se lanza en picado desde el aire. Domina por completo el virus del Frenesí: ya no necesita las escamas para ver y lanza alientos, rayos y ondas víricas, siembra el suelo de escamas que estallan y hace brotar columnas de energía. Sus escamas pueden infectar y aniquilar toda la vida de una montaña."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.564,73 cm",
+    "±2.187,06 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Los Gore Magala regresan a lo alto del Monte Cielo para mudar a salvo. Allí, tras un antiguo portón de piedra, está su nido, la Zona Sagrada; a veces se le ve en el Vergel Eterno y en el Bastión.",
+   "iconos": [
+    "mountain",
+    "tower",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Pese a su aspecto divino es calmado y calculador, pero cuando ataca muestra una naturaleza salvaje y brutal y no se detiene hasta acabar con su objetivo. Expande el virus para reclamar territorio, impedir que otros Gore Magala completen su muda y dar paso a la siguiente generación; su aura oscurece la zona y enloquece incluso a monstruos como el Zinogre. Vence con facilidad a superdepredadores como el Seregios. La aparición de uno coincide con épocas de calamidad."
+ },
+ {
+  "nombre": "Valstrax",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Valstrax_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano que surca los cielos a gran altura, lejos de los humanos. Sus llameantes alas rojas suelen ser lo único que se ve de él, de ahí su apodo de «Cometa Argénteo». Sus alas no son solo para volar: también las usa para apuñalar, cortar y derribar a sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano esbelto, con una estructura parecida a la del Gore Magala, cubierto de relucientes escamas plateadas que reflejan la luz. Sus alas se han fusionado en una estructura de tridente cuyos segmentos acaban en aberturas que expulsan dracoenergía, como motores a reacción. Su cabeza, con una pequeña cresta y pico ganchudo, recuerda a la de un halcón. Tiene aletas en el lomo, una cola muy larga y, en el pecho, tres hendiduras que aspiran y comprimen el aire."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vuela a enorme velocidad aspirando aire por el pecho, mezclándolo con energía dracónica y expulsándolo por las alas como el propulsor de un cohete; también puede flotar en cualquier dirección. Sus alas, muy flexibles, se extienden como lanzas para acuchillar, se pliegan como hojas o se abren como palmas para golpear, y lanzan ráfagas y explosiones dracónicas. Su ataque más temible consiste en elevarse envuelto en energía roja y caer en picado como un meteorito."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±2.267 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es nómada y se ha avistado en todo el mundo, desde selvas y desiertos hasta el Canal Helado y las Cimas Árticas, aunque su hogar se encuentra en el Pico de las Ruinas.",
+   "iconos": [
+    "mountain",
+    "tower",
+    "desertRound",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un monstruo solitario que pasa casi todo el tiempo a gran altitud y solo desciende para cazar. No es especialmente agresivo, pero suele chocar sin querer con todo lo que se cruza en su espacio aéreo, como las aeronaves, y destrozarlo. Evita a cazadores y monstruos, aunque se defiende con ferocidad si lo atacan o amenazan su territorio. A veces deja a su paso escamas chamuscadas."
+ },
+ {
+  "nombre": "Arzuros Ámbar",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Azuros Yelmo Rojo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Redhelm_Arzuros_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un rufián conocido por su melena roja y salvaje. Feroz y cruel como ninguno: si se le ve merodeando cerca de asentamientos humanos, hay que dar la alarma, porque pocos pueden cazarlo y es más fácil acabar siendo su almuerzo. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Arzuros común, aunque está entre los ejemplares más grandes de su especie. Sus brazos, sus patas, sus ojos y el pelaje de la parte superior del cuerpo son de un rojo sangre, mientras que el resto es azul, con el caparazón y el pelaje inferior de un azul verdoso. Sobre la cabeza tiene una marcada cresta de pelo, como una cresta mohicana."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aprovecha su mayor tamaño y su fuerza en combate. Puede «cargar» sus zarpazos para descargarlos con enorme potencia, encadenarlos con un agarre y saltar muy alto para caer con gran fuerza sobre su oponente. Con sus garras y brazos, más grandes y potentes, desgarra el suelo y lanza escombros por el aire; en zonas de agua llega a lanzar bancos enteros de peces."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±781,22 cm",
+    "±904,57 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos entornos que el Arzuros común, como la Isla Desierta, los Picos Nublados o la Jungla, pero es mucho menos frecuente; en muy raras ocasiones se le ha visto en la Torre.",
+   "iconos": [
+    "beach",
+    "mountain",
+    "rain",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un individuo que ha sobrevivido a numerosos enfrentamientos y se ha vuelto muy agresivo y cruel. A diferencia de su pariente, puede acercarse a los asentamientos humanos y suponer una grave amenaza para ellos. El Gremio lo trata con especial cautela y solo da permiso para cazarlo a cazadores expertos."
+ },
+ {
+  "nombre": "Basarios Bermejo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BasariosRubi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Ruby_Basarios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una variante de Basarios que esparce los cristales de su lomo para defenderse de los atacantes, lo que ofrece la oportunidad de extraer minerales raros. Salta sobre él cuando su caparazón dorsal esté roto para que se dé la vuelta y exponga su débil barriga.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Basarios, por lo tanto, comparte casi todas sus características. Se diferencia de él por el conjunto de cristales rosados que le brotan de todo el lomo y que le permiten camuflarse entre las formaciones cristalinas del Vergel Eterno; su variedad indica una dieta distinta de la de su pariente rocoso. Como vive en un entorno rico en vegetación, su parte inferior está cubierta de musgo y plantas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su caparazón es muy resistente y difícil de penetrar. Al parecer, los cristales que incorpora de las vetas minerales del Vergel refuerzan aún más sus defensas. Ataca como el Basarios común, con proyectiles de fuego y gases venenosos o somníferos, pero además se sacude para lanzar los cristales de su lomo con gran fuerza contra sus enemigos y desprende otros al golpear con el cuerpo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern rocoso",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.269,59 cm",
+    "±1.783,13 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se encuentra en el Vergel Eterno, probablemente porque los cristales rosados de los que se alimenta no existen en ningún otro lugar.",
+   "iconos": [
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Como el Basarios común, pasa gran parte del tiempo enterrado y camuflado como una roca, aunque sus cristales lo delatan con facilidad. Si se le molesta ataca, pero mientras está enterrado no reacciona con agresividad ante cazadores u otros monstruos que se le acercan. Pese a lo que pueda parecer, no es la forma juvenil del Gravios Negro."
+ },
+ {
+  "nombre": "Brachydios Colérico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BrachydiosFurioso.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Raging_Brachydios_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variedad de Brachydios mucho más grande de lo habitual en su especie. La baba que recubre su cuerpo se activa con el tiempo y explota con una violencia aún mayor que la de sus congéneres.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una variante del Brachydios común, notablemente más grande y por ello más lenta. Su caparazón es verde oscuro en lugar de violáceo, más duro y resistente que el de la especie normal. Lo que más destaca es que está casi por completo cubierto de una baba explosiva amarillo anaranjada, en los brazos, la cabeza, el lomo y la cola, que se vuelve roja cuando se enfurece. Ese moho es de un tipo anómalo y mucho más volátil."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su baba estalla mucho más deprisa y con más fuerza que la del Brachydios común, y los charcos que deja en el suelo explotan antes. Con el tiempo se vuelve roja e inestable, hasta estallar casi al instante al menor golpe o contacto. Sus ataques son tan potentes que pueden matar de un solo golpe. Llevado al límite, pierde casi toda la baba: su caparazón se agrieta y humea, y esparce una sustancia como lava que hace estallar con un rugido, aunque se hiere a sí mismo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.130,5 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en la volcánica Isla Ingel y, en el Nuevo Mundo, en las zonas volcánicas de las Tierras Destino, donde su baba alcanza su estado de sobreactivación.",
+   "iconos": [
+    "volcano2",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Como indica su nombre, es mucho más agresivo que el Brachydios común y ataca sin descanso aunque se dañe su propio cuerpo. Es tan tenaz que, si se siente superado, en lugar de huir intenta llevarse a su atacante por delante. Pese a su nombre, no tiene relación con el virus del Frenesí del Gore Magala."
+ },
+ {
+  "nombre": "Ceanataur Férreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ceanataur Ferreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Rustrazor_Ceanataur_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "El Ceanataur Férreo ataca a sus agresores con sus enormes pinzas y con la concha de su espalda. Desde su cráneo de Gravios dispara chorros de agua que perforan el suelo, y sus pinzas, afiladas con un Glavenus, cortan el acero. Esta doble naturaleza lo convierte en una fuerza temible. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Shogun Ceanataur común, salvo por sus pinzas, más grandes y afiladas, con hojas de otra forma y un par de púas curvadas hacia atrás. Normalmente son marrones, pero al afilarlas se recubren del mismo mineral azul que la cola del Glavenus y adquieren un brillo iridiscente, como el arco iris. Siempre se le ha visto con un cráneo de Glavenus, de colmillos azulados, o de Gravios a la espalda, ambos de gran tamaño."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Afila sin cesar sus pinzas contra el cráneo de Glavenus que lleva a cuestas, hasta convertirlas en guadañas capaces de partir cualquier cosa en un destello y de atravesar las armaduras, causando heridas sangrantes y debilitando la defensa. Alterna entre dos cráneos: con el de Glavenus lucha cuerpo a cuerpo e incluso imita su tajo giratorio; con el de Gravios, a distancia, lanzando por su boca potentes chorros de agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Carapaceon",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha visto en la Ciénaga, el Volcán, el Pico de las Ruinas y la Isla Ingel, entornos muy distintos que van desde los pantanos hasta los volcanes.",
+   "iconos": [
+    "forest",
+    "volcano",
+    "mountain",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Shogun Ceanataur común gracias a sus mortíferas pinzas. Como las armaduras de los cazadores no sirven de nada frente a sus ataques, se le conoce también como «Rajaescudos». Por ello el Gremio solo permite cazarlo a cazadores con un permiso especial."
+ },
+ {
+  "nombre": "Diablos Sanguinario",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Bloodbath_Diablos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una leyenda del desierto habla de los valientes ejércitos enviados contra una crueldad inimaginable que asediaba ciudades y naciones. Ninguno regresó con vida; solo las arenas fueron testigo de su esfuerzo. Esta historia no tiene héroe ni final feliz, solo al wyvern conocido como el «Sanguinario».",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Diablos común, aunque más grande. Cuando era joven perdió uno de sus cuernos, y en su lugar creció otro deforme y atrofiado que se divide en tres puntas; el otro cuerno, en cambio, alcanzó un tamaño descomunal para compensarlo. Su sangre es azul y le tiñe partes del cuerpo, como la cara, las alas y la cola; cuando se enfurece, sus venas brillan con un rojo intenso, como llamas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es más fuerte y agresivo que el Diablos común: pese a su corpulencia gira y embiste a una velocidad increíble, se abalanza para ensartar a sus enemigos y lanza grandes rocas de un coletazo. Su rugido es más grave, profundo y aterrador. Llevado al límite entra en un estado desbocado: su temperatura es tal que los fluidos de su cuerpo se evaporan y provocan explosiones de vapor, y puede cambiar de dirección en plena carga sin detenerse."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.288,88 cm",
+    "±2.770,75 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las regiones desérticas, como el Desierto y las Dunas, igual que los Diablos comunes, y también se ha visto en la volcánica Isla Ingel.",
+   "iconos": [
+    "desertRound",
+    "canyon22",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Como el Diablos común, es muy agresivo, pero siente una rabia incontrolable hacia los cazadores, que según se cree le arrancaron el cuerno cuando era joven. Ciego de ira, se ensaña con un único enemigo e ignora a los demás. Su ferocidad y su terrible poder hacen huir desesperados a todos salvo a los más audaces, y el Gremio exige una licencia especial para cazarlo."
+ },
+ {
+  "nombre": "Fulmen Astalos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Boltreaver_Astalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Quien queda atrapado en el rayo de este singular Astalos desaparece sin dejar rastro, salvo su sombra. Las propiedades eléctricas de su caparazón le permiten planear y crear cargas electromagnéticas con las que da caza a sus presas. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Astalos común, aunque más fornido y con un ligero tono turquesa en las escamas y el caparazón. Las garras de sus alas, más grandes y afiladas, las pinzas de su cola y la cresta de su cabeza son mucho mayores que las de su pariente. Sus órganos eléctricos se han desarrollado de forma desmesurada, por lo que en estado normal ya parece un Astalos totalmente cargado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tiene una capacidad de carga mayor que la del Astalos común y puede sobrecargarse más allá de su límite, momento en que su electricidad pasa del verde a un azul pálido como el cielo despejado. Manipula en cierta medida el electromagnetismo para crear orbes que atrapan a sus presas y planear por el aire. Con su cresta genera durante unos instantes una hoja de energía eléctrica con la que acuchilla, y lanza descargas por la cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±2.108,45 cm",
+    "±2.441,36 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha visto en los mismos entornos templados que el Astalos común, como el Bosque Rocoso, la Ciénaga o la Estepa Otoñal, y también en la Isla Ingel y la Zona Sagrada.",
+   "iconos": [
+    "lakeRound",
+    "forest",
+    "volcano2",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Astalos común, que ya es hiperagresivo: ataca sin cesar a sus enemigos aunque los haya perdido de vista. El brillo azul de su energía le ha dado el título de «Lord Trueno Azul» entre quienes lo han visto. Por su peligro, el Gremio exige una licencia especial para cazarlo."
+ },
+ {
+  "nombre": "Gammoth Glacial",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gammoth Glacial.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Elderfrost_Gammoth_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una Gammoth tan gigantesca, vieja y fuerte que se la puede confundir con la falda de una montaña; de ahí su apodo. Muy pocos la han visto luchar, pero a veces provoca violentas ventiscas que bajan por la montaña y arrasan las llanuras. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntica a la Gammoth común, aunque mucho más grande y de pelaje más azulado. Las zonas rojas de su lomo se han vuelto de un blanco plateado que le da el aspecto de una cumbre nevada, por razones desconocidas. Su casco óseo tiene placas asimétricas y una gran grieta en el centro, y sus colmillos son más largos y afilados, con el borde aserrado. Como en su especie, todos los ejemplares conocidos son hembras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vivir muchos años en las regiones más frías e inhóspitas, su cuerpo se ha transformado y ha ganado una fuerza inmensa. A diferencia de la Gammoth común, se cubre las patas y la trompa de hielo puro, con grandes púas, en lugar de nieve. Con la trompa crea fuertes ráfagas heladas y lanza bolas de nieve mucho mayores que las de su pariente, y sus ataques abarcan zonas muy amplias."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las regiones polares más inhóspitas, como las Cimas Árticas, el Canal Helado y la Zona Polar, donde las llanuras se congelan a su paso.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Como la Gammoth común, es muy territorial. Se cree que su fuerza basta para provocar ventiscas y avalanchas al excavar en la nieve endurecida, que convierten su entorno en un mundo de plata. Los supersticiosos creen que es una montaña que ha cobrado vida. El Gremio exige una licencia especial para cazarla."
+ },
+ {
+  "nombre": "Glavenus Inferno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus Espada infernal.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Hellblade_Glavenus_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Glavenus cuyo intenso calor es comparable al de un volcán en activo. Es capaz de derretir rocas con su aliento e incinerar montañas con un solo latigazo de su cola al rojo vivo. La caza del Glavenus Inferno requiere una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Glavenus común, aunque se parece a un ejemplar grande y enfurecido. Su color es rojo intenso, y sus cuernos y placas dorsales, de un rojo sangre, son mayores; los de la cabeza son más retorcidos y uno es más grande que el otro. Su cola, también mayor, y el saco de fuego de la garganta brillan de calor o tienen una textura de magma. Sus ojos brillan siempre en rojo. Todos los ejemplares conocidos son machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su metabolismo acelerado hace que su cuerpo emane un calor intenso y que su cabeza y su cola estén siempre al rojo, sin necesidad de calentarlas. Además, produce un polvo muy explosivo, parecido al del Teostra, con el que potencia sus escupitajos, recubre su cola y acompaña algunos ataques, de modo que alterna entre golpes de fuego y explosiones. Es capaz de encadenar dos tajos giratorios con su cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.727,22 cm",
+    "±3.409,02 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las mismas selvas, desiertos y zonas volcánicas que el Glavenus común, como la Fronda Arcaica, las Dunas, el Volcán o la Isla Ingel.",
+   "iconos": [
+    "travelRedondo",
+    "desertRound",
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es un mutante extremadamente peligroso: cuando se enfurece reduce a cenizas todo lo que le rodea. Por ello el Gremio exige una licencia especial para cazarlo y solo la concede a cazadores de gran experiencia."
+ },
+ {
+  "nombre": "Gore Magala Caótico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chaotic Gore Magala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Chaotic_Gore_Magala_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Gore Magala que han caído en el abismo del caos al negárseles la evolución en Shagaru Magala. Conservan su poder original y el potencial del Shagaru Magala, lo que los vuelve muy inestables. Al atacar no dejan de abrir y cerrar las alas, como si lucharan contra su propia forma.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Pese a su nombre, es un Gore Magala común cuya muda a Shagaru Magala se interrumpió a medio camino. Por eso solo ha mudado parte de la mitad derecha de su cuerpo, y parece una mezcla de ambas formas: medio cuerpo cubierto en parte de escamas doradas, un único cuerno erguido y un solo ojo, que brilla en rojo en el modo frenético y quizá solo funcione entonces. Este estado es muy inestable y, si nada lo remedia, acaba muriendo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todas las habilidades del Gore Magala, pero al estar parcialmente maduro es más fuerte y feroz, y ha adquirido parte del potencial del Shagaru Magala, como unos ataques víricos más potentes y de un color más intenso. Alterna entre la postura de Gore y la de Shagaru y puede entrar en el modo frenético. Es mucho más temerario que la forma adulta."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.584,8 cm",
+    "±2.165,9 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en raras ocasiones, cerca del territorio del Shagaru Magala, sobre todo en el Monte Cielo y el Vergel Eterno, y más recientemente en las Ruinas Sagradas.",
+   "iconos": [
+    "mountain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Los Shagaru Magala usan su virus para impedir la muda de los Gore Magala cercanos y eliminar competidores; los que ya estaban mudando quedan atrapados en este estado. El dolor constante de la muda fallida lo vuelve errático, violento e impredecible, y ataca todo lo que se cruza en su camino, por lo que se le considera aún más peligroso que el Shagaru Magala. Se dice que algunos sobreviven a esta fase y se adaptan."
+ },
+ {
+  "nombre": "Hermitaur Pétreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Hermitaur Puño de Piedra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Stonefist_Hermitaur_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El Hermitaur Pétreo es un Daimyo Hermitaur con una gigantesca pinza izquierda que le sirve también de robusto escudo negro. Su armadura hace pedazos las armas y desvía los disparos, que acaban acribillando al propio cazador. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Daimyo Hermitaur común, aunque mucho más grande y de un intenso color azul morado en el cuerpo, las patas y las pinzas. Sus antenas son más largas, y el cráneo de Monoblos que lleva a la espalda como concha también es enorme. Su rasgo más llamativo es la pinza izquierda, superdesarrollada, con grandes púas en los bordes y extremadamente dura, que funciona como un escudo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su gran pinza es tan dura que las armas rebotan en ella y los proyectiles salen despedidos, salvo cuando se ablanda y suelta vapor tras caer derribado. La fuerza de sus golpes depende de la pinza con que ataque, y los de la gigante son devastadores. Lanza un chorro de agua más potente que el de su pariente, pero ataca sobre todo con placajes, saltos y embestidas con el cuerno de Monoblos, en el que puede acumular energía para barrer a sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Carapaceon",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.449,89 cm",
+    "±1.793,68 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado sobre todo en la Isla Desierta, pero también en zonas desérticas como el Desierto y las Dunas, en la Isla Ingel y en la Torre.",
+   "iconos": [
+    "beach",
+    "desertRound",
+    "volcano2",
+    "tower"
+   ]
+  },
+  "comportamiento": "Se protege tras su enorme pinza como un guerrero tras su escudo y, cuando está en guardia, de vez en cuando se asoma para vigilar a su alrededor. Si no está enfurecido es capaz de excavar para escapar de las trampas. Por su fuerza, el Gremio solo permite cazarlo a cazadores avanzados con una licencia especial."
+ },
+ {
+  "nombre": "Kecha Wacha Índigo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ash Kecha Wacha.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Ash_Kecha_Wacha_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Al igual que los Kecha Wacha comunes, estas bestias arbóreas se cubren la cara con sus duras orejas cuando se les provoca. Lo que las distingue es su capacidad para escupir bolas de fuego y, por supuesto, su característico pelaje pálido.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Kecha Wacha, por lo tanto, comparte casi todas sus características. En lugar del pelaje naranja brillante de la especie común, tiene un pelaje gris azulado y desvaído, con manchas azul oscuro y tonos negros en las manos, los pies y la cabeza. Sus ojos son azules y su cara, rojiza. La máscara de sus orejas, más duras que las de su pariente, tiene un dibujo amarillo anaranjado sobre fondo oscuro."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En vez de mocos acuosos, escupe por la nariz un líquido inflamable en forma de bolas de fuego. Planea y se mueve entre los árboles con más destreza que su pariente, y sus garras, más afiladas, están más adaptadas a la lucha que a trepar. Sus orejas endurecidas forman una máscara protectora tan resistente que las armas rebotan en ella; por eso se cubre la cara casi todo el tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±779,77 cm",
+    "±1.329,15 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Comparte los bosques de su pariente, como la Estepa Otoñal, la Selva Jurásica o el Vergel Eterno, pero se mueve mucho más por terreno llano que entre las copas.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "travelRedondo"
+   ]
+  },
+  "comportamiento": "Su ecología es muy parecida a la del Kecha Wacha común, aunque pasa más tiempo en tierra. Es más astuto y retorcido que su pariente: juega con sus presas y las desconcierta con la variedad de sus ataques antes de acabar con ellas."
+ },
+ {
+  "nombre": "Lagombi Alud",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lagombi Baron de nieve.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Snowbaron_Lagombi_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El forajido de las tierras heladas: el Lagombi Alud se desliza alegremente por todo el territorio que ha reclamado como suyo. Sus juegos, sin embargo, pueden acabar con un pueblo más sepultado bajo una avalancha. Un enemigo peligroso para el que se necesita una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Lagombi común, aunque de mayor tamaño. Su pelaje es más largo en las patas, la cola y el lomo, y se oscurece hasta un tono marrón en la mitad inferior del cuerpo y a lo largo de la espalda; su peto ventral es morado. El pelo de sus antebrazos ha crecido tanto que tapa las placas que los protegen. Sus orejas son más largas y duras, y acaban en una punta ovalada en lugar de trapezoidal."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más fuerte que el Lagombi común: levanta montones de nieve mayores que su propio cuerpo y los arroja contra sus atacantes. Se desliza sobre la barriga con más velocidad, potencia y control que su pariente, levantando tanta nieve y hielo a su paso que congela a quienes están cerca. Su cuerpo es tan pesado que algunos de sus ataques provocan temblores."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±607,52 cm",
+    "±799,36 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las mismas regiones heladas que el Lagombi común, como las Cimas Árticas y el Canal Helado, aunque se le ve mucho menos; en raras ocasiones aparece en la Zona Polar.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es un forajido que se adueña de un territorio y lo recorre deslizándose con desenfado, como si jugara. Sus juegos son peligrosos para los humanos: puede provocar avalanchas que sepultan pueblos enteros. Por eso el Gremio solo permite cazarlo a cazadores avanzados con una licencia especial."
+ },
+ {
+  "nombre": "Malfestio Nébula",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malfestio Nébula.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Nightcloak_Malfestio_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Este enorme wyvern ave de alas color crepúsculo usa unas escamas especiales para refractar la luz y ocultarse de sus presas; de ahí su apodo de «Bruma Oculta». Quien lo ve, sea monstruo o humano, no tiene ninguna posibilidad de sobrevivir. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Malfestio común, aunque de mayor tamaño y con un plumaje de color más intenso. Tiene escamas doradas en el pecho y en los bordes de las alas, que también cubren sus afiladas garras, y escamas plateadas que reflejan la luz. La parte inferior de sus alas, de membrana roja brillante, y su cola son rojas, y las plumas de la cola, de un morado oscuro, forman una garra de cuatro puntas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa las escamas plateadas de sus alas para refractar la luz y volverse invisible, como el Camaleones o el Nargacuga Lunar; una vez oculto, ataca a su presa con sus garras desde su punto ciego. Esparce nubes de escamas confusoras aún mayores que las de su pariente y conserva su rayo somnífero. Además, puede robar objetos a los cazadores con las garras de las alas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Comparte los bosques del Malfestio común, como la Fronda Arcaica, la Isla Desierta o la Selva Jurásica, y también se ha visto en el Pico de las Ruinas y la Zona Sagrada.",
+   "iconos": [
+    "eyes",
+    "travelRedondo",
+    "beach",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Su invisibilidad le permite acercarse a sus presas sin ser visto, lo que lo hace más agresivo que el Malfestio común. Su naturaleza escurridiza y malévola le ha valido su apodo, y por su comportamiento diabólico el Gremio exige una licencia especial para cazarlo."
+ },
+ {
+  "nombre": "Najarala Abisal",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tidal Najarala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Tidal_Najarala_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Najarala que saca un partido letal a su largo cuerpo. El Najarala Abisal escupe una sustancia acuosa a sus enemigos e incluso usa sus propias escamas para desviar ese líquido y alcanzar a las presas más esquivas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Najarala, por lo tanto, comparte casi todas sus características. Es más colorida que la especie común: su cuerpo es azulado con marcas amarillas y rosadas y el vientre grisáceo, y sus hileras de espinas son de color fucsia, violeta, verde y turquesa. Pese a ser tan llamativos, estos colores le permiten camuflarse a la perfección en su hábitat helado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ha perdido la capacidad de su pariente para hacer estallar sus escamas con vibraciones. A cambio, escupe proyectiles de agua que hace rebotar en las escamas impermeables que siembra por su territorio, de modo que cambian de dirección y persiguen a su objetivo sin que tenga que moverse; incluso pueden alcanzar a quien está a su espalda. Como el Najarala común, rodea y estrangula a sus presas con su largo cuerpo y las paraliza con sus colmillos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern serpiente",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±3.933,4 cm",
+    "±5.271,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en el Canal Helado, donde se camufla y excava a través del hielo, aunque también se le ve en zonas de clima más suave, como el Vergel Eterno.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es un cazador astuto que acecha a sus presas desprevenidas: las sorprende excavando bajo el hielo con su duro pico o deslizándose con gran habilidad por su superficie, y las acorrala combinando sus escupitajos con las escamas sembradas antes de enroscarse sobre ellas. Se cree que obtiene el agua que lanza del tiempo que pasa en el mar."
+ },
+ {
+  "nombre": "Nargacuga Argénteo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nargacuga Viento Plateado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Silverwind_Nargacuga_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Vetas blancas como el brillo de una hoja pulida. Destellos de una cola que surca la tierra, parte la roca y hiende el cielo. El Nargacuga Argénteo invoca un vendaval cortante, y el incauto no se da cuenta hasta que su cabeza cae de sus hombros. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Nargacuga común, aunque suele ser más grande. Como el Nargacuga Lunar, tiene zonas de pelaje y escamas blancas, pero en su caso forman rayas plateadas brillantes que también recorren las espinas de su cola. Sus garras, su pico y las cuchillas de sus alas tienen un brillante tono azulado. Su cola tiene más púas que la de su pariente y las mantiene siempre erizadas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es más rápido y fuerte que el Nargacuga común y algo más hábil lanzando las púas de su cola. Su rasgo más temible, que le ha valido el apodo de «Sombra Blanca Cortavientos», son las ondas cortantes que genera con los coletazos más rápidos y potentes: atraviesan las defensas de sus enemigos y les abren heridas profundas que sangran sin parar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.617,21 cm",
+    "±2.127,91 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en la Isla Desierta, los Picos Nublados, la Jungla, la Fronda Arcaica, el Pináculo Sagrado y la Torre, entornos boscosos o montañosos como los de su pariente.",
+   "iconos": [
+    "eyes",
+    "mountain",
+    "rain",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es más agresivo que el Nargacuga común y, a diferencia de él, prefiere atacar a distancia con sus ondas cortantes. El Gremio lo considera una gran amenaza y solo permite cazarlo a cazadores experimentados con una licencia especial."
+ },
+ {
+  "nombre": "Nerscylla Sombrío",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shrouded Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Shrouded_Nerscylla_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Temnoceran del desierto que atrae a sus presas a trampas de arena y las desgarra con sus mandíbulas en forma de tijera. Al igual que sus parientes comunes, se cubre con las pieles de sus víctimas, que a menudo son Khezu.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Nerscylla, por lo tanto, comparte casi todas sus características. Su exoesqueleto es negro o gris oscuro con rayas blancas, pelos turquesa o azul marino, rayas lilas en las pinzas, que son rosadas, y marcas magenta en las articulaciones. Las púas cristalinas y las marcas de su abdomen son de un amarillo brillante, señal de su capacidad paralizante. En lugar de una piel de Gypceros, lleva sobre el lomo una piel de Khezu."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus púas dorsales y sus garras paralizan a quien golpean, y sus quelíceros inyectan un potente veneno; en cambio, ha perdido el aguijón somnífero de su pariente. Domina el desplazamiento con su fuerte seda: se balancea por el aire y puede cambiar de dirección en pleno salto agarrándose a otro hilo. También se entierra bajo la arena para atacar desde abajo con sus mandíbulas."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.188,69 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en zonas desérticas como las Dunas, donde se oculta bajo la arena, y también se ha visto en el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "A diferencia del Nerscylla común, no teje telarañas: es un cazador activo de hábitos subterráneos que espera a sus presas bajo la arena y las embosca desde abajo. Para sobrevivir en el duro desierto se cubre con pieles de Khezu, aunque se desconoce cómo las obtiene. Se cree que su toxina paralizante procede de su dieta, aunque las fuentes no coinciden: unas la atribuyen a los Khezu y otras a los Genprey."
+ },
+ {
+  "nombre": "Rathalos Maldito",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathalos Rey Aterrador.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Dreadking_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Incluso entre los reyes de los cielos, el Rathalos Maldito es el verdadero rey de reyes. Un gigante sostenido por alas tan negras como los restos carbonizados de sus presas. Los humanos no son dignos de su atención, pero desciende con ira ardiente sobre cualquier intruso. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Rathalos común, aunque más grande y robusto, con garras y púas de la cola más gruesas y una cola más ancha. Su cuerpo es de un rojo carmesí más oscuro que el de su pariente, y sus placas negras tienen un brillo iridiscente. Sus alas, más grandes y fuertes, conservan el mismo dibujo, pero su membrana es marrón oscuro con marcas de color crema, como llamas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todos los ataques del Rathalos común y añade otros propios. Sus bolas de fuego son mayores y explotan; algunas se quedan en el suelo, pasan del negro al naranja y estallan al cabo de unos segundos en una gran esfera de llamas que abarca una amplia zona. El veneno de sus garras ha evolucionado hasta convertirse en un veneno nocivo. Es más ágil que su pariente: alza el vuelo casi en cualquier momento y combina ataques en tierra y en el aire a gran velocidad."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.954,89 cm",
+    "±2.263,56 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Rathalos común, puede vivir en casi cualquier entorno: se ha visto desde el Bosque Rocoso y la Fronda Arcaica hasta el Volcán, el Hoyo Volcán y la Isla Ingel.",
+   "iconos": [
+    "lakeRound",
+    "travelRedondo",
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Está en la cima de la cadena alimentaria y su fuerza parece comparable a la del Deviljho Salvaje. Ignora a los humanos mientras no invadan su territorio, pero cae sobre cualquier intruso con furia destructora. El Gremio lo considera una amenaza enorme: solo concede permiso para cazarlo a los cazadores más expertos, en parte para estudiar su anatomía única."
+ },
+ {
+  "nombre": "Rathian Maldita",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathian Reina del Terror.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Dreadqueen_Rathian_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Toda rosa tiene sus espinas. Las de la Rathian Maldita son púas cargadas de un veneno mortal, capaces de levantar una sofocante nube púrpura allí donde se posa. Florece orgullosa y solitaria en mitad de su propia desolación. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntica a la Rathian común, aunque suele ser más grande y tiene las garras y las púas de la cola mayores. Su cuerpo es de un tono más oscuro y sus escamas tienen un matiz lila o violeta, como si el veneno le impregnara todo el cuerpo. Las marcas de sus alas y sus ojos son anaranjados, y de su cola rezuma veneno cada vez que ataca con ella."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques de la Rathian común, incluidos los de la Rathian Dorado, y añade otros. Todos los golpes de su cola son venenosos y pueden causar un veneno nocivo o mortal; al golpear deja clavadas en el suelo púas que liberan gas tóxico, y su coletazo libera una gran nube venenosa, con la que convierte el terreno en una trampa. Combina mordiscos de fuego con coletazos y, enfurecida, se eleva para caer en picado sobre su objetivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.973,45 cm",
+    "±2.261,25 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, vive en una gran variedad de entornos: desde el Bosque Rocoso, la Fronda Arcaica y la Jungla hasta el Desierto, las Dunas y los Picos Nublados.",
+   "iconos": [
+    "lakeRound",
+    "rain",
+    "desertRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más letal y territorial que la Rathian común y se muestra ultraagresiva: ataca sin piedad a los cazadores que invaden su territorio y lo deja sembrado de veneno. Por su peligro, el Gremio solo permite cazarla a los cazadores más expertos, provistos de un permiso especial. Forma pareja con el Rathalos Maldito."
+ },
+ {
+  "nombre": "Seltas Sílice",
+  "titulo_png": "Monster Hunter/Frames/Titulo_SeltasDesierto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Desert_Seltas_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un neopterón de tamaño medio al que sus cuernos bifurcados y el amplio alcance de sus patas delanteras distinguen de sus parientes. Los Seltas Sílice son conocidos por su capacidad para excavar vastas galerías bajo tierra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Seltas, por lo tanto, comparte casi todas sus características. Su exoesqueleto es amarillento, con marcas naranjas, verdes y marrones, y sus ojos brillan de color verde. En lugar del único cuerno aserrado del Seltas común, tiene un cuerno de dos puntas con bordes dentados, parecido al de un escarabajo atlas o a los cuernos de un toro. Su capacidad de vuelo parece más reducida que la de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa su cuerno bifurcado para abrirse paso bajo la arena y la tierra y atacar a sus presas desde abajo. Es más agresivo que el Seltas común: carga con sus cuernos, más fuertes y peligrosos, con mayor habilidad, ataca desde el aire con embestidas y dispara desde el abdomen tres bolas de un fluido que contiene un veneno paralizante para inmovilizar a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±594,9 cm",
+    "±754,4 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las Dunas, donde excava sus galerías bajo la arena junto a la Seltas Sílice Reina, y también se le ha visto solo en la Estepa Otoñal, la Sima Hueca y el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Como el Seltas común, es la pareja de su reina, la Seltas Sílice Reina, con la que solo aparece en las Dunas. Ella lo somete y llega a usarlo como proyectil: lo dispara con su cañón de agua contra sus enemigos, aunque eso le cueste la vida."
+ },
+ {
+  "nombre": "Seltas Sílice Reina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ReinaSeltasDesierto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Desert_Seltas_Queen_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un gran neopterón que utiliza las pinzas de la punta de su larga cola para atrapar a los Seltas macho... o a cualquier cosa que considere una amenaza. Cuando captura a un macho, esta subespecie del desierto puede llegar a arrojarlo con violencia contra sus enemigos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Seltas Reina, por lo tanto, comparte casi todas sus características. Es más grande y poderosa que ella, y su coraza es de un tono amarillo, marrón y verde oliva con marcas naranjas, en lugar de verde con rayas claras. Sus ojos brillan de color verde, como los del Seltas Sílice. Su cola es mucho más larga y articulada, y sus pinzas, anaranjadas, son larguísimas y más estrechas que las de la especie común."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques de cola tienen un enorme alcance: con las pinzas sujeta a sus enemigos y saca de la arena al Seltas Sílice cuando excava para obligarlo a quedarse a su lado. Puede cargar dos cañonazos de agua a la vez y, unida al macho, lo dispara como si fuera una bala de cañón junto con un proyectil de agua, con una puntería y una potencia tales que lo hace pedazos. Como su pariente, atrae a los machos con feromonas pestilentes."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.760,16 cm",
+    "±2.291,87 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las Dunas, donde los Seltas Sílice excavan sus galerías bajo la arena, y también se ha visto en el Vergel Eterno.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es aún más feroz que la Seltas Reina común y domina con mayor habilidad a los machos, a los que somete y usa sin miramientos. No duda en sacrificarlos como proyectiles: cuando uno muere, simplemente saca otro de debajo de la arena."
+ },
+ {
+  "nombre": "Tengen Mizutsune",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune Vidente de almas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Soulseer_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Mizutsune que ha perdido la vista, pero se ha adaptado para usar sus burbujas como un sentido más. Dicen que en sus ojos cerrados arde el rencor de un odio inmortal. Quienes quedan atrapados en sus burbujas descubren el verdadero significado de su apodo. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Mizutsune común, aunque suele ser bastante más grande, con colores más pálidos, un pelaje plateado y aletas mayores y algo dañadas. Sus garras delanteras son mucho más largas y gruesas. Su rasgo más llamativo son las cicatrices que le cruzan la cara y lo han dejado ciego; cuando se enfurece, su ojo izquierdo se abre y desprende un vapor azul, como una llama, y sus aletas brillan en azul. Todos los ejemplares conocidos son machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Para compensar la ceguera, su tacto, sus aletas, sus fluidos y sus garras se han desarrollado de forma única: suelta burbujas que se extienden en espiral a su alrededor y le revelan la posición de quien las toca, y en cuanto eso ocurre se enfurece y ataca con rapidez. Enfurecido, lanza burbujas azules que estallan y causan plaga de fuego. Se cubre las garras o la cola de una sustancia roja que potencia sus golpes, y embiste girando como un taladro o cae en plancha desde el aire."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua",
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.355,64 cm",
+    "±2.792,77 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos lugares que el Mizutsune común, como los Picos Nublados, la Selva Jurásica, la Jungla y el Pináculo Sagrado.",
+   "iconos": [
+    "mountain",
+    "thicket",
+    "rain"
+   ]
+  },
+  "comportamiento": "Como el Mizutsune común, es de naturaleza tranquila mientras no se le provoca y pasa la mayor parte del tiempo durmiendo, envuelto en sus burbujas. Se dice que perdió la vista en una lucha territorial con un Zinogre, cuyos rayos lo cegaron para siempre. Su apodo, «Ojo Celestial», alude al vapor azul que brota de su ojo cuando se enfada."
+ },
+ {
+  "nombre": "Tetsucabra Berserker",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Berserk Tetsucabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Berserk_Tetsucabra_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un monstruo anfibio conocido por sus peculiares marcas, que recuerdan a una cara pintada. Estas bestias desentierran y lanzan rocas igual que los Tetsucabra comunes, pero las de esta variedad estallan al impactar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Tetsucabra, por lo tanto, comparte casi todas sus características. Su cuerpo es verde oscuro, con la cola gris, tonos ocres en el vientre y los colmillos marrones. Estos colores se deben al hollín y los gases de las explosiones de las rocas que tritura, que también le tiñen la cara de naranja al rojo vivo y le dan el aspecto de llevar un maquillaje de teatro kabuki. Sus colmillos son más resistentes que los de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca como el Tetsucabra común, pero es mucho más violento y destructivo. Desentierra rocas explosivas que tritura con sus fuertes mandíbulas para provocar explosiones de gran radio. Las rocas que lanza prenden y estallan al cabo de unos segundos, y los grandes pedruscos que levanta ruedan hasta explotar en vez de quedarse en su sitio. Está mejor adaptado que su pariente a las altas temperaturas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.227,8 cm",
+    "±1.556,9 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la Sima Hueca, el Hoyo Volcán y el Vergel Eterno, y prefiere los entornos cálidos y llenos de humo, donde abundan las rocas explosivas.",
+   "iconos": [
+    "cave",
+    "volcano",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es más territorial y peligroso que el Tetsucabra común y se le considera de naturaleza muy agresiva: usa las explosiones como arma contra cualquier intruso que se adentre en su territorio."
+ },
+ {
+  "nombre": "Tetsucabra Toro",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tetsucabra Colmillo de Taladro.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Drilltusk_Tetsucabra_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un Tetsucabra enorme con unos colmillos capaces de perforar la tierra e incluso el metal. Si no estuviera tan empeñado en reventar rocas sobre sus enemigos o aplastarlos con su peso, uno casi podría admirar su maestría al excavar. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Tetsucabra común, aunque de un tamaño excepcional y colores mucho más oscuros. Sus garras, espinas y cuernos están más desarrollados, y estos últimos son más largos y puntiagudos. Sus colmillos, mucho más largos que los de su pariente, son desiguales: el derecho siempre es mayor que el izquierdo. Tiene más marcas y escamas azules en la parte delantera, y las de sus patas forman una espiral hasta los hombros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus enormes colmillos le permiten excavar con maestría y arrancar del suelo rocas mucho más grandes que las del Tetsucabra común: unas alargadas, que al triturarlas lanzan metralla a gran distancia, y otras gigantescas, cuyo estallido aturde. También las blande a su alrededor al moverse. Su ataque más temible consiste en fijar a su objetivo, saltar y caer de plancha con todo su peso como un meteoro. En las zonas frías sus ataques causan plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.437,26 cm",
+    "±1.649,07 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado sobre todo en la Isla Desierta, pero también en la Fronda Arcaica, el Hoyo Volcán, la Isla Ingel, el Canal Helado y la Zona Polar.",
+   "iconos": [
+    "beach",
+    "travelRedondo",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Le encanta arrasar con todo: está obsesionado con aplastar a sus enemigos y destroza el terreno a su paso. Es un monstruo muy peligroso, por lo que el Gremio solo permite cazarlo a los cazadores de élite con una licencia especial."
+ },
+ {
+  "nombre": "Tigrex Guadaña",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tigrex garra sombría.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Grimclaw_Tigrex_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Su potencia física le permite arrollar cualquier cosa a su paso, y su poder en bruto supera a toda la fuerza tecnológica que el ser humano ha desarrollado durante siglos. Incluso los cazadores más veteranos tiemblan ante su nombre. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Tigrex común, aunque del tamaño de un Tigrex Ígneo. Sus garras delanteras son más grandes y, junto con la cabeza, las alas y la cola, están endurecidas y recorridas por venas y escamas de un azul brillante que laten visiblemente. Cuando se enfurece, esas venas pasan a latir en rojo y se hacen visibles también en su pecho."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Posee los ataques del Tigrex Pardo con algunos cambios y otros propios. Gracias a sus patas delanteras más desarrolladas, arranca y lanza rocas y bolas de nieve mayores que las del Tigrex común; si falla una carga, clava las garras para girar en seco y arrojarle una roca enorme a su objetivo. Puede soltar rugidos explosivos por sorpresa y, como golpe más temible, finge un rugido para descargar las garras contra el suelo y levantar una explosión de escombros."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.036,26 cm",
+    "±2.333,21 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Tigrex común, se adapta a casi cualquier entorno al que viaje en busca de presas, desde las Cimas Árticas y la Zona Polar hasta el Desierto, las Dunas o la Fronda Arcaica.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "desertRound",
+    "travelRedondo",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más hostil que el Tigrex común y destroza todo lo que se interpone en su camino. Por su peligrosidad, el Gremio solo permite cazarlo a cazadores expertos con un permiso especial."
+ },
+ {
+  "nombre": "Tigrex Ígneo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_TigrexFundido.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Molten_Tigrex_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante poco común de Tigrex cuya existencia se supuso tras descubrirse huellas y marcas de garras mucho mayores que las de un Tigrex normal. Como no hay testigos directos fiables que hayan sobrevivido, su existencia sigue siendo objeto de debate entre los cazadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Tigrex; conserva las características típicas de la especie. Se distingue por sus escamas de un rojo sangre intenso, salpicadas de púas y garras azul metálico, y por la parte superior de las membranas alares, de un gris apagado. Es algo más grande que el Tigrex común y que el Tigrex Pardo. Su metabolismo es tan alto que desprende continuamente piel muerta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "La piel muerta que suelta forma un polvo explosivo que estalla al prender: sus cargas, giros y mordiscos provocan explosiones y dejan en sus presas un polvo que acaba estallando. Sus garras lanzan chispas al correr, como pedernales. Tiene dos estados de furia: en el primero se le marcan en rojo las venas de la cabeza, las patas y la cola y gana velocidad; en el segundo se le enrojecen los ojos, lanza rugidos explosivos y esparce nubes de polvo explosivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.313,9 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en la cima de la Torre, quizá por el clima fresco y la abundancia de presas grandes en los alrededores.",
+   "iconos": [
+    "tower",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Se sabe muy poco de su comportamiento, pero es sin duda muy agresivo y feroz con quienes invaden su territorio. En la cima de la Torre no hay fuentes de alimento a su alcance, por lo que, cuando se cansa, permanece así hasta que vuelve a enfurecerse."
+ },
+ {
+  "nombre": "Uragaan Vítreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uragaan Barba de Cristal.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Crystalbeard_Uragaan_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un tesoro viviente de joyas preciosas, famoso en los relatos de los mineros, que dicen que trae buena fortuna a quien logra verlo. Muchos han intentado matarlo por su valor y han acabado aplastados por su resplandeciente furia. Para cazarlo se requiere una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Uragaan común, aunque algo más grande y de otro color: su cuerpo, rojo anaranjado, se confunde con los volcanes donde vive. En contraste con ese tono, le brotan minerales preciosos de un brillante azul violáceo en la mandíbula, el vientre y la cola, que le dan su aspecto de joyero viviente y su apodo de «Barba de Cristal»."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques del Uragaan común, como sus golpes de mentón y su gran habilidad para rodar, con algunos cambios. Lanza con la mandíbula trozos de roca a sus enemigos, como el Deviljho, y su mentón puede liberar una explosión al golpear. De vez en cuando suelta desde la cola piedras preciosas cristalinas que desprenden un gas somnífero antes de estallar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.548,55 cm",
+    "±2.920,21 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive únicamente en entornos volcánicos, en las mismas regiones que el Uragaan común, como el Volcán o el Hoyo Volcán, y se le ve sobre todo en la Isla Ingel.",
+   "iconos": [
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es un monstruo de verdad peligroso, y solo los cazadores experimentados que obtienen un permiso especial pueden enfrentarse a él. Su riqueza lo ha convertido en objetivo de muchos buscadores de tesoros, que suelen pagar su codicia con la vida. Ataca con furia a quien se acerca a él."
+ },
+ {
+  "nombre": "Zamtrios Tigre",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tigerstripe Zamtrios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Tigerstripe_Zamtrios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Al contrario que su contraparte común, esta subespecie rayada de Zamtrios vive sobre todo en climas desérticos y es capaz de aprovechar su habilidad para cambiar el tamaño de su cuerpo incluso en movimiento, lo que la convierte en un adversario aún más temible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Zamtrios, por lo tanto, comparte casi todas sus características. Su cuerpo es de color marrón anaranjado, con rayas rojizas que le dan su nombre, mientras que sus aletas son azuladas con motas amarillas y su vientre, celeste claro. A diferencia del Zamtrios común, no puede cubrirse con una armadura de hielo; a cambio, tiene más desarrollada la capacidad de cambiar su tamaño mediante un fluido especial."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se infla y se desinfla a voluntad casi al instante, sin necesidad de recibir daño antes: hinchado, rueda, rebota varias veces y salta de un solo impulso por toda la zona para aplastar a sus enemigos, y vuelve a su tamaño normal expulsando un potente chorro de agua. También escupe una sustancia paralizante. Sus cambios de forma constantes desconciertan a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.458,82 cm",
+    "±1.899,5 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las Dunas, cerca de zonas húmedas como los oasis y las cuevas, aunque se aleja de ellas a menudo en busca de presas.",
+   "iconos": [
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es un depredador que, pese a vivir en el desierto, depende de la humedad de los oasis y las cuevas. Sale de ellos para cazar presas como los Genprey, a las que somete con sus cambios de forma. Su forma de vida contrasta con la del Zamtrios común, que caza bajo el hielo de los mares fríos."
+ },
+ {
+  "nombre": "Zinogre Tormenta",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zinogre Señor del Trueno .png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Thunderlord_Zinogre_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Zinogre envuelto en un manto de relámpagos: el Rey de los Lobos del Trueno es una leyenda. «Con un aullido, el cielo desata mil rayos y diez mil truenos. No te acerques, no lo provoques, porque la ira del Zinogre Tormenta no conoce la piedad.» Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Zinogre común, aunque en estado normal ya parece un Zinogre totalmente cargado. Sus escamas son verdes en lugar de azules, sus patas rojizas y su pelaje, sus púas y sus garras, dorados. Su rasgo más característico son los cuernos: el derecho está torcido y mucho más desarrollado, mientras que el izquierdo está atrofiado. Siempre crepita con electricidad verde, que se vuelve dorada en su estado de ultracarga."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques del Zinogre común, muy mejorados y con mayor alcance, y suma otros propios. Vive permanentemente cargado y, al enfurecerse, llama a más bichos eléctricos para alcanzar un estado de ultracarga, que acaba liberando en un campo eléctrico que estalla. Encadena puñetazos cargados con ráfagas de rayos, lanza bichos eléctricos que explotan y electrifica el suelo, y embiste con su gran cuerno electrificado en dobles saltos que provocan potentes descargas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.488,43 cm",
+    "±1.918,07 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos entornos que el Zinogre común, como la Fronda Arcaica, los Picos Nublados o el Canal Helado, y se ha visto también en la Jungla y la Isla Desierta.",
+   "iconos": [
+    "travelRedondo",
+    "mountain",
+    "SnowMountainRedondo",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un monstruo verdaderamente peligroso, mucho más fuerte y agresivo que el Zinogre común, cuya leyenda aconseja no acercarse a él ni provocarlo. Por su poder y su furia, el Gremio solo permite cazarlo a cazadores expertos con una licencia especial."
+ },
+ {
+  "nombre": "Kirin Boreal",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Oroshi Kirin.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Oroshi_Kirin_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "No existen avistamientos fiables de estas huidizas criaturas. Los pocos informes que hay dicen que la temperatura cae en picado cada vez que aparecen y que toda la humedad del aire se congela de forma espontánea.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Kirin, por lo tanto, comparte casi todas sus características. A diferencia de su pariente blanco, su cuerpo es de un azul marino oscuro con rayas violetas, y su crin es negra con las puntas moradas. Sus ojos tienen un brillo rojo y su cuerno, rosado, es más grande que el del Kirin común y está recorrido por una cresta en espiral de la base a la punta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En lugar de los rayos de su pariente, domina el hielo: congela al instante la humedad del aire para hacer brotar púas y fragmentos de hielo a su alrededor, que hieren y provocan la plaga de hielo a quien los toca. Va envuelto en un aura de niebla helada. Cuando se enfurece, su piel se endurece aún más. Se desconoce el origen de sus habilidades."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±494,8 cm",
+    "±676,3 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en el Vergel Eterno y en la cima de la Torre, lugares donde su presencia hace caer la temperatura por debajo de cero.",
+   "iconos": [
+    "lakeRound",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es todavía más agresivo y territorial que el Kirin común y no duda en congelar a cualquier amenaza. Como su pariente, es una criatura casi mítica de la que apenas existen avistamientos, por lo que su ecología es prácticamente desconocida."
+ },
+ {
+  "nombre": "Zar Dalamadur",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shah Dalamadur.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Shah_Dalamadur-Head_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Una subespecie de Dalamadur que se reconoce por las espinas rojas de su lomo. Aunque se creía que solo existía en las leyendas, los numerosos avistamientos de los últimos años hacen temer que su aparición sea el presagio de un futuro terrible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A pesar de su reputación como subespecie, es en realidad un Dalamadur común que acaba de mudar la piel, quizá tras cientos de años. Igual de colosal que él, se distingue por sus relucientes escamas de color claro y por sus espinas, que han pasado del gris azulado al rojo intenso y al dorado. Hay quien dice que las espinas de su cabeza son más grandes de lo normal, pero su enorme tamaño impide confirmarlo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todas las capacidades del Dalamadur: su tamaño y fuerza descomunales, la lengua paralizante, el aliento abrasador, el gran rayo ígneo y la lluvia de meteoros. Tras la muda no puede regular su temperatura ni su metabolismo: cuando se enfría, su cuerpo se endurece y resiste casi cualquier ataque; cuando se calienta, se ablanda y desprende un calor que vuelve incandescente todo lo que toca. Las zonas con las espinas al rojo son las más blandas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±44.039,7 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha encontrado en el Risco Afilado del Monte Cielo, adonde vuelve tras mudar; se desconoce dónde y en qué circunstancias realiza la muda.",
+   "iconos": [
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es más agresivo y feroz que el Dalamadur común, con ataques más rápidos y potentes, probablemente porque, como muchos reptiles, se siente vulnerable e inquieto tras la muda. Los avistamientos confirmados son muy escasos, por lo que apenas se sabe nada de él. Según los cuentos, cuando una gran montaña renace el cielo y la tierra se tiñen de rojo, y su aparición es temida como símbolo de muerte y renacimiento."
+ }
+]

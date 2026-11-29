@@ -1,0 +1,1680 @@
+[
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.1",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathalos.png",
+  "nombre": "Rathalos",
+  "icono": "Monster Hunter/Monstruos/mhw-rathalos_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Terribles wyverns llamados \"Reyes de los Cielos\". Junto con los Rathians , conquistan amplios territorios alrededor de sus nidos. Los Rathalos descienden sobre los invasores desde el cielo, atacando con garras venenosas y aliento de fuego.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Sn grandes wyverns bípedos con una piel espinosa y acorazada que les cubre el cuerpo. Es principalmente de un rojo brillante, con marcas negras por toda la superficie. Poseen un saco de fuego que utilizan para producir proyectiles llameantes mortales desde la boca. Las garras de sus patas son altamente venenosas y su cola larga y gruesa presenta una pesada maza con púas en el extremo. "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Rathalos son expertos voladores, por lo que suelen cazar desde el cielo. Pueden infligir heridas venenosas con sus garras o quemar a sus presas con proyectiles llameantes. En tierra pueden perseguir a sus presas, infligir daño contundente con su cola y usar sus afilados dientes para morder a sus enemigos. Algunos Rathalos son capaces de mantenerse en el aire y lanzar bolas de fuego antes de aterrizar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.140,6 cm",
+    "±2.248,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.140,6 cm \n   ±2.248,6 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado Rathalos en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán . Como maestros del vuelo, viajan a lo largo y ancho del planeta en busca de presas.            ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Son monstruos muy territoriales. Ahuyentarán o intentarán matar a cualquier monstruo que pueda suponer una amenaza para su territorio. Durante la caza, los Rathalos acechan a sus presas desde el aire antes de lanzarse en picado para matarlas. Una vez que las han abatido, se las llevan para comerlas en privado",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     43.0,
+     255.08
+    ],
+    [
+     56.0,
+     255.08
+    ],
+    [
+     69.0,
+     255.08
+    ],
+    [
+     81.0,
+     255.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.2",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Apceros.png",
+  "nombre": "Apceros",
+  "icono": "Monster Hunter/Monstruos/mhw-apceros_icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros revestidos de placas robustas similares a armaduras. Son territoriales por naturaleza y tienen un temperamento agresivo. Acérquese con precaución para evitar una persecución feroz y persistente. Se encuentran a menudo en climas cálidos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son reptiles herbívoros que frecuentan zonas desérticas y volcánicas. Tienen una estructura corporal similar a la de los Aptonoth , sus primos evolutivos. Poseen muchas características de las tortugas, como la forma de la cabeza y un caparazón protector. Su cola tiene una estructura desarrollada similar a una maza en el extremo, cubierta de púas afiladas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Normalmente, los Apceros atacan con cabezazos y azotando a sus enemigos con sus colas puntiagudas. Son famosos por su táctica de acechar lentamente al cazador, rodeándolo con fuerza, impidiéndole moverse.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±988,42 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±988,42 cm \n\nDebilidades\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El duro caparazón y la gruesa piel de los apceros los protegen del calor. Normalmente, solo se encuentran en zonas cálidas como desiertos y volcanes.     ",
+   "iconos": [
+    "canyon",
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son monstruos territoriales y atacarán a cualquier intruso al verlos. No cejarán en la lucha hasta que el enemigo haya caído o ellos mismos estén muertos. Curiosamente, trabajan en pequeñas manadas para eliminar cualquier amenaza. Parecen no importarles si hay un monstruo grande en la zona.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.3",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Fatalis.png",
+  "nombre": "Fatalis",
+  "icono": "Monster Hunter/Monstruos/mhwi-fatalis_icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Su nombre es Fatalis\nel wyvern del destino\nSu nombre es Fatalis\nel wyvern de la destrucción\nPedid ayuda\nSalvad la vida\nY no olvidéis vuestras plegarias en la huida",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Fatalis posee la apariencia de un dragón europeo típico, con cuatro patas y dos grandes alas como las de un murciélago. Está cubierto de escamas negras con cierto lustre morado. Sobre su cabeza crecen dos grandes cuernos y una hilera de espinas recorre su lomo hasta la punta de la cola. Posee una cola larga y se desplaza tanto reptando como a dos patas. Sus ojos son amarillos y tiene una larga lengua roja.                "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A pesar de su complexión algo delgada, Fatalis exhibe una fuerza física y resistencia extremas, usando su cola en forma de látigo, sus poderosas mandíbulas y extremidades, abatir a sus atacantes. Fatalis posee extraordinarias habilidades de autorrecuperación. Su arma principal reside en su aliento llameante, que usa para producir una corriente de fuego o explosiones. El despertar de Fatalis también tiende a estar vinculado con una serie de desastres naturales inexplicables.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.137,17 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Fuego\n   Dragón\n\nEnvergadura\n   ±4.137,17 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El Fatalis habita en las ruinas del Castillo Skrad (anteriormente conocido como Castillo Schrade), la fortaleza de un antiguo reino que se dice destruyó en una noche.           ",
+   "iconos": [
+    "castle"
+   ]
+  },
+  "comportamiento": "Es una criatura rodeada de misterio, y considerada por muchos una leyenda. Es considerado por muchos como el monstruo más poderoso de todos. Es extremadamente hostil a todas las criaturas vivientes. Muestra inteligencia e incluso cierta forma de sadismo en algunos de sus encuentros con cazadores humanos, como su tendencia a derretir a los cazadores y sus equipos contra su piel para fortalecerse.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 44.5,
+    "y": 98.0,
+    "w": 98.0,
+    "h": 39.0,
+    "align": "1",
+    "pt": "11"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "11"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "11"
+   },
+   "seccion_titulo": [
+    {
+     "x": 44.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 44.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 143.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": "11"
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "11"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     62.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.4",
+  "titulo_png": "Monster Hunter/Frames/Titulo_LaoShanLung.png",
+  "nombre": "LaoShanLung",
+  "icono": "Monster Hunter/Monstruos/MHFU-Icono_Lao-Shan_Lung.webp",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un dragón gigante que rara vez es visto. En ocasiones vaga cerca de zonas pobladas, y el daño que ocasiona es comparable al de un desastre natural. Sus hábitos son un misterio, y no se sabe la razón de sus desplazamientos. El Gremio ha construido barricadas defensivas allá donde aparecen, pero sin mucho efecto.                     ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene un cuerpo corpulento de color rojo cobrizo con el vientre color crema. Presenta numerosas púas de color gris oscuro en el cuello, la espalda y la cola. Sus extremidades son comparativamente pequeñas, con manos y pies de color gris oscuro. Su cabeza presenta ocho cuernos grandes curvados hacia atrás y un cuerno más pequeño en la parte delantera, que apunta hacia arriba y se curva ligeramente hacia atrás. Su boca tiene dientes pequeños con varios dientes más grandes en el exterior.                                        "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Depende únicamente de su inmensa corpulencia y fuerza. Puede destrozar enormes fortalezas y arrasar aldeas y pueblos sin pensarlo dos veces. Su rugido y poderosas pisadas suponen un peligro por sí solos, puediendo así causar desprendimientos de rocas gigantes. Sus pisadas provocan una fuerte presión de viento que empujará a los cazadores que se encuentren demasiado cerca. A pesar de que no es agresivo, es un monstruo muy resistente.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±6.960 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Dragón\n\nEnvergadura\n   ±6.960 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Puede sobrevivir en muchos entornos, pero prefiere montañas y zonas volcánicas debido a la gran cantidad de minerales que allí hay.         ",
+   "iconos": [
+    "volcano",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es extremadamente dócil incluso al enfrentarse a múltiples enemigos. Parece no importarle mucho a los cazadores, ya que los ignora principalmente durante su camino. Aun así, se esforzará al máximo para destruir las fortaleza que se encuentren en su camino en lugar de simplemente huir.                ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 102.0,
+    "w": 89.0,
+    "h": 39.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "11"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "12"
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 135.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 143.0,
+     "w": 98.0,
+     "h": 31.0,
+     "align": "4",
+     "pt": "11"
+    },
+    {
+     "x": 41.5,
+     "y": 183.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "11"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     52.0,
+     249.08
+    ],
+    [
+     72.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.5",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kirin.png",
+  "nombre": "Kirin",
+  "icono": "Monster Hunter/Monstruos/mhw-kirin_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Dragones ancianos tan difíciles de encontrar que poco se conoce de su ecología, aunque todo el mundo sabe el gran valor de las partes del Kirin. Se dicen que son uno con el rayo, y que sus cuerpos se visten de electricidad pura al provocarlos.          ",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es parecido a un unicornio, tiene apariencia de caballo y un gran cuerno en espiral en la cabeza que resplandece levemente, también posee una melena. Su piel es escamosa, de color azul claro con rayas oscuras, y posee un denso pelaje que parece siempre erizado por la electricidad, especialmente en la cola, el pecho y la crin. Sus patas terminan en tres garras en forma de pezuña.                       "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un monstruo particularmente pequeño, y sus movimientos rápidos y ligeros recuerdan a los de un Kelbi. Sin embargo, es un monstruo muy agresivo y con un enorme poder. Su habilidad principal consiste en invocar rayos para atacar en combate, pudiendo lanzar una lluvia de rayos a su alrededor o en frente suyo. También puede dar coces con sus fuertes patas traseras o cargar con su cuerno.               "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±371,4 cm",
+    "±989,64 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Dragón anciano\n\nElemento\n   Trueno\n\nEnvergadura\n   ±371,4 cm\n   ±989,64 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Kirin.webp",
+  "habitat": {
+   "texto": "Es una criatura huidiza sin hábitat fijo, por lo que puede encontrarse en gran variedad de lugares, desde el ardiente volcán hasta las gélidas montañas nevadas.  ",
+   "iconos": [
+    "volcano",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Parece ser relativamente pacífico y pasivo, pero es bastante capaz de lanzar una poderosa descarga de ataques relámpago contra sus enemigos.              ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 30.96,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.6",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Altaroth.png",
+  "nombre": "Altaroth",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Altaroth.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Insectos que habitan extensamente en diversas zonas. Absorben fruta, hongos y miel, y luego los llevan de vuelta a su nido. De esta manera, pueden recolectar materiales de sus abdómenes hinchados, cuyo color está relacionado con lo que transportan.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parecen a hormigas gigantes, caracterizados por sus grandes mandíbulas, su tórax amarillo en forma de collar y sus potentes patas traseras de color verde. Sus abdómenes son de color gris, pero cuando se hinchan con comida cambian de color a verde, azul, naranja, blanco o marrón, dependiendo de lo que hayan consumido. Al morir, soltarán una gema brillante según lo que hayan absorbido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Puede expulsar un líquido verdoso-amarillento desde su abdomen, lo que reduce temporalmente la defensa de sus enemigo. Además, usará sus grandes mandíbulas para atacar.                  "
+   }
+  ],
+  "ficha": {
+   "clase": "Neopteron",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±139,1 cm"
+   ],
+   "debilidades": [
+    "Veneno"
+   ],
+   "_texto": "Clase Monstruo\n   Neopteron\n\nEnvergadura\n   ±139,1 cm \n\nDebilidades\n   Veneno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentran en una amplia gama de hábitats, desde bosques hasta regiones volcánicas, bosques, llanuras arenosas, desiertos y picos.             ",
+   "iconos": [
+    "canyon22",
+    "volcanic",
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Al igual que las hormigas, cviven en grandes colonias bajo el suelo al mando de una reina, aunque ésta nunca ha sido vista. Salen en pequeños grupos del nido para recoger recursos que se encuentren en las cercanías, absorbiéndolos con sus mandíbulas especiales y almacenándolos en sus flexibles abdómenes. Posee individuos con diferentes roles, como los obreros, los solados y la reina.                         ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 107.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 176.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 184.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     39.0,
+     251.08
+    ],
+    [
+     53.0,
+     251.08
+    ],
+    [
+     67.0,
+     251.08
+    ],
+    [
+     81.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.7",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bnahabra.png",
+  "nombre": "Bnahabra",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Bnahabra.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Insectos voladores omnipresentes que atacan a los invasores con un veneno paralizante y ponen huevos en la carroña junto con un líquido que acelera la descomposición. Es mejor matarlos con veneno para que sus partes queden listas para ser talladas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se parecen a los Vespoid, siendo parecidos a una avispa o un mosquito gigante. Se caracterizan por su su tórax acorazado de color rosa y con forma de bumerán, y sus abdómenes grises que terminan en un gran aguijón que puedencausar parálisis. Existen varias subespecies de bnahabra que varían según la región, cada una con alas de colores  distintivos. A menudo se los ve pegados a los muros, aparentemente sin vida, hasta que un cazador se acerca lo suficiente; entonces, huyen o atacan."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Suelen atacar aproximándose al cazador para aguijonearle, pudiendo causarle parálisis. La Bnahabra reina, de mayor tamaño que los individuos normales, puede lanzar un ácido desde su abdomen para bajar la resistencia de los enemigos. También, se dedica a poner huevos en la carroña empleando su fluido corrosivo para acelerar la descomposición.                          "
+   }
+  ],
+  "ficha": {
+   "clase": "Neopteron",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±78,84 cm"
+   ],
+   "debilidades": [
+    "Veneno",
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Neopteron\n\nEnvergadura\n   ±78,84 cm \n\nDebilidades\n   Veneno\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentran en una amplia gama de hábitats, desde bosques hasta regiones volcánicas, bosques, llanuras arenosas, desiertos y picos. Normalmente se encuentran en enjambres.            ",
+   "iconos": [
+    "canyon22",
+    "volcanic",
+    "lakeRound",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Suelen vivir en enjambres con una hembra a la cabeza, que es denominada reina. A menudo descansan sobre paredes, techos o troncos de los árboles, permaneciendo inmóviles hasta que se acerque alguna criatura.  Les atrae la luz, por lo que pueden usarse antorchas para atraerlos.   Pueden multiplicarse muy rápidamente convirtiéndose en una plaga que ataca al ganado, tengan cuidado!",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 130.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 35.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 182.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     39.0,
+     254.08
+    ],
+    [
+     53.0,
+     254.08
+    ],
+    [
+     67.0,
+     254.08
+    ],
+    [
+     81.0,
+     254.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.8",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Baggi.png",
+  "nombre": "Baggi",
+  "icono": "Monster Hunter/Monstruos/MHST2-Baggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyvern pájaros muy inteligentes y carnívoros que cazan en grupo. Sus escamas azules y su penetrante mirada son características. Secretan un fluido tranquilizante que neutraliza hasta a humanos durante varios segundos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Similares a los Jaggi, son pequeños monstruos con aspecto de dinosaurio de pelaje azulado con marcas amarillentas y pequeños penachos de pelo. También poseen pequeñas crestas craneales y ojos rasgados amarillos.  Se pueden encontrar manchas de pelaje negro en la nuca, sobre los hombros y, especialmente, en la cola."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tienen la capacidad de adormecer a otras criaturas mediante un fluido tranquilizante que solo dura unos segundos, pero no son capaces de dormir a criaturas grandes en solitario. Tienen los mismos ataques que sus primos Jaggi, pero atacan con mayor rapidez. Pasan menos tiempo silbando y se lanzan contra los cazadores sin previo aviso.  Pasarán advirtiendo menos tiempo y atacarán a los cazadores sin previo aviso. "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±389,4 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±389,4 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El único hábitat conocido de los Baggi es la Tundra. No obstante, se han dado avistamientos en islas desérticas.",
+   "iconos": [
+    "rain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Forman grandes grupos liderados por un macho alfa, que es el Gran Baggi. Debido al duro clima en el que viven, obedecer al líder es algo esencial para sobrevivir, por lo que muestran una mayor obediencia. Tienen distintos roles en el grupo: algunos patrullan el territorio o protegen el nido, mientras que otros acompañan al líder. Aparte, también son bastante más cautos y astutos que los Jaggi",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 49.5,
+    "y": 108.0,
+    "w": 85.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 19.88,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     245.08
+    ],
+    [
+     67.0,
+     245.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.9",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Delex.png",
+  "nombre": "Delex",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Delex.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos carnívoros del desierto que se desplazan en grupos de cuatro o cinco. Los delex suelen seguir a grandes depredadores con la esperanza de alimentarse de sus restos, e incluso se sabe que se suben a esquifes de caza. Son extremadamente sensibles al sonido.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a un pez con una gran aleta dorsal de color azulado, similar a un pez vela. Su cabeza recuerda a la de un gavial, con un hocico alargado lleno de dientes cónicos y ojos saltones, los cuales brillan rojos.                   "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tienen la capacidad de \"nadar\" por la arena e incluso expulsar pequeñas ráfagas de arena por la boca contra sus atacantes. Debido a su agilidad, son difíciles de alcanzar con armas más lentas.  Estas criaturas también son carroñeras conocidas y limpian el entorno de cualquier cadáver.                        "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern nadador",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±203,74 cm",
+    "±405.8 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n Wyvern nadador\n\nElemento\n   Agua\n\nEnvergadura\n   ±203,74 cm \n   ±405.8 cm\n\nDebilidades\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se sabe que habitan en las llanuras arenosas , dunas y desiertos grandes.",
+   "iconos": [
+    "canyon2",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son ligeramente agresivos y atacarán si el cazador se aproxima o si hay un monstruos en el área, sin embargo huirán si un miembro del grupo muere.  Cazan en pequeños grupos de seis o siete individuos y probablemente se alimentan de animales pequeños. También se alimentan de los restos de monstruos más grandes que habitan en el desierto.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 108.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 19.88,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 168.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 145.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     242.08
+    ],
+    [
+     67.0,
+     242.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.10",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Epítome.png",
+  "nombre": "Epítome",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Epioth.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros sumisos que viven en el agua y subsisten a base de pastos acuáticos y musgo. Epioth sale a la superficie con frecuencia para tomar el sol. Extremadamente tímidos, entran en pánico cuando se presentan peligros y nadan al azar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una criatura parecida a un pez. Tiene cuatro aletas, con una pequeña protuberancia en las puntas y púas en el extremo. Tiene dos aletas medianas en la mitad de la espalda. Su cola tiene forma de pez y dos pequeñas púas justo encima y debajo de cada aleta. Los Epioth tienen el vientre y el cuello blancos, mientras que la mitad superior del cuerpo es verde. Presentan detalles naranjas en las aletas, las aletas y los costados.                               "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al ser criaturas muy tímidas, generalmente huyen al ser atacadas. Sin embargo, ocasionalmente contraatacan con golpes y coletazos. Sin embargo, estos no son fuertes y son fáciles de abatir. Nadan bajo el agua y ocasionalmente salen a la superficie. Solo se detienen ocasionalmente, lo que permite a los cazadores atacar."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.008,6 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego",
+    "Hielo"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nElemento\n   Agua\n\nEnvergadura\n   ±1.008,6 cm \n\nDebilidades\n   Trueno\n   Fuego\n   Hielo"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nadan en pequeños grupos tanto en el océano cerca de islas, como en las áreas submarinas de bosques inundados.",
+   "iconos": [
+    "lakeRound",
+    "rain",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Son monstruos territoriales y atacarán a cualquier intruso al verlos. No cejarán en la lucha hasta que el enemigo haya caído o ellos mismos estén muertos. Curiosamente, trabajan en pequeñas manadas para eliminar cualquier amenaza. Parecen no importarles si hay un monstruo grande en la zona.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 20.29,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 130.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 138.0,
+     "w": 98.0,
+     "h": 34.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.11",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pez.png",
+  "nombre": "Pez",
+  "icono": "Monster Hunter/Monstruos/MH3U-Fish_Icon.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Esta categoría incluye peces carnívoros (tiburones, bagres), peces migratorios (atunes, arowanas) y peces natatorios (mólidos, perciformes). Los peces suelen huir al ser atacados, por lo que los cazadores prefieren usar arpones para obtener sus materiales.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Existe una variedad de especies de peces, que generalmente se clasifican como migratorios, natatorios o carnívoros. Es probable que los peces sean la fuente de alimento favorita de muchas otras criaturas acuáticas o semiacuáticas.\nEspecies comunes:                        "
+   },
+   {
+    "titulo": "Tipos",
+    "texto": " - Atún\n - Mollido (Pez Luna)"
+   }
+  ],
+  "ficha": {
+   "clase": "Pez",
+   "clase_icono": "dead-fish",
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [],
+   "debilidades": [],
+   "_texto": "Clase Monstruo\n   Pez\n\nElemento\n   Agua\n"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se pueden encontrar en cualquier zona acuática.",
+   "iconos": [
+    "wave"
+   ]
+  },
+  "comportamiento": "Si reciben suficiente daño, se alejan nadando. Sin embargo, si reciben suficiente daño y se les clava un arpón de pesca, pueden ser cortados.   ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 20.29,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 130.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 174.08,
+     "w": 98.0,
+     "h": 7.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 137.0,
+     "w": 98.0,
+     "h": 23.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 42.5,
+     "y": 160.08,
+     "w": 34.5,
+     "h": 14.06,
+     "align": "0",
+     "pt": null
+    },
+    {
+     "x": 80.5,
+     "y": 160.08,
+     "w": 34.5,
+     "h": 14.06,
+     "align": "0",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 181.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "0",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 181.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "0",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     61.0,
+     237.08
+    ]
+   ]
+  },
+  "_otros": [
+   [
+    "texto_otro",
+    " - Tiburón\n  - Medusa"
+   ]
+  ]
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.12",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Giggi.png",
+  "nombre": "Giggi",
+  "icono": "Monster Hunter/Monstruos/MH3U-Icono_Giggi.webp",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Larvas de Wyvern.Sobreviven en cualquier entorno oscuro. Son sensibles a la luz y el calor, por lo que evitarán las antorchas. También absorben la sangre de otros animales y la convierten en toxinas. Se aconseja a las víctimas de Giggi que se las quiten rodando vigorosamente por el suelo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Parecidos a sanguijuelas, se originan en grandes glóbulos orgánicos llamados \"Sacos Giggi\" en cuevas oscuras, son relativamente anodinos. Tienen cuerpos grises con marcas moradas, brazos pequeños y rechonchos, y bocas redondas con dientes pequeños pero afilados que usan para drenar los fluidos corporales de sus víctimas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son capaces de producir su propio veneno, sin embargo es muy débil por lo que absorben y drenan la sangre de otros seres, incluidos los cazadores, para nutrirse, crecer y crear su veneno. carecen de extremidades, por lo que se desplazan reptando. Sus fauces están llenadas de dientes con los que se aferran a sus víctimas para chuparles la sangre, además, su boca es muy flexible y puede expandirse alcanzado gran tamaño."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±98,6 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nEnvergadura\n   ±98,6 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pueden encontrarse en cualquier lugar donde haya sombra y humedad. Debido a que se pegan a otros monstruospueden encontrarse en cualquier lugar.",
+   "iconos": [
+    "eyes",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "No son muy agresivos, aunque sí bastante glotones. En cuanto ven una presa potencial, la persiguen e intentan aferrarse a ella.  Ya que son ciegos, se guían por el calor, pero son sensibles a la luz. Algunos Giggi tienen un defecto genético y se convierten en Gigginox Siniestros.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 48.0,
+    "y": 106.0,
+    "w": 88.0,
+    "h": 26.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 27.88,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     251.08
+    ],
+    [
+     67.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.13",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jaggi.png",
+  "nombre": "Jaggi",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Jaggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns, aves carnívoras y muy sociables, viven en grandes manadas. Los machos jóvenes de Jaggi cazan en grupo cuando atacan animales más grandes y se sabe que roban huevos de wyvern. Las investigaciones sugieren que actúan bajo las órdenes de un solo macho alfa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "En esta etapa de su vida, los Jaggi son mayormente rosados, con garras delanteras, raya dorsal y volantes en la cabeza de color púrpura, y vientres inferiores de color crema. Sus colas tienen púas a lo largo del apéndice y lucen volantes de gran tamaño, que brotan de detrás de sus mandíbulas, posiblemente para parecer más grandes ante otros  monstruos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se alejan del nido con más frecuencia que las Jaggias y se dedican a vigilar las zonas cercanas al nido. Aunque en grupo o acompañados del líder pueden asaltar a presas más grandes que ellos, en solitario prefieren presas más pequeñas como peces o insectos. Atacan principalmente mordiendo o dando coletazos. A la hora de comer, los Gran Jaggi siempre comen primero, los Jaggia comen en segundo lugar y los Jaggi siempre comen los últimos.                     "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±365 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±365 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en manadas lideradas por un macho alfa en zonas templadas y desiertos.",
+   "iconos": [
+    "canyon1",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Viven en manadas lideradas por un macho alfa. Son bastante agresivos y atacan implacablemente a las amenazas, incluso solos. Sin embargo, suelen ceder ante una amenaza mayor y más peligrosa, ya sea abandonando el lugar o esperando a que se marche. Cada miembro de la manada Jaggi desempeña un papel específico.",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 44.5,
+    "y": 107.0,
+    "w": 95.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 19.88,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 167.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 175.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     245.08
+    ],
+    [
+     67.0,
+     245.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen3.sla p.14",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jaggia.png",
+  "nombre": "Jaggia",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Jaggia_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyvern pájaros muy inteligentes y carnívoros que cazan en grupo. Sus escamas azules y su penetrante mirada son características. Secretan un fluido tranquilizante que neutraliza hasta a humanos durante varios segundos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Similares a los Jaggi, son pequeños monstruos con aspecto de dinosaurio de pelaje azulado con marcas amarillentas y pequeños penachos de pelo. También poseen pequeñas crestas craneales y ojos rasgados amarillos.  Se pueden encontrar manchas de pelaje negro en la nuca, sobre los hombros y, especialmente, en la cola."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tienen la capacidad de adormecer a otras criaturas mediante un fluido tranquilizante que solo dura unos segundos, pero no son capaces de dormir a criaturas grandes en solitario. Tienen los mismos ataques que sus primos Jaggi, pero atacan con mayor rapidez. Pasan menos tiempo silbando y se lanzan contra los cazadores sin previo aviso.  Pasarán advirtiendo menos tiempo y atacarán a los cazadores sin previo aviso. "
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±389,4 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern ave\n\nEnvergadura\n   ±389,4 cm \n\nDebilidades\n   Fuego"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "el único hábitat conocido de los Baggi es la Tundra. No obstante, se han dado avistamientos en islas desérticas.",
+   "iconos": [
+    "rain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Forman grandes grupos liderados por un macho alfa, que es el Gran Baggi. Debido al duro clima en el que viven, obedecer al líder es algo esencial para sobrevivir, por lo que muestran una mayor obediencia. Tienen distintos roles en el grupo: algunos patrullan el territorio o protegen el nido, mientras que otros acompañan al líder. Aparte, también son bastante más cautos y astutos que los Jaggi",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 49.5,
+    "y": 108.0,
+    "w": 85.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 19.88,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 134.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 169.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 142.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 177.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     53.0,
+     245.08
+    ],
+    [
+     67.0,
+     245.08
+    ]
+   ]
+  },
+  "_otros": []
+ }
+]

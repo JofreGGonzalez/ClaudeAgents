@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Yian Garuga Cíclope",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Yian garuga Ojo Muerto.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Deadeye_Yian_Garuga_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "El Yian Garuga Cíclope es un curtido veterano de incontables duelos a muerte. Su único ojo arde con el fervor de mil victorias. Un famoso cazador dijo una vez: «¡Es el único colega con mejor rango de cazador que yo!». Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Yian Garuga común, aunque, a diferencia de la mayoría de los mutantes, es claramente más pequeño que él; sus púas, en cambio, son mayores. Como indica su nombre, le falta un ojo, y el que le queda brilla y deja una estela roja, como la de un Nargacuga enfurecido. Tiene una oreja recortada, de borde anaranjado, sus garras y su cola tienen un tono rojizo por el veneno, y las membranas de sus alas y la punta de la cola están cubiertas de un musgo verde."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lanza bolas de fuego más grandes que las del Yian Garuga común y produce un veneno mucho más letal, capaz de causar un envenenamiento mortal. Ataca con más frecuencia con las patas, y su golpe más temible consiste en perseguir a su objetivo, embestirlo con las patas y rematarlo con un coletazo venenoso. Cuando se enfurece, su rugido es tan potente que llega a herir, como el del Tigrex."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.150,74 cm",
+    "±1.482,91 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos lugares que el Yian Garuga común, sobre todo en el Bosque Rocoso, y también en zonas más apartadas, como la Zona Sagrada o la Torre.",
+   "iconos": [
+    "lakeRound",
+    "travelRedondo",
+    "volcano",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un veterano marcado por innumerables combates a muerte, de los que conserva la cicatriz de su ojo perdido y su oreja mutilada. Es un monstruo muy agresivo y letal, por lo que el Gremio solo permite cazarlo a los cazadores más habilidosos, provistos de una licencia especial."
+ }
+]

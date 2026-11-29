@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Leshen Antiguo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Leshen Ancestral.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Ancient_Leshen_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un viejo Leshen que llegó a través de un portal para hacerse con el control del Bosque Primigenio. En ocasiones se le venera como a una deidad local.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un Leshen de edad avanzada y se parece mucho a su contraparte más joven: un cuerpo humanoide de raíces y madera, cabeza de cráneo animal y largos brazos con garras. Es más grande, y su cabeza es un cráneo más grueso, de alce en lugar de ciervo, con una cornamenta mucho mayor. De su torso brota una densa vegetación verdosa con ramas en todas direcciones, partes de su cuerpo están cubiertas de musgo y setas, como un árbol viejo, y su cintura y su brazo derecho están adornados con huesos y cráneos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su dominio sobre las criaturas que convoca ha mejorado con los años: invoca más Jagras y Buitresaurios a la vez para que luchen por él. Además, lanza sobre sus enemigos una maldición que hace que los monstruos cercanos los ataquen, o los inmoviliza con raíces para que sus siervos acaben con ellos impunemente. Ataca con raíces y se teletransporta con más soltura que el Leshen, y marca a un enemigo para que los Jagras invocados lo ataquen solo a él."
+   }
+  ],
+  "ficha": {
+   "clase": "Relicto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±633,81 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó a través de un portal y se adueñó del Bosque Primigenio, en cuyas profundidades reina como un espíritu del bosque.",
+   "iconos": [
+    "eyes",
+    "thicket"
+   ]
+  },
+  "comportamiento": "La vejez lo ha vuelto aún más malicioso y rencoroso con los enemigos del bosque. En su mundo de origen se le venera como a un dios del bosque para aplacar su ira; aunque en general le importa poco que le rindan culto, en algunos casos ha concedido favores a quienes respetan los bosques."
+ }
+]

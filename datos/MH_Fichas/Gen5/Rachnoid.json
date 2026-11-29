@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Rachnoid",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rachnoid.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Rachnoid_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Forma infantil de la Rakna-Kadaki. En esta etapa se aferran al abdomen de su madre y se alimentan de los restos de presas que ella regurgita. Desde que nacen escupen redes tan fuertes como las de su madre, con las que atrapan presas y se mueven velozmente a sus órdenes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son temnoceranos pequeños que parecen un cruce entre araña saltadora y garrapata. Llevan el cuerpo envuelto en una bola de seda blanca y amarillenta, parecida al saco de huevos de la Rakna-Kadaki adulta. Tienen ocho patas: dos sujetan esa capa de seda, cuatro les sirven para caminar y las delanteras, rojas, para atacar. Sus grandes ojos azules les dan un aspecto infantil."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son lentos, pero escupen a distancia una tela resistente que inmoviliza a sus presas y atacan con sus patas delanteras y con chorros de fuego que lanzan por la boca, capaces de causar quemaduras. Su madre los usa como arma y como herramienta: los lanza para atacar o como anclajes de seda para desplazarse con rapidez."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como los adultos de su especie, viven en lugares cálidos, como las Grutas de Lava y los Llanos Arenosos.",
+   "iconos": [
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son agresivos pese a su tamaño. Pasan la primera etapa de su vida agarrados al abdomen de la Rakna-Kadaki, que los alimenta y los dirige en combate. Cuando no están junto a su madre, recorren el territorio en pequeños grupos de dos o tres."
+ }
+]

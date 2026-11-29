@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Gran Izuchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Izuchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Great_Izuchi_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "El Izuchi alfa de la manada, reconocible por su tamaño, su pelaje blanco erizado y su cola en forma de guadaña. Escoge a dos miembros de la horda para que lo acompañen en sus patrullas y, cuando avista una presa o presiente peligro, da órdenes al resto y coordina sus movimientos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern ave bípedo con forma de raptor, cubierto de un pelaje corto anaranjado con mechones blancos en la cabeza, los hombros, el lomo y la cola. Bajo el pelo tiene escamas color crema que se vuelven índigo en brazos y patas, y placas grises protegen su vientre y su lomo. Su hocico es largo, con colmillos de cobra y lengua bífida, y sus ojos naranjas. Su cola termina en una hoja ósea tan afilada que corta varias cañas de bambú de un tajo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cola es su arma principal: asesta con ella tajos verticales y circulares y la usa también para trepar o colgarse de árboles y paredes. Es muy ágil, capaz de dar saltos mortales y girar sobre sí mismo, y escupe piedrecillas a gran distancia. Muy inteligente para un wyvern ave, coordina ataques combinados con sus dos escoltas, simultáneos o en cadena."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±946,08 cm",
+    "±1.343,87 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Lidera manadas de Izuchi en el Templo Olvidado y en las Islas Heladas, y también aparece en la Fortaleza.",
+   "iconos": [
+    "mountain",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Siempre viaja en grupo de al menos tres: lidera una horda de Izuchi y elige a sus dos individuos más hábiles para patrullar el territorio y cazar a su lado. Es cooperativo e inteligente; en cuanto localiza una presa, dirige a sus compañeros para lanzarse sobre ella con un torbellino de ataques."
+ }
+]

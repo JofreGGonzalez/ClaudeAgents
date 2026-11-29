@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Tobi-Kadachi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tobi-Kadachi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Tobi-Kadachi_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Wyvern de colmillos que vuela entre las copas de los árboles. Al rozarse con el suelo y los troncos acumula electricidad estática en su pelaje hasta alcanzar un estado cargado, en el que su pelo brilla y sus ataques con la cabeza y la cola se vuelven especialmente peligrosos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern de colmillos cuadrúpedo, esbelto como una ardilla, cubierto de escamas gris azuladas. Su cabeza recuerda a la de una culebra, con ojos rojos y pequeños cuernos. Tiene garras en forma de garfio, un manto de pelo blanco en el lomo que se eriza al cargarse y una cola tupida con hileras de púas que forman un abanico. Entre sus patas se extiende una membrana para planear, como la de una ardilla voladora. Su silueta recuerda a la del Zinogre."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Trepa por los troncos con sus garras y planea largas distancias entre los árboles gracias a sus membranas. La fricción de su pelo contra la corteza y el suelo genera electricidad estática que libera en descargas, mordiscos y coletazos de gran potencia, causando la plaga de trueno. Es muy ágil y ataca desde ángulos inesperados; algunos ejemplares lanzan sus pelos electrificados o se sobrecargan aferrados a una pared."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.157,46 cm",
+    "±1.573,63 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita las zonas arboladas del Bosque Primigenio y, en Kamura, el Templo Olvidado y el Bosque Inundado: lugares con árboles altos entre los que trepar y planear.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es un depredador ágil y astuto que acaba con sus presas mediante movimientos rápidos y certeros, desplazándose de árbol en árbol. Se enfrenta al Anjanath en disputas territoriales: intenta apartarlo con una descarga eléctrica, pero el wyvern bruto lo atrapa con sus fauces y ambos salen malparados."
+ }
+]

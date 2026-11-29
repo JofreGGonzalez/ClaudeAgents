@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Tobi-Kadachi Vípero",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tobi-Kadachi Vípero.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Viper_Tobi-Kadachi_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Tobi-Kadachi cuya cola segrega una toxina y cuyos colmillos paralizan a sus presas. Además, es capaz de planear sin necesidad de trepar antes a los árboles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Tobi-Kadachi, por lo tanto, comparte casi todas sus características: cara de culebra, cuerpo esbelto de ardilla, manto de pelo en el lomo y una cola tupida armada con púas. Se diferencia de él por su coloración, en tonos marrones, bronce y naranja tostado, con el vientre que pasa del amarillo al azul pálido, por sus ojos amarillo dorado en lugar de rojos y por las púas adicionales que le crecen en la cola. El contraste entre sus escamas oscuras y su pelaje naranja intenso sirve de aviso de su toxicidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No usa el trueno, pero cuenta con un temible arsenal de estados: genera un veneno nocivo, más potente que el de otros monstruos, que inyecta con los colmillos o con las púas de la cola, que dispara como proyectiles para envenenar a varios enemigos a la vez, como hace el Nargacuga con las suyas. Sus colmillos también paralizan, una combinación letal de veneno e inmovilización. Conserva las membranas para planear alrededor de sus rivales."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita principalmente el Arroyo de Escarcha, la región helada del Nuevo Mundo, y también aparece en las Tierras Destino.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es un depredador ágil que combina veneno y parálisis para someter a sus presas. Pese a su arsenal, sale malparado frente a monstruos más fuertes como el Anjanath Fulgúreo, que se impone sobre él."
+ }
+]

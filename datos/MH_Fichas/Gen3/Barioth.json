@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Barioth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Barioth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Barioth_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Wyverns que reinan en la tundra helada. Usan sus enormes colmillos y sus pinchos para moverse libremente por el hielo, lo que hace muy difícil seguirles el ritmo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador cuadrúpedo cuyas alas se han convertido en parte en patas, con una cabeza corta que recuerda a la de un tigre dientes de sable y dos enormes colmillos curvos de color ámbar. Un caparazón blanco le protege el lomo y el resto del cuerpo está cubierto de pelaje blanco. Sus patas delanteras son más largas y fuertes que las traseras y, junto con las alas, están armadas con pinchos y garras para aferrarse al hielo. Su cola, con púas, se divide en dos en la punta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus pinchos y colmillos actúan como crampones y le permiten correr y deslizarse a gran velocidad sobre el hielo. Salta de un lado a otro para despistar antes de embestir o abalanzarse sobre su víctima, golpea de lado y barre el suelo con la cola, que puede provocar la plaga de hielo. Escupe una bola helada que genera un tornado capaz de convertir a quien atrapa en un muñeco de nieve, y puede planear desde el aire en picado. Enfurecido, sus ojos brillan en rojo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.888,47 cm",
+    "±2.580,91 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en regiones heladas como la Tundra, las Cimas Árticas o el Canal Helado, donde abundan los grandes herbívoros de los que se alimenta.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es uno de los mayores depredadores de la Tundra, muy agresivo y territorial, y ataca a cualquiera que entre en sus dominios. Acecha desde los precipicios de hielo y cae en picado sobre las presas desprevenidas, o las persigue a gran velocidad. Se alimenta de Popo y Anteka. Durante el día entorna los ojos para protegerse del reflejo del sol en la nieve, y en la oscuridad le brillan en azul."
+ }
+]

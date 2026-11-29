@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Deviljho",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Deviljho.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Deviljho_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Los temidos Deviljho nómadas no tienen un territorio propio. Sus músculos se hinchan si se les provoca, revelando viejas heridas. Necesitan alimentarse sin cesar debido a su elevada temperatura corporal, y pueden cazar hasta extinguir especies.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme wyvern bruto bípedo de color verde bosque y cuerpo musculoso y macizo, con poderosas patas traseras y unas patas delanteras diminutas que casi no usa. Su gruesa piel está sembrada de púas cortas y dentadas, más altas en el lomo y la cola. Tiene un hocico estrecho y una gran mandíbula inferior con varias filas de dientes que crecen hacia fuera, hasta la barbilla. Al enfurecerse, los músculos de la espalda se hinchan, enrojecen y dejan ver viejas cicatrices."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su musculatura le da una fuerza y una resistencia sin igual. Sus mandíbulas trituran huesos y pueden levantar y lanzar rocas o incluso presas; usa la cabeza como un ariete y sus patas traseras le permiten correr deprisa y saltar sobre sus víctimas. También embiste, da coletazos y pisotones que hacen temblar el suelo. Enfurecido, expulsa por la boca un chorro de energía de elemento dragón, y su saliva ácida debilita la defensa de lo que muerde."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.803 cm",
+    "±4.097,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nómada, puede aparecer en casi cualquier entorno, de la Tundra al Volcán o la Isla Desierta, e incluso en el Nuevo Mundo. Su voracidad trastorna los ecosistemas por los que pasa.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "volcano",
+    "beach",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es un superdepredador errante que recorre enormes distancias en busca de presas y se apodera del territorio de cualquier monstruo que se cruce en su camino. Su metabolismo extremo lo obliga a comer sin descanso: intenta matar y devorar todo lo que ve, se come a sus presas vivas para no perder tiempo e incluso practica el canibalismo. Su apetito puede provocar la extinción local de especies enteras."
+ }
+]

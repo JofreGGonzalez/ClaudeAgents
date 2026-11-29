@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Ceadeus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Ceadeus_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Dragones ancianos legendarios llamados «Gigantes brillantes de las profundidades» o «Grandes dragones marinos». Su existencia se ha confirmado hace poco. Los terremotos en Moga los causó un Ceadeus golpeando los cuernos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme monstruo marino que recuerda a una ballena gigante, con un cuerpo alargado blanco con tonos azules, dos grandes aletas y una cola enorme. Su cabeza se parece a la de un Dunkleosteus y luce dos cuernos colosales, uno más desarrollado que el otro, que crecen sin cesar hasta cubrirle los ojos y dejarlo ciego. Bajo la garganta tiene una densa barba blanca, y su vientre y su boca llevan órganos luminosos que pasan del azul al rojo al enfurecerse."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su tamaño y su fuerza le permiten derribar muros de roca y provocar desprendimientos e incluso terremotos al embestir con los cuernos las paredes de las cavernas. Aspira y expulsa grandes cantidades de agua en forma de potente chorro, y ataca con aletazos, coletazos, mordiscos, enrosques y cargas giratorias. En MH3 algunas de sus embestidas provocaban la plaga de dragón."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Agua",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±5.837,2 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las profundidades del océano; el único lugar donde se ha encontrado es la Ruina Submarina, una red de cañones y ruinas sumergidas bajo la isla de Moga. No puede salir a tierra.",
+   "iconos": [
+    "wave",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es extremadamente raro: solo se conocía por las leyendas y no se había visto en siglos. Por su tamaño no teme a ningún depredador y suele ser pacífico; no molesta a los humanos salvo que se sienta amenazado. A menudo frota o golpea sus cuernos contra las paredes o el lecho marino, probablemente por el dolor que le causan al crecer sobre los ojos, lo que provoca los terremotos que sacudieron Moga."
+ }
+]

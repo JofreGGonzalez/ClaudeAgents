@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Odogaron",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Odogaron.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Odogaron_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Terrorífico monstruo que recorre el Valle Putrefacto en busca de carroña. Su naturaleza agresiva convierte a cualquiera, sea monstruo o persona, en una cena en potencia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern de colmillos cuadrúpedo con cuerpo de lobo sin pelo, que también recuerda a un gorgonópsido prehistórico. Su piel roja y tensa, con protuberancias óseas, da la impresión de que tiene los músculos y los huesos al aire. Tiene una cabeza grande con fauces llenas de colmillos y pequeños ojos azules sin pupilas ni párpados. Su rasgo más distintivo es la doble fila de garras de sus patas, una de ellas retráctil. La cola, ancha y huesuda, está cubierta de escamas blancas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pese a su tamaño, es extraordinariamente rápido y ágil: se lanza sobre su presa con saltos enormes, encadena zarpazos veloces y muerde con unas mandíbulas poderosas. Sus garras aserradas abren heridas profundas que provocan hemorragias, y su cola sirve de maza. Tras comer carne, las venas de su lomo brillan en rojo, expulsa vaho por la boca y su velocidad y fuerza aumentan durante un tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.735,94 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es uno de los depredadores dominantes del Valle Putrefacto, donde tiene su nido, y sube a menudo a los Altiplanos Coralinos en busca de presas.",
+   "iconos": [
+    "forest",
+    "cave",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y lo ve todo como un posible alimento: ataca a cualquier ser vivo sin dudar y sin preocuparse por su propia seguridad. Busca carroña y presas vivas, como Legiana, y las arrastra hasta su nido para devorarlas. Vence al Radobaan, al Gran Girros, al Tzitzi-Ya-Ku y al Paolumu, pero pierde ante el Vaal Hazak y el Deviljho."
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Comaqchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Comaqchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Comaqchi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Neopterones de los Acantilados del Témpano que apenas se mueven y pasan casi todo el tiempo colgados de los muros en enormes colonias. Sus patas delanteras están adaptadas para golpear, y su cola con aguijón inyecta un somnífero que facilita la caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son insectos carnívoros gigantes parecidos a los Bulaqchi, pero con un exoesqueleto rosado, liso, lustroso y cubierto de pequeños pelos. En lugar de un pico afilado tienen un hocico corto. Sus patas delanteras son gruesas y redondeadas, como las de un camarón mantis, y su abdomen termina en un aguijón azulado parecido al de un escorpión."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Dan puñetazos con sus patas delanteras y clavan el aguijón para inyectar una toxina sedante que provoca sueño. Atacando en grupo son capaces de dormir incluso a monstruos grandes. Como los Bulaqchi, son muy sensibles al ruido y quedan aturdidos con una cápsula chillona o una noctiluca."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en las cuevas de los Acantilados del Témpano, adheridos a paredes y otras superficies verticales.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Viven en colonias numerosas y pasan la mayor parte del tiempo inmóviles en las paredes, aunque suelen salir a cazar en pequeños grupos. Asaltan a sus presas en conjunto, las adormecen con el aguijón y así pueden alimentarse sin resistencia."
+ }
+]

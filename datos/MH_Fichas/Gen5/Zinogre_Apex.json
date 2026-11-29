@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Zinogre Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ZinogreApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Zinogre_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Zinogre tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Cada golpe de sus patas delanteras despide chispas feroces, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Zinogre común, pero con una coloración muy distinta: pelaje amarillo, ojos rojos y escamas de un azul verdoso oscuro, grises en algunas zonas. En el vientre presenta pequeñas marcas rojas brillantes, y al cargarse aparecen otras más grandes, de color naranja, en las patas delanteras. Como todos los Apex, es más grande que su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Además de los ataques del Zinogre, da volteretas hacia delante, también electrificadas, seguidas de zarpazos eléctricos, y lanza un gancho ascendente que libera tres ondas eléctricas en abanico. Crea orbes eléctricos sobre los que hace caer rayos en hilera y, al final, en forma de aspa a su alrededor mientras aúlla. Muchos de sus movimientos recuerdan a los del Zinogre Tormenta. Controla a los insectos trueno y está siempre sobrecargado."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo",
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, habita el Templo Olvidado y el Bosque Inundado; también se le ha visto en las Fuentes Infernales, la Jungla y el Bastión, y en la Fortaleza durante el Frenesí.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "thicket",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca todo lo que ve. Es el más fuerte de los Apex y lo bastante valiente como para enfrentarse al Amatsu; disputa el territorio con otros Apex y con dragones ancianos, y mantiene una rivalidad con el Mizutsune Apex. Como los demás, vive dominado por el terror hacia el Ibushi de Viento y lidera las hordas del Frenesí."
+ }
+]

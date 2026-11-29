@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Balahara",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Balahara.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Balahara_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Leviatanes moradores del desierto con caparazones formados con la fulgorita que crean los rayos. Con su esqueleto flexible y su cuerpo serpenteante crean trampas de arenas movedizas para las presas incautas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán flexible y serpentino, de silueta parecida a la del Agnaktor o el Lagiacrus. Sus escamas pardas, reforzadas con fulgorita, crecen hacia delante en espiral a lo largo del cuerpo y le dan forma de taladro, sobre todo en la cola. Tiene cuatro patas cortas con garras. Carece de ojos visibles; sus fauces se dividen en tres partes con tres lenguas y dientes como sierras, y dentro brillan varios pares de órganos azules parecidos a ojos. A los lados del cuello tiene branquias."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada por la arena girando su cuerpo como una barrena, ataca desde abajo y crea trampas de arenas movedizas que atrapan a cazadores y monstruos. En la superficie muerde, embiste y clava la cola como un taladro. Escupe chorros y bolas de una mucosa negra que provoca plaga de agua. Sus órganos bucales apenas captan luz y su mucosa tiene bacterias luminosas que le ayudan a ver en la oscuridad, pero se guía sobre todo por su fino oído."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.702,22 cm",
+    "±2.371,64 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las dunas de los Llanos Barlovento y en el gran desierto con el que conectan, así como en sus cavernas subterráneas. Solo se le encuentra en zonas arenosas.",
+   "iconos": [
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es un depredador intermedio de los Llanos, superado por el Doshaguma y el Rey Dau. Aunque suele verse solo, forma grandes grupos en el desierto y llama a otros para acosar a presas grandes como el Doshaguma. Sus presas caen en sus trampas de arena, donde las atrapa con el cuerpo y las engulle. Descansa medio enterrado, vigilando con la cabeza, y ataca a quien invade su territorio."
+ }
+]

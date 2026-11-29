@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Rathian Maldita",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathian Reina del Terror.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Dreadqueen_Rathian_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Toda rosa tiene sus espinas. Las de la Rathian Maldita son púas cargadas de un veneno mortal, capaces de levantar una sofocante nube púrpura allí donde se posa. Florece orgullosa y solitaria en mitad de su propia desolación. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntica a la Rathian común, aunque suele ser más grande y tiene las garras y las púas de la cola mayores. Su cuerpo es de un tono más oscuro y sus escamas tienen un matiz lila o violeta, como si el veneno le impregnara todo el cuerpo. Las marcas de sus alas y sus ojos son anaranjados, y de su cola rezuma veneno cada vez que ataca con ella."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques de la Rathian común, incluidos los de la Rathian Dorado, y añade otros. Todos los golpes de su cola son venenosos y pueden causar un veneno nocivo o mortal; al golpear deja clavadas en el suelo púas que liberan gas tóxico, y su coletazo libera una gran nube venenosa, con la que convierte el terreno en una trampa. Combina mordiscos de fuego con coletazos y, enfurecida, se eleva para caer en picado sobre su objetivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.973,45 cm",
+    "±2.261,25 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, vive en una gran variedad de entornos: desde el Bosque Rocoso, la Fronda Arcaica y la Jungla hasta el Desierto, las Dunas y los Picos Nublados.",
+   "iconos": [
+    "lakeRound",
+    "rain",
+    "desertRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más letal y territorial que la Rathian común y se muestra ultraagresiva: ataca sin piedad a los cazadores que invaden su territorio y lo deja sembrado de veneno. Por su peligro, el Gremio solo permite cazarla a los cazadores más expertos, provistos de un permiso especial. Forma pareja con el Rathalos Maldito."
+ }
+]

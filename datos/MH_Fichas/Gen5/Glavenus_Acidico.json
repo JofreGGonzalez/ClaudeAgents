@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Glavenus Acídico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus Acídico.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Acidic_Glavenus_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Glavenus que habita el Valle Putrefacto. Sobre su cola se ha cristalizado un fluido corrosivo que salpica ácido con cada mandoble.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Glavenus, por lo tanto, comparte casi todas sus características. Se diferencia de él por su cuerpo de tonos esmeralda y azul, con púas y cuernos gris oscuro, y por sus ojos rojo oscuro. Su cola suele estar cubierta de cristales amarillos de ácido; al rasparlos, aparece debajo una hoja azul apagado con forma de katana, más ligera que la cola en forma de espadón del Glavenus común."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Alterna entre dos estados: con la cola cubierta de cristales ácidos, más pesada, lucha como el Glavenus común y sus golpes dejan charcos corrosivos que reducen la defensa; tras afilarla y desprender los cristales, su cola ligera le permite tajos y estocadas mucho más precisos, además de amplios barridos. El ácido, muy rico en azufre, corroe al contacto; para afilar la cola, se la limpia con los colmillos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita el Valle Putrefacto, donde acumula ácido en su cola para defenderse y cazar; también aparece en las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Defiende con agresividad su territorio y se enfrenta en disputas con el Tigrex, el Tigrex Pardo, el Odogaron, el Odogaron Ébano y el Diablos. Recupera fuerzas alimentándose de Raphinos."
+ }
+]

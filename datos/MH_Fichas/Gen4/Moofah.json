@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Moofah",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Moofah.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Moofah_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Pequeños herbívoros fáciles de divisar en la Isla Desierta. Su suave pelaje, de gran calidad, se usa desde tiempos inmemoriales para confeccionar ropa y herramientas ceremoniales. Son dóciles y sirven como ganado en muchas regiones.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerdan a una oveja o a una alpaca, con una lana densa y larga que les cubre el cuerpo y les tapa los ojos. Las partes sin lana tienen un pelaje marrón oscuro. Los ejemplares salvajes tienen la lana más oscura y rizada y pequeños cuernos, más largos en los machos que en las hembras, mientras que los domésticos tienen una lana más clara y lisa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen ningún talento ofensivo destacable. Su valor reside en la lana, suave y de gran calidad, que puede esquilarse con armas de corte sin necesidad de matar al animal; al hacerlo, a veces se desprende algún material valioso. Los ejemplares domésticos producen además bolas de lana que se recogen al acariciarlos."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±251,91 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "En estado salvaje viven en la Isla Desierta. Como ganado se crían en muchas regiones, como la aldea de Bherna, por cuyos pastos deambulan.",
+   "iconos": [
+    "beach",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Son animales de temperamento dócil y amistoso, criados como ganado de pastoreo en muchas regiones. Las crías son pequeñas y pueden tenerse como mascotas. En estado salvaje, si se sienten en peligro, huyen o incluso atacan."
+ }
+]

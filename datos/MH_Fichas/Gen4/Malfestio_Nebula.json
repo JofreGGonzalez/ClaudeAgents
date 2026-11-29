@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Malfestio Nébula",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malfestio Nébula.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Nightcloak_Malfestio_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Este enorme wyvern ave de alas color crepúsculo usa unas escamas especiales para refractar la luz y ocultarse de sus presas; de ahí su apodo de «Bruma Oculta». Quien lo ve, sea monstruo o humano, no tiene ninguna posibilidad de sobrevivir. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Malfestio común, aunque de mayor tamaño y con un plumaje de color más intenso. Tiene escamas doradas en el pecho y en los bordes de las alas, que también cubren sus afiladas garras, y escamas plateadas que reflejan la luz. La parte inferior de sus alas, de membrana roja brillante, y su cola son rojas, y las plumas de la cola, de un morado oscuro, forman una garra de cuatro puntas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa las escamas plateadas de sus alas para refractar la luz y volverse invisible, como el Camaleones o el Nargacuga Lunar; una vez oculto, ataca a su presa con sus garras desde su punto ciego. Esparce nubes de escamas confusoras aún mayores que las de su pariente y conserva su rayo somnífero. Además, puede robar objetos a los cazadores con las garras de las alas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Comparte los bosques del Malfestio común, como la Fronda Arcaica, la Isla Desierta o la Selva Jurásica, y también se ha visto en el Pico de las Ruinas y la Zona Sagrada.",
+   "iconos": [
+    "eyes",
+    "travelRedondo",
+    "beach",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Su invisibilidad le permite acercarse a sus presas sin ser visto, lo que lo hace más agresivo que el Malfestio común. Su naturaleza escurridiza y malévola le ha valido su apodo, y por su comportamiento diabólico el Gremio exige una licencia especial para cazarlo."
+ }
+]

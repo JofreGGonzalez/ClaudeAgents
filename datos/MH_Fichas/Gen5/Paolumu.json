@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Paolumu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Paolumu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Paolumu_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Los Paolumu se dan auténticos festines de huevos en los Altiplanos Coralinos. Hinchan los sacos de aire de su cuerpo para flotar y dirigen su vuelo exhalando en una u otra dirección, y atacan con su durísima cola.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern volador con aspecto de murciélago, parecido al murciélago blanco de Honduras: está cubierto de pelaje blanco, tiene la cara rosada, grandes orejas redondeadas como las de un ratón e incisivos de roedor. Sus alas terminan en puntas redondeadas. Unas escamas marrones gruesas le cubren el lomo, el vientre, las patas y la cola, larga, plana y sin pelo, como la de un castor. En el cuello tiene un saco que puede llenar de aire como una pelota."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Inspira con enorme potencia para llenar el saco del cuello y flotar como un globo, y se desplaza con rapidez expulsando el aire. Desde lo alto dispara ráfagas de aire comprimido y pequeños tornados que desequilibran a sus presas, las atrae aspirando con fuerza y las golpea con su dura cola. Esa misma capacidad de aspiración le sirve para sorber los huevos de los corales. Si se le daña el cuello, se desinfla y cae."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.006,16 cm",
+    "±1.429,20 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita los Altiplanos Coralinos, donde aprovecha las corrientes de aire para flotar entre los corales terrestres de los que se alimenta.",
+   "iconos": [
+    "coral"
+   ]
+  },
+  "comportamiento": "Es bastante tranquilo y no ataca a los cazadores a menos que le provoquen; ante una amenaza se hincha para parecer más grande y se vuelve agresivo. Se alimenta de los huevos que liberan los corales para reproducirse. En la cadena alimentaria de los Altiplanos está por debajo del Legiana, el Odogaron y el Deviljho, que lo derriban en sus disputas."
+ }
+]

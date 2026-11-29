@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Arzuros Ámbar",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Azuros Yelmo Rojo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Redhelm_Arzuros_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Un rufián conocido por su melena roja y salvaje. Feroz y cruel como ninguno: si se le ve merodeando cerca de asentamientos humanos, hay que dar la alarma, porque pocos pueden cazarlo y es más fácil acabar siendo su almuerzo. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Arzuros común, aunque está entre los ejemplares más grandes de su especie. Sus brazos, sus patas, sus ojos y el pelaje de la parte superior del cuerpo son de un rojo sangre, mientras que el resto es azul, con el caparazón y el pelaje inferior de un azul verdoso. Sobre la cabeza tiene una marcada cresta de pelo, como una cresta mohicana."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aprovecha su mayor tamaño y su fuerza en combate. Puede «cargar» sus zarpazos para descargarlos con enorme potencia, encadenarlos con un agarre y saltar muy alto para caer con gran fuerza sobre su oponente. Con sus garras y brazos, más grandes y potentes, desgarra el suelo y lanza escombros por el aire; en zonas de agua llega a lanzar bancos enteros de peces."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±781,22 cm",
+    "±904,57 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los mismos entornos que el Arzuros común, como la Isla Desierta, los Picos Nublados o la Jungla, pero es mucho menos frecuente; en muy raras ocasiones se le ha visto en la Torre.",
+   "iconos": [
+    "beach",
+    "mountain",
+    "rain",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un individuo que ha sobrevivido a numerosos enfrentamientos y se ha vuelto muy agresivo y cruel. A diferencia de su pariente, puede acercarse a los asentamientos humanos y suponer una grave amenaza para ellos. El Gremio lo trata con especial cautela y solo da permiso para cazarlo a cazadores expertos."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Mizutsune",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Mizutsune_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Un leviatán evolucionado de forma única, con un cuerpo flexible y estilizado. El Mizutsune segrega un peculiar fluido que cubre a sus enemigos de burbujas inmovilizadoras. Una vez que la víctima queda incapacitada, se acerca a ella danzando.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Como otros leviatanes, tiene un cuerpo largo y esbelto de postura cuadrúpeda, pero es uno de los pocos con pelaje: un pelo morado le cubre el pecho, el vientre, las patas y la cola. Sus escamas, claras y rosadas, recuerdan a las de un pez. Su cabeza, de zorro y con bigotes, está adornada por aletas rosas con motas amarillas que también le recorren el lomo y la cola. Sus patas curvadas le dan agilidad en tierra. Las hembras tienen aletas más cortas y colores apagados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Segrega por todo el cuerpo una espuma jabonosa que, unida a su pelaje, le permite deslizarse por el terreno con elegancia y gran velocidad. Con ella crea burbujas que atrapan a sus enemigos y les impiden mantener el equilibrio; algunas, en cambio, curan o refuerzan a quien las toca. Ataca con coletazos, mordiscos y golpes de cuerpo, y dispara por la boca potentes chorros de agua a presión, como el Plesioth."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.385,05 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas con abundantes cursos de agua, como los Picos Nublados o la Selva Jurásica, aunque su cuerpo está mejor adaptado a la vida en tierra que el de otros leviatanes y patrulla a menudo lejos del agua.",
+   "iconos": [
+    "mountain",
+    "thicket",
+    "lake"
+   ]
+  },
+  "comportamiento": "No es muy agresivo con los cazadores: pasa el día descansando en la orilla y prefiere salir en las noches de luna llena. Solo ataca si se le provoca, salvo en la época de celo, cuando los machos se vuelven violentos con cualquiera que se cruce en su camino. Se alimenta de peces, pero también abate presas en tierra, como los Gargwa, entorpeciéndolas con su espuma. Solo se conocen ejemplares machos."
+ }
+]

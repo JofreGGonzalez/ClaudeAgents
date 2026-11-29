@@ -1,0 +1,35 @@
+[
+ {
+  "nombre": "Gelidron",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gelidron.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gelidron_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Anfibios muy comunes en la Cuenca Oleosa. Su baba subcutánea los protege de quemaduras, y con sus enormes lenguas carnosas emboscan a sus presas. Por desgracia para ellos, su carne es sabrosísima, lo que los pone en el punto de mira de todo carnívoro... y de los habitantes de Azuz.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son anfibios pequeños, no más altos que una persona, muy parecidos a una salamandra gigante. Tienen el cuerpo rechoncho, las patas cortas, la cabeza grande y negra con ojos diminutos y una cola gruesa. Su piel morada y azul, con motas amarillentas, recuerda a una mancha de aceite sobre el agua. Una espesa capa de mucosa translúcida los cubre por completo y se oscurece cuando se sumergen en el petróleo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su baba subcutánea los aísla del calor y les permite bucear en petróleo y alquitrán sin quemarse. Atrapan a sus presas a gran velocidad con una lengua rosada y pegajosa, y gracias a las almohadillas vellosas y las garras afiladas de sus dedos escalan paredes verticales. Carecen de defensas eficaces: ante una amenaza abren la boca para intimidar y, si no funciona, huyen a las pozas más profundas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en grupos numerosos en las pozas de petróleo y alquitrán de la Cuenca Oleosa, una región seca y calurosa con muy poca vegetación.",
+   "iconos": [
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son lentos, dóciles y sobre todo nocturnos. Se alimentan de crustáceos que viven en el petróleo, como los centollos fangosos, que tragan enteros. Al no haber apenas plantas ni grandes herbívoros, son la base de la cadena alimentaria de la Cuenca: el Kranodath los caza en masa y los habitantes de Azuz los asan enteros. Se cree que solo su alta tasa de reproducción los salva de la extinción."
+ }
+]

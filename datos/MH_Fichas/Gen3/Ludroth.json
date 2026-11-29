@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Ludroth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ludroth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Ludroth_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Monstruos acuáticos femeninos. Las Ludroth forman un «harén» en torno a los machos más grandes, reuniéndose en territorios que utilizan para reproducirse. Son muy agresivas con los extraños, por lo que se recomienda mucha cautela al entrar en su territorio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son leviatanes de tamaño medio parecidos a lagartos, con un cuerpo largo y sinuoso de color verde amarillento que les permite moverse con rapidez bajo el agua. Tienen garras cortas pero eficaces en las patas delanteras, patas traseras en forma de aleta y una cola fuerte, rematada por segmentos óseos reforzados y una gran aleta. Las franjas amarillentas del cuello son un material esponjoso, como el que cubre al Ludroth Real."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Producen glóbulos de mucosidad que escupen a sus enemigos y que provocan la plaga de agua, una sustancia que entorpece la recuperación del aguante. En tierra son algo torpes y atacan embistiendo, mordiendo y abalanzándose gracias a su cuerpo serpentino; en el agua son mucho más peligrosas, ágiles y veloces, y atrapan a las presas incautas que caen en ella. Temen al fuego de las antorchas."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±746,6 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Ocupan lugares con abundante alimento que combinan costa y agua, como el Bosque Inundado y la Isla Desierta, y anidan en cuevas submarinas apartadas.",
+   "iconos": [
+    "beach",
+    "wave",
+    "lake"
+   ]
+  },
+  "comportamiento": "Casi todas son hembras y forman harenes alrededor de un macho alfa, el Ludroth Real, al que siguen y protegen; si este muere, esperan a que aparezca otro. Son territoriales y patrullan en pequeños grupos las zonas próximas al agua, atacando a cualquier intruso. Cuando se sienten amenazadas emiten una especie de ladrido. Anidan en gran número en cuevas submarinas alejadas."
+ }
+]

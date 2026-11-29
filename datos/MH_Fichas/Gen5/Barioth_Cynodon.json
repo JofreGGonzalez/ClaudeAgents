@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Barioth Cynodon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Barioth Cynodon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Frostfang_Barioth_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una variedad de Barioth capaz de lanzar un gélido ataque de aliento que ralentiza a sus presas. Ten cuidado: el ataque te puede congelar a ti también.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Barioth común, pero con rasgos de individuo veterano: un cuerpo más robusto y un pelaje más denso, que le cubre también la cara, la cabeza y el cuello. Sus colmillos, su rasgo más característico, ya no son ambarinos: están oscurecidos y completamente cubiertos de hielo en la parte delantera. Sus púas, garras y caparazón tienen un tono blanco azulado porque están recubiertos de escarcha."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lanza un aliento bajo cero, muy parecido al del Velkhana, que congela el suelo y levanta barreras de hielo para limitar los movimientos de sus rivales; quien los toca queda cubierto de hielo y entorpecido, momento que aprovecha para abalanzarse sobre él con un salto devastador. También escupe proyectiles de hielo explosivos. Conserva la potencia física del Barioth, aunque salta menos y recurre más a su aliento."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha avistado únicamente en el Arroyo de Escarcha, entre ventiscas oscuras y campos helados.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un individuo que ha vivido muchos años en las zonas heladas del Nuevo Mundo, lo que le ha dado su pelaje denso y su poderoso aliento, y es más feroz que el Barioth común. Solo se conoce en estado templado. Aprovecha cualquier momento en que su presa queda atrapada por la escarcha para lanzarse sobre ella; enfurecido, puede repetir ese salto dos veces seguidas."
+ }
+]

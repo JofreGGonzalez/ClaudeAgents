@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Somnacanth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Somnacanth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Somnacanth_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Formidable monstruo acuático que emerge en las noches de luna, por lo que a menudo se le confunde con una sirena. Pese a su aspecto, es extremadamente agresivo y no tolera intrusos. Un órgano de su cuello expulsa un polvo somnífero que tumba a sus presas antes de que puedan resistirse.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán de cuerpo largo y serpentino con rasgos de pez y de sirena, inspirado en el ningyo del folclore japonés. Tiene una cara corta de aspecto inquietantemente humano, con grandes cuernos morados sobre los ojos y aletas moradas a los lados y en lo alto de la cabeza que recuerdan al hábito de una monja. Sus escamas son amarillas y blancas por debajo, sus patas delanteras tienen largas garras curvas y su vientre es una placa dura en forma de tambor. Varias zonas de su cuerpo son bioluminiscentes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce en la garganta y las branquias un polvo somnífero que lanza en un aliento en abanico o en una gran nube, o esparce mientras nada de espaldas rodeando a su presa; cuando esta cae dormida, salta sobre ella. Dispara espinas somníferas desde su cresta y se yergue sobre la cola para mantener la cabeza fuera de alcance. Como una nutria, rompe conchas sobre su vientre, con efectos explosivos, cegadores o curativos."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.390,52 cm",
+    "±1.899,97 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en masas de agua como las del Bosque Inundado y las Islas Heladas, y rara vez se aventura en tierra; también aparece en las Grutas de Lava.",
+   "iconos": [
+    "rain",
+    "lake",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es muy territorial y agresivo con cualquier intruso. Suele nadar de espaldas, como una nutria, y emerge de noche a la luz de la luna. Marca su territorio con un canto extraño que recuerda al llanto de una mujer."
+ }
+]

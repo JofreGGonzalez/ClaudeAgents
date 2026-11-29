@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Cría de Nerscylla",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Cria de Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nerscylla_Hatchling_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "La forma larval de un temnoceran que vive en los Acantilados del Témpano. En esta fase no pueden usar la membrana ni causar estados alterados como los Nerscylla adultos, pero estos pequeñines hacen piña, acorralan a la presa y después atacan a la vez.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son Nerscylla recién eclosionados y se parecen a los adultos en miniatura. Al ser jóvenes, aún no tienen las pieles de Gypceros con las que se cubren los adultos ni las espinas de veneno cristalizado: su exoesqueleto es simplemente blanco con marcas marrones. Son el primer monstruo pequeño sin nombre propio."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Carecen todavía del veneno, del aguijón somnífero y de la seda de los adultos, así que se limitan a morder. Son frágiles por separado, pero se reúnen por docenas para rodear a la presa y abalanzarse sobre ella todas a la vez. Su gran número las hace molestas incluso para un cazador."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se han encontrado en los Acantilados del Témpano, sobre todo en el nido del Nerscylla, aunque los adultos viven en muchas otras regiones.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Viven en colonias numerosas que se instalan en nidos, agujeros y en los cuerpos de las presas. Reaccionan en grupo cuando se las provoca y cazan en masa. Su primera aparición fue en la película de Monster Hunter, donde se las mostraba como parásitos que eclosionaban de huéspedes vivos."
+ }
+]

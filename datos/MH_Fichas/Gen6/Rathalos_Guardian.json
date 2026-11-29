@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Rathalos Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosGuardian.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral con la energía de un Rathalos. No se reproduce ni necesita alimento, y subsiste con leche de wyvern. Como el Rathalos original, es un volador nato y ataca con más violencia con sus garras desde el aire.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Rathalos, por lo que conserva su silueta de wyvern volador. Se diferencia por sus escamas de un rojo pálido, las marcas blancas de las alas, las venas azules luminosas que le recorren la cabeza, el cuerpo, las alas y las patas, y los ojos completamente negros, comunes a todos los Guardianes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A diferencia del Rathalos común, centra sus ataques en las garras, que golpean con una energía de Guardián muy explosiva, y en levantar fuertes vientos con las alas para desequilibrar a sus objetivos. También lanza llamaradas y bolas de fuego, y conserva el veneno de sus garras. Sus zarpazos crean cristales de wylact que estallan con el fuego. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.533,79 cm",
+    "±2.130,27 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Fue creado con los demás Guardianes por la antigua civilización de Wyveria hace miles de años y ha despertado en los últimos años. Por su naturaleza artificial no forma parte real del ecosistema, aunque el Xu Wu intenta cazarlo. Compite por el territorio con el Anjanath Fulgúreo Guardián y con el Quematrice."
+ }
+]

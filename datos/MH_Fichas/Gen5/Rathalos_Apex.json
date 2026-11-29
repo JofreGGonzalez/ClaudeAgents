@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Rathalos Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Rathalos tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Su hálito despide llamas ardientes que consumen el mismo aire, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Rathalos común y recuerda al Rathalos Maldito, aunque conserva más rasgos del Rathalos normal en el tono de su piel. Como los demás Apex, tiene los ojos rojos y el cuerpo cubierto de cicatrices rojas. Su rasgo más llamativo es el pecho y la garganta, que brillan con un naranja incandescente cuando escupe fuego o ruge, señal de la enorme llama que arde en lo hondo de su garganta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca como un Rathalos común, abalanzándose desde el aire y escupiendo fuego, pero sus zarpazos lanzan por los aires a sus víctimas para rematarlas con una bola de fuego. Sus bolas de fuego son mucho más grandes y lentas, y al impactar se cargan un instante antes de estallar en un amplio radio, como las del Rathalos Maldito. En vuelo lanza un poderoso aliento de fuego dirigido y, enfurecido, se eleva y cubre la zona de bolas de fuego que estallan segundos después. Su rugido enfurece a los monstruos cercanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.818,4 cm",
+    "±2.305,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha visto en el Templo Olvidado, las Grutas de Lava y las Fuentes Infernales, y encabeza las hordas del Frenesí en la Fortaleza; también aparece en el Bastión.",
+   "iconos": [
+    "mountain",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extraordinariamente violento y agresivo y ataca nada más ver a un intruso. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y a incontables luchas; vive en un estado constante de rabia y terror hacia él y, huyendo, lidera las hordas del Frenesí que asaltan Kamura."
+ }
+]

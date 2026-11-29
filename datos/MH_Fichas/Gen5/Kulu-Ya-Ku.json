@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Kulu-Ya-Ku",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kulu-Ya-Ku.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Kulu-Ya-Ku_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Un extraño wyvern ave que ha desarrollado extremidades capaces de sujetar objetos. Se le ha visto robar huevos de los nidos; si se le ataca mientras lleva uno, lo suelta del susto y huye. Cuando se enfada, desentierra rocas para protegerse o lanzarlas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene el cuerpo de un wyvern ave raptorial, como el Velocidrome, y parece un cruce entre un oviraptor y un velocirraptor, con la garra en forma de hoz en cada pie. Su cabeza recuerda a la de un dodo, con una cresta de plumas, y está cubierto de escamas de color arena, con plumas rojizas en la cabeza y en sus fuertes patas delanteras. Su lengua tiene cuatro pequeñas púas que impiden que se derrame la yema al comer huevos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus patas delanteras, muy desarrolladas, le permiten agarrar y transportar objetos, desde huevos hasta rocas o jarrones antiguos. En combate desentierra un pedrusco y lo usa como escudo para bloquear ataques, embiste con él, lo descarga en un salto que aturde o lo arroja contra su enemigo. También ataca con el pico y las garras. Algunos ejemplares usan trozos de mineral o pedernales que estallan al impactar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±802,10 cm",
+    "±1.126,55 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas templadas y áridas: el Bosque Primigenio y el Yermo de Agujas en el Nuevo Mundo, y el Templo Olvidado, los Llanos Arenosos o el Bosque Inundado en Kamura.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "A diferencia de otros wyverns ave raptoriales, es solitario, dócil y tranquilo con los cazadores, aunque se defiende si le atacan. Es astuto: se cuela en los nidos de grandes wyverns, en especial de la Rathian, para robarles los huevos y llevárselos a su guarida, donde los come con tranquilidad."
+ }
+]

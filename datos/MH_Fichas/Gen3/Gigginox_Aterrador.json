@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gigginox Aterrador",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Baleful Gigginox.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Baleful_Gigginox_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Gigginox que utiliza electricidad para aturdir a la presa. Dicen que es una mutación, por eso su aspecto es raro. Se pueden debilitar sus poderes eléctricos si se destruyen los órganos capacitadores del cuerpo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Gigginox, por lo tanto, comparte casi todas sus características. Se diferencia por su color dorado u ocre en la parte superior y violeta oscuro, casi negro, por debajo, y por sus órganos sensibles al calor, que brillan en verde en lugar de morado. En lugar de veneno, su cuerpo genera electricidad, que acumula en unos órganos capacitadores repartidos por su piel."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa el elemento trueno y la parálisis en lugar del veneno: envuelve su cuerpo en un aura eléctrica, como el Khezu, lanza proyectiles eléctricos paralizantes y deposita sacos eléctricos que estallan. Puede saltar hacia delante para atrapar a su víctima entre las mandíbulas. Al enfurecerse, su piel dorada se vuelve de un rojo sangre que recuerda al Khezu Rojo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±982,6 cm",
+    "±1.266,7 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Gigginox común, vive sobre todo en las gélidas cuevas de la Tundra; los avistamientos son poco frecuentes.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Se cree que es una mutación poco común surgida en algunos Giggi, y por eso sería incapaz de reproducirse. Paraliza a sus presas con descargas eléctricas antes de devorarlas. Es muy agresivo y territorial: no tolera a depredadores menores como el Gran Baggi y sus Baggi cerca de su guarida, y los mata sin contemplaciones."
+ }
+]

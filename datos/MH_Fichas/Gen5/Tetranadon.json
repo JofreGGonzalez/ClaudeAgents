@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Tetranadon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tetranadon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Tetranadon_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un anfibio fácilmente reconocible por su cuerpo gigantesco y rechoncho. Su voracidad no tiene límites: se traga entero todo lo que se mueve, grava incluida. Tras comer, su estómago se hincha y se vuelve más lento, pero también más pesado, y sus ataques se hacen mucho más destructivos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un anfibio parecido a una gran rana, inspirado en el kappa del folclore japonés. Tiene un caparazón de tortuga en el lomo, un pico sin dientes como el de un ornitorrinco, patas palmeadas, ojos naranjas de pupila horizontal y, sobre la cabeza, un disco craneal como el plato de los kappa, que se endurece y se vuelve de un azul más vivo con la edad. Algas y musgo le cubren la cabeza, las patas, el caparazón y la cola. Su vientre puede hincharse hasta doblar su tamaño."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Traga grandes cantidades de grava y cieno, que se acumulan en su estómago y, según se cree, le ayudan a digerir. Deshinchado camina a cuatro patas y es más rápido; hinchado se yergue sobre las patas traseras y lucha como un luchador de sumo, con manotazos, palmadas y pisotones que hacen temblar la tierra, e incluso salta y levanta pedruscos. También escupe bolas de agua. Si recibe suficiente daño en la barriga, lo vomita todo."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±849,19 cm",
+    "±1.206,23 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en zonas con cursos de agua, como el Templo Olvidado, las Islas Heladas y el Bosque Inundado, y se ha visto también en las Grutas de Lava y la Jungla.",
+   "iconos": [
+    "lake",
+    "rain",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es glotón y engulle cuanto se mueve; si devora algo que no puede digerir, lo regurgita. Se enfrenta a menudo con bestias con colmillos como el Arzuros, el Lagombi o el Volvidon e intenta tragárselos, sin éxito. A su vez debe cuidarse de depredadores peligrosos como el Anjanath, el Goss Harag o el Bazelgeuse Magma."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Xeno'jiiva",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Xenojiiva.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Xenojiiva_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Una nueva especie descubierta en las profundidades del Lecho de los Ancianos. Ni su relación con los demás dragones ancianos ni su ecología están claras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gigantesco dragón anciano cuadrúpedo de aspecto sobrenatural. Partes de su cuerpo emiten un brillo azul etéreo que hace que su piel parezca cristalina y translúcida, y su pecho resplandece en rojo y naranja al enfurecerse. Sus enormes alas, como las de una mariposa, tienen los bordes deshilachados, y sus largas patas acaban en garras parecidas a manos. Además de sus dos ojos, tiene seis órganos sensoriales naranjas a lo largo de los cuernos. Al madurar y mudar incontables veces, se convierte en un Safi'jiiva."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Antes de nacer hiberna en un capullo y atrae hasta él a dragones ancianos moribundos para absorber su bioenergía. Tras eclosionar, la libera como una llama azul que dispara en ráfagas explosivas o rayos concentrados que funden el suelo y causan plaga de dragón o de fuego; su cuerpo genera un calor enorme. Aunque al principio es torpe, aprende rápido a dominar su poder. Al límite entra en un «estado crítico» en el que su energía se desborda en explosiones, pero queda más expuesto."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.509,10 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra únicamente en la Confluencia de Destinos, en lo más hondo del Lecho de los Ancianos, donde converge la bioenergía que fluye por todo el Nuevo Mundo.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo desde el instante en que sale del capullo y posee un poder inmenso desde su nacimiento, aunque lo descarga sin control y puede agotarse. Se cree que es la razón por la que los dragones ancianos migran al Nuevo Mundo: su bioenergía sirve para incubarlo. Era totalmente desconocido para el Gremio."
+ }
+]

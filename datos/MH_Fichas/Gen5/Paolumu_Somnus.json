@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Paolumu Somnus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Paolumu Somnus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Nightshade_Paolumu_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Paolumu capaz de dormir a sus presas. Produce un potente gas sedante que almacena en el saco de su garganta y que expulsa y esparce para dejar sin sentido a los incautos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Paolumu, por lo tanto, comparte casi todas sus características: un gran wyvern volador con aspecto de murciélago. Se diferencia de él por su pelaje suave, negro o morado oscuro, en lugar de blanco y rosa, con la cola del mismo tono. Su cara es de un blanco pálido y su piel, morada. En el cuello luce dos franjas cian que, al hincharse, revelan dos grandes círculos rojos parecidos a ojos, como las plumas de un pavo real, con los que intimida a sus atacantes; sus alas tienen círculos rojos en los bordes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más hábil en el aire que el Paolumu común: se hincha de una sola inspiración, vuela a gran velocidad y con trayectorias imprevisibles soltando el aire acumulado, y puede volar incluso sin hincharse. Su capacidad más distintiva es un gas azul verdoso que exhala inflado, un potente narcótico que duerme a quien lo respira; forma pequeñas nubes o una enorme, vuelve a aspirarlas y las dispersa con el viento de su cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.006,16 cm",
+    "±1.406,33 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A diferencia de su pariente de los Altiplanos Coralinos, habita principalmente el Yermo de Agujas; también se le encuentra en el Bosque Primigenio y en las Tierras Destino.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Paolumu común. Mientras su primo se alimenta de huevos de coral, la dieta de esta subespecie se basa en las hormigas porteadoras del desierto. Aprovecha su agilidad en el aire para hostigar a sus enemigos y dormirlos con su gas antes de atacarlos."
+ }
+]

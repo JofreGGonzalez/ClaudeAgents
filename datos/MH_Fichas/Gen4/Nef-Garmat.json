@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Nef-Garmat",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un misterioso dragón anciano de cabeza de chacal y coraza dorada que habita en una isla perdida en el océano. Allí donde hunde su cola, la tierra pierde su vida y se convierte en desierto, y su energía se condensa en cristales azules.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene la estructura típica de los dragones ancianos, parecida a la del Kushala Daora, y está cubierto de placas y escamas doradas y gris oscuro que le dan un aspecto casi mecánico. Su cabeza recuerda a la de un chacal, con ojos rojos, lengua azul oscuro, grandes orejas azules y una protuberancia en la mandíbula como la barba postiza de un faraón; unas placas doradas a los lados del cuello forman una especie de nemes. Sus alas, de halcón, tienen el último dedo curvado hacia atrás. Su cola, larga, ancha y plana, acaba en una abertura."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al hundir la cola en la tierra absorbe la energía y la vitalidad de su entorno, convierte cualquier paisaje en un desierto estéril y condensa esa energía en cristales azules. Así controla la arena: provoca explosiones, crea arenas movedizas para atrapar a sus presas y lanza un aliento que forma un torbellino explosivo. Con un cristal encajado en la cola se carga de energía azul, sus ataques se vuelven más potentes y levanta columnas de roca que estrella contra sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha encontrado en una isla desértica en medio del océano, la isla Taburadin, en una zona que recuerda mucho al Gran Desierto.",
+   "iconos": [
+    "desertRound",
+    "beach"
+   ]
+  },
+  "comportamiento": "Como muchos monstruos, no tolera intrusos en su territorio. Es tristemente célebre porque sus poderes provocan la desertificación de todo lugar por el que pasa, alterando y remodelando el entorno. Apenas se sabe nada más de él, aunque parece estar relacionado con la Civilización Antigua."
+ }
+]

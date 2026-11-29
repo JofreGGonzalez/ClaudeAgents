@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Nargacuga Verdoso",
+  "titulo_png": "Monster Hunter/Frames/Titulo_NargacugaVerde.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Green_Nargacuga_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Subespecie de Nargacuga de pelaje moteado que le permite confundirse con el follaje de zonas verdosas como el Bosque Inundado o la Isla Desierta. Controla su cola a la perfección. Se dice que sus púas son mortíferas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Nargacuga, por lo tanto, comparte casi todas sus características. Se diferencia por su pelaje de un verde musgo apagado, moteado de pintas rojizas y anaranjadas, que le sirve de camuflaje en los bosques durante el día. Su pico y sus garras son marrón oscuro, sus ojos amarillo brillante, y su larga cola prensil, de tono rojizo como sus escamas, termina en una púa roja."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es tan rápido y ágil como el Nargacuga común, o incluso más, y domina a la perfección su cola armada de púas, que puede disparar contra sus presas. Comparte los ataques de su pariente, pero al enfurecerse muestra su verdadera fuerza: encadena dos coletazos giratorios, golpea el suelo con la cola y salta para volver a golpear, o finge un golpe para asestar otro mucho más fuerte, capaz de aturdir a su víctima."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.410,02 cm",
+    "±2.002,88 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su coloración lo hace idóneo para zonas frondosas y verdes, como el Bosque Inundado, la Isla Desierta y las Cumbres Borrascosas.",
+   "iconos": [
+    "thicket",
+    "rain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es un maestro del acecho en los bosques, donde se funde con el follaje para sorprender a sus presas. Más rápido y agresivo que el Nargacuga común, es un depredador sanguinario que no se detiene ante nada para conseguir su presa."
+ }
+]

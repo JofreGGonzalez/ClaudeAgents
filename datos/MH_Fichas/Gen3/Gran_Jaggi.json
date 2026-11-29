@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gran Jaggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Jaggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Great_Jaggi_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "El macho dominante que lidera las manadas de Jaggi. La mayoría de los machos abandonan el grupo al alcanzar la madurez, y luego retornan después para competir. Un único macho dominante se convierte en un Gran Jaggi. Pueden dar órdenes complejas con sus aullidos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es más grande y robusto que los Jaggi comunes, con escamas lavanda y tonos carmesí y anaranjados en la gorguera y el vientre. Detrás de las mandíbulas luce un gran adorno que simboliza su rango de líder, y una crin blanca le recorre el cuello y el lomo hasta la mitad de la cola. Su hocico es fino y muy arrugado, está armado con grandes garras y fuertes mandíbulas, y su cola lleva púas romas a ambos lados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca con mordiscos y coletazos, y su golpe más fuerte es una embestida con la cadera, como la de las Jaggia. Con un rugido potente y resonante puede llamar en cualquier momento a su manada, y mediante aullidos y ladridos le da órdenes complejas para coordinar el ataque. Es un cazador competitivo e inteligente, capaz de enfrentarse incluso a otros monstruos grandes."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±822,27 cm",
+    "±1.261,31 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en zonas templadas y áridas, como la Isla Desierta, los Llanos Arenosos y las Cumbres Borrascosas, junto al nido de su manada.",
+   "iconos": [
+    "beach",
+    "desertRound",
+    "lakeRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Los machos jóvenes abandonan la manada al madurar, viven un tiempo en solitario y regresan para disputarse el liderazgo; el vencedor se convierte en Gran Jaggi. Lidera la manada, protege el nido y suele merodear escoltado por un par de Jaggi. Es territorial y ataca a intrusos y presas potenciales, como los Aptonoth, y también se alimenta de carroña. Pese a ser buen cazador, ocupa un lugar bajo en la cadena alimentaria."
+ }
+]

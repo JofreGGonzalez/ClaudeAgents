@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Rhenoplos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rhenoplos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Rhenoplos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros muy territoriales. Ven muy mal, pero su oído es agudo. Persiguen tenazmente cualquier objetivo cercano que detecten. A menudo chocan con rocas, quizá porque no les resulta fácil parar una vez han empezado a correr.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son herbívoros cuadrúpedos que recuerdan a dinosaurios ceratópsidos como el Protoceratops. Su cuerpo está protegido por grandes placas de color marrón rosáceo y su cola alargada termina en una pequeña maza. La enorme cabeza, en forma de escudo, está reforzada con placas óseas y una gorguera, y luce un pequeño cuerno nasal y dos grandes orejas fusionadas con la coraza craneal."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su visión es muy pobre, pero lo compensan con un oído y un olfato agudos que les permiten localizar a cualquier intruso cercano. Su único ataque es una carga frontal con la cabeza acorazada, capaz de derribar a un cazador. Una vez lanzados les cuesta mucho frenar, de modo que a menudo se estrellan contra rocas y salientes y quedan aturdidos unos segundos."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±536,3 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan sobre todo en zonas cálidas como desiertos y volcanes, aunque a veces aparecen también en regiones templadas, como la Estepa Otoñal o la Sima Hueca.",
+   "iconos": [
+    "desertRound",
+    "volcano",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Al igual que los Apceros y los Bullfango, son muy agresivos y cargan contra cualquier criatura que oigan o huelan cerca. Pese a su coraza, son una presa habitual de numerosos depredadores de desiertos y volcanes, como los Delex, que los cazan en grupo. Sus huevos son muy apreciados en la gastronomía, y atacan sin demora a quien intente robarlos."
+ }
+]

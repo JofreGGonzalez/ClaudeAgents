@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Slagtoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Slagtoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Slagtoth_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros de zonas costeras. Su piel encorvada esconde nutrientes y es muy valiosa por su resistencia al agua y al calor. Los machos son muy territoriales, y a menudo se niegan a escapar ante la invasión de un wyvern.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son grandes herbívoros corpulentos y de patas cortas que recuerdan al Pachyrhinosaurus. Los cubre una gruesa piel colgante, verdosa y con marcas romboidales, que forma grandes pliegues en el cuello, los costados y la cola, y que almacena nutrientes. Tienen el vientre amarillo pálido, un cuerno nasal negro en forma de pala y un collarín que les protege el cuello. Los de zonas volcánicas son rojizos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su piel flácida resiste el calor y la humedad y actúa como reserva de nutrientes, lo que les permite vivir tanto en selvas húmedas como junto a la lava. Se defienden embistiendo con la protuberancia ósea del hocico, golpeando con el cuerpo o tratando de aplastar al atacante con las patas delanteras."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven siempre cerca del agua, en zonas costeras, selvas y bosques inundados, y también en volcanes, probablemente porque su piel, parecida a la de una rana, necesita humedad.",
+   "iconos": [
+    "lake",
+    "rain",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son dóciles cuando no se les molesta y a menudo descansan en el agua. Sin embargo, son presa de numerosos monstruos: la mayoría huye cuando un monstruo grande entra en su zona, pero los machos adultos, muy territoriales, se quedan e incluso atacan a los cazadores y a los wyverns invasores."
+ }
+]

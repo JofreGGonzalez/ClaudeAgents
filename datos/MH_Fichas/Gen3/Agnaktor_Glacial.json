@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Agnaktor Glacial",
+  "titulo_png": "Monster Hunter/Frames/Titulo_AgnaktorGlacial.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Glacial_Agnaktor_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Subespecie de Agnaktor que vive en la Tundra y escupe fuertes chorros de agua. Su afilado pico le permite excavar en el permafrost y recubrirse con una capa de hielo. La armadura helada solo se funde con calor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Agnaktor, por lo tanto, comparte casi todas sus características. Es algo más pequeño que su pariente volcánico y, en lugar de lava, lo recubre una armadura de hielo. Sus escamas son grises, sus aletas azul claro con marcas amarillas y sus ojos rojos. Su pico es más largo, duro y afilado, ideal para perforar el suelo helado. Cuando el hielo se derrite, su cuerpo pasa del blanco al azul verdoso."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Excava en el permafrost con su pico y al hacerlo se recubre de hielo. Su armadura funciona al revés que la del Agnaktor común: se endurece al excavar y se reblandece con el tiempo en la superficie o con el calor y el fuego. En lugar de un rayo de fuego, dispara un potente chorro de agua helada, que controla mejor y puede barrer de lado a lado o en círculo. Aprovecha el hielo para cargas deslizantes, y sus picotazos y coletazos causan la plaga de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo",
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.198,91 cm",
+    "±3.176,2 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita únicamente en la Tundra, sobre todo en sus cuevas heladas, donde excava túneles a través del suelo permanentemente congelado.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "cave"
+   ]
+  },
+  "comportamiento": "Se comporta de forma parecida a su pariente volcánico: es agresivo con los intrusos y se desplaza bajo tierra, emergiendo por sorpresa para atacar. Recorre el suelo helado de la Tundra excavando con su pico y, cuando está cansado, sale a cazar herbívoros como Bullfango, Anteka o Popo."
+ }
+]

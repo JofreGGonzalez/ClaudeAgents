@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Nakarkos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nakarkos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Nakarkos_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Se sabe muy poco sobre este dragón anciano, lo cual es preocupante, ya que su apetito puede devastar ecosistemas enteros. Varios testigos afirman que, tras cubrir a su presa con una mucosidad repulsiva, la arrastra hasta un macabro nido de huesos y oscuridad conocido como la Fosa Wyvern.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A primera vista parece un gran dragón de huesos con dos cabezas, pero es un enorme dragón anciano parecido a un cefalópodo que se cubre con una coraza de huesos fabricada por él mismo para proteger su cuerpo blando y camuflarse. Sus dos «cabezas» son sus tentáculos principales, revestidos de vértebras y rematados en calaveras. Su verdadera cabeza, normalmente oculta, es como la de un calamar, de piel azul oscuro con manchas bioluminiscentes, ojos amarillos y un enorme pico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Cubre a sus enemigos con una mucosidad pegajosa, que lanza también por las puntas de los tentáculos, y que hace que se les adhieran los huesos de su guarida. Excava para atacar desde abajo y, como buen cefalópodo, es un gran nadador. Sustituye las calaveras de sus tentáculos por restos de otros monstruos, como la cola del Glavenus, para usar sus elementos. Concentra la energía dracónica de su cuerpo para disparar rayos y una devastadora ráfaga por la boca. Lo envuelve una niebla azul que drena la vida."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.547,57 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Está adaptado al medio acuático, pero también vive en tierra. Hace su guarida en cuevas subterráneas conectadas con el mar, como la Fosa Wyvern, fáciles de reconocer por la enorme cantidad de huesos que contienen.",
+   "iconos": [
+    "cave",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es un depredador voraz y solitario capaz de hacer desaparecer ecosistemas enteros para saciar su apetito insaciable. Atrapa con su mucosidad incluso a poderosos wyverns voladores y brutos, los arrastra a su nido para devorarlos y se adorna con sus huesos. Al principio se muestra bastante pasivo y solo revela su verdadera cabeza cuando se siente en peligro."
+ }
+]

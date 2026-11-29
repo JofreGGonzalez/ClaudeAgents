@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Leshen",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Leshen.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Leshen_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Una criatura que habita en lo más profundo del bosque y que utiliza su magia innata para controlar toda la flora y la fauna de su territorio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Su biología es completamente ajena al mundo conocido. Se yergue sobre dos piernas y tiene un cuerpo de aspecto humanoide formado por raíces y madera entrelazadas, cubierto de harapos. Su cabeza es un cráneo de animal, parecido al de un ciervo, coronado por una cornamenta sin igual en el Viejo y el Nuevo Mundo, sin ojos ni boca funcionales. De sus hombros brotan ramas en las que cuelgan restos de sus víctimas, y sus largos brazos acaban en garras afiladas como guadañas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No es ágil ni especialmente fuerte en el cuerpo a cuerpo, pero suple esa carencia con una magia poderosa: hace brotar del suelo raíces estranguladoras, controla la mente de criaturas menores como Jagras, Gajalaka o Buitresaurios y se teletransporta disolviéndose en una nube de humo para atacar por la espalda con sus garras, que causan sangrado. El fuego quema sus raíces."
+   }
+  ],
+  "ficha": {
+   "clase": "Relicto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±549,7 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegado al Nuevo Mundo desde otro mundo, se instaló en lo más profundo del Bosque Primigenio, donde se ha vuelto más poderoso absorbiendo sus ricos nutrientes.",
+   "iconos": [
+    "eyes",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es un espíritu del bosque muy territorial que ataca a todo lo que no puede o no quiere someter con su magia. Según las leyendas de su mundo de origen, está ligado a los bosques que habita y mata a quien no los respeta, por lo que odia a los humanos que talan los bosques para expandir sus asentamientos."
+ }
+]

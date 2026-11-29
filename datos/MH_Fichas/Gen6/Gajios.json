@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Gajios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gajios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gajios_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Leviatanes con un hocico inconfundible que habitan junto a las aguas. Si hay bastante profundidad, los Gajios permanecen sumergidos y solo asoman el hocico en busca de presas. Sus cuernos sirven para obtener cápsulas de sangrado, aunque suelen dar guerra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños leviatanes muy parecidos a los cocodrilos reales, de color verde oscuro. Su rasgo más llamativo es el hocico, relativamente corto, con una hilera de escamas en forma de cuerno a cada lado que le dan el aspecto de una sierra de doble filo. Unos osteodermos planos forman bordes aserrados amarillentos a los lados de la cabeza y del cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son cazadores al acecho: se quedan sumergidos con solo la punta del hocico fuera del agua y se lanzan sobre las presas que se acercan. Los cuernos del hocico provocan heridas sangrantes; por eso los cazadores los arrancan con la eslinga para fabricar cápsulas de sangrado, aunque el Gajios se defiende con fiereza."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven junto al agua, en el río de los Llanos Barlovento y en varias zonas del Bosque Escarlata, donde pasan la mayor parte del tiempo sumergidos.",
+   "iconos": [
+    "lake",
+    "forest"
+   ]
+  },
+  "comportamiento": "Son solitarios y, como los cocodrilos, pasan casi todo el tiempo en el agua. Atacan a los herbívoros que se acercan a beber, como los Dalthydon. Su diseño está inspirado en el Desmatosuchus, un pariente extinto de los cocodrilos."
+ }
+]

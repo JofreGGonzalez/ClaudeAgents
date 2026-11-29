@@ -1,0 +1,399 @@
+[
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.1",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathalos.png",
+  "nombre": "Rathalos",
+  "icono": "Monster Hunter/Monstruos/mhw-rathalos_icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Terribles wyverns llamados \"Reyes de los Cielos\". Junto con los Rathians , conquistan amplios territorios alrededor de sus nidos. Los Rathalos descienden sobre los invasores desde el cielo, atacando con garras venenosas y aliento de fuego.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Sn grandes wyverns bípedos con una piel espinosa y acorazada que les cubre el cuerpo. Es principalmente de un rojo brillante, con marcas negras por toda la superficie. Poseen un saco de fuego que utilizan para producir proyectiles llameantes mortales desde la boca. Las garras de sus patas son altamente venenosas y su cola larga y gruesa presenta una pesada maza con púas en el extremo. "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los Rathalos son expertos voladores, por lo que suelen cazar desde el cielo. Pueden infligir heridas venenosas con sus garras o quemar a sus presas con proyectiles llameantes. En tierra pueden perseguir a sus presas, infligir daño contundente con su cola y usar sus afilados dientes para morder a sus enemigos. Algunos Rathalos son capaces de mantenerse en el aire y lanzar bolas de fuego antes de aterrizar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.140,6 cm",
+    "±2.248,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Wyvern volador\n\nElemento\n   Fuego\n\nEnvergadura\n   ±1.140,6 cm \n   ±2.248,6 cm  \n\nDebilidades\n   Dragón\n   Trueno"
+  },
+  "partes_rompibles": "Monster Hunter/Debilidades/MHW-Rathalos.webp",
+  "habitat": {
+   "texto": "Se han avistado Rathalos en diversos entornos, desde bosques y colinas templados hasta el calor extremo del volcán . Como maestros del vuelo, viajan a lo largo y ancho del planeta en busca de presas.            ",
+   "iconos": [
+    "mountains",
+    "volcanic",
+    "lakeRound",
+    "rain"
+   ]
+  },
+  "comportamiento": "Son monstruos muy territoriales. Ahuyentarán o intentarán matar a cualquier monstruo que pueda suponer una amenaza para su territorio. Durante la caza, los Rathalos acechan a sus presas desde el aire antes de lanzarse en picado para matarlas. Una vez que las han abatido, se las llevan para comerlas en privado",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     43.0,
+     255.08
+    ],
+    [
+     56.0,
+     255.08
+    ],
+    [
+     69.0,
+     255.08
+    ],
+    [
+     81.0,
+     255.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.2",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Apceros.png",
+  "nombre": "Apceros",
+  "icono": "Monster Hunter/Monstruos/mhw-apceros_icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros revestidos de placas robustas similares a armaduras. Son territoriales por naturaleza y tienen un temperamento agresivo. Acérquese con precaución para evitar una persecución feroz y persistente. Se encuentran a menudo en climas cálidos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son reptiles herbívoros que frecuentan zonas desérticas y volcánicas. Tienen una estructura corporal similar a la de los Aptonoth , sus primos evolutivos. Poseen muchas características de las tortugas, como la forma de la cabeza y un caparazón protector. Su cola tiene una estructura desarrollada similar a una maza en el extremo, cubierta de púas afiladas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Normalmente, los Apceros atacan con cabezazos y azotando a sus enemigos con sus colas puntiagudas. Son famosos por su táctica de acechar lentamente al cazador, rodeándolo con fuerza, impidiéndole moverse.                 "
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±988,42 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ],
+   "_texto": "Clase Monstruo\n   Herbívoro\n\nEnvergadura\n   ±988,42 cm \n\nDebilidades\n   Trueno"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El duro caparazón y la gruesa piel de los apceros los protegen del calor. Normalmente, solo se encuentran en zonas cálidas como desiertos y volcanes.     ",
+   "iconos": [
+    "canyon",
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son monstruos territoriales y atacarán a cualquier intruso al verlos. No cejarán en la lucha hasta que el enemigo haya caído o ellos mismos estén muertos. Curiosamente, trabajan en pequeñas manadas para eliminar cualquier amenaza. Parecen no importarles si hay un monstruo grande en la zona.          ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 47.5,
+    "y": 106.0,
+    "w": 89.0,
+    "h": 22.0,
+    "align": "4",
+    "pt": null
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 38.48,
+    "align": "4",
+    "pt": null
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 42.0,
+    "align": "4",
+    "pt": null
+   },
+   "seccion_titulo": [
+    {
+     "x": 41.5,
+     "y": 132.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 41.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 140.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": null
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 33.06,
+     "align": "4",
+     "pt": null
+    }
+   ],
+   "habitat_iconos": [
+    [
+     47.0,
+     251.08
+    ],
+    [
+     61.0,
+     251.08
+    ],
+    [
+     75.0,
+     251.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "_origen": "MonsterHunterScribus Gen1.sla p.28",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Fatalis.png",
+  "nombre": "Fatalis",
+  "icono": "Monster Hunter/Monstruos/mhwi-fatalis_icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Su nombre es Fatalis\nel wyvern del destino\nSu nombre es Fatalis\nel wyvern de la destrucción\nPedid ayuda\nSalvad la vida\nY no olvidéis vuestras plegarias en la huida",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Fatalis posee la apariencia de un dragón europeo típico, con cuatro patas y dos grandes alas como las de un murciélago. Está cubierto de escamas negras con cierto lustre morado. Sobre su cabeza crecen dos grandes cuernos y una hilera de espinas recorre su lomo hasta la punta de la cola. Posee una cola larga y se desplaza tanto reptando como a dos patas. Sus ojos son amarillos y tiene una larga lengua roja.                "
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A pesar de su complexión algo delgada, Fatalis exhibe una fuerza física y resistencia extremas, usando su cola en forma de látigo, sus poderosas mandíbulas y extremidades, abatir a sus atacantes. Fatalis posee extraordinarias habilidades de autorrecuperación. Su arma principal reside en su aliento llameante, que usa para producir una corriente de fuego o explosiones. El despertar de Fatalis también tiende a estar vinculado con una serie de desastres naturales inexplicables.             "
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón Anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.137,17 cm"
+   ],
+   "debilidades": [
+    "Dragon"
+   ],
+   "_texto": "Clase Monstruo\nDragón Anciano\n\nElemento\n   Fuego\n   Dragón\n\nEnvergadura\n   ±4.137,17 cm \n\nDebilidades\n   Dragon"
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "El Fatalis habita en las ruinas del Castillo Skrad (anteriormente conocido como Castillo Schrade), la fortaleza de un antiguo reino que se dice destruyó en una noche.           ",
+   "iconos": [
+    "castle"
+   ]
+  },
+  "comportamiento": "Es una criatura rodeada de misterio, y considerada por muchos una leyenda. Es considerado por muchos como el monstruo más poderoso de todos. Es extremadamente hostil a todas las criaturas vivientes. Muestra inteligencia e incluso cierta forma de sadismo en algunos de sus encuentros con cazadores humanos, como su tendencia a derretir a los cazadores y sus equipos contra su piel para fortalecerse.           ",
+  "pagina": " 102",
+  "maquetacion": {
+   "intro": {
+    "x": 44.5,
+    "y": 98.0,
+    "w": 98.0,
+    "h": 39.0,
+    "align": "1",
+    "pt": "11"
+   },
+   "habitat_texto": {
+    "x": 41.0,
+    "y": 224.25,
+    "w": 49.58,
+    "h": 32.75,
+    "align": "4",
+    "pt": "11"
+   },
+   "comportamiento_texto": {
+    "x": 100.66,
+    "y": 224.25,
+    "w": 67.25,
+    "h": 46.0,
+    "align": "4",
+    "pt": "11"
+   },
+   "seccion_titulo": [
+    {
+     "x": 44.5,
+     "y": 136.0,
+     "w": 98.0,
+     "h": 6.75,
+     "align": "1",
+     "pt": "15"
+    },
+    {
+     "x": 44.5,
+     "y": 171.08,
+     "w": 98.0,
+     "h": 6.5,
+     "align": "1",
+     "pt": "15"
+    }
+   ],
+   "seccion_texto": [
+    {
+     "x": 41.5,
+     "y": 143.0,
+     "w": 98.0,
+     "h": 28.0,
+     "align": "4",
+     "pt": "11"
+    },
+    {
+     "x": 41.5,
+     "y": 179.08,
+     "w": 98.0,
+     "h": 34.06,
+     "align": "4",
+     "pt": "11"
+    }
+   ],
+   "habitat_iconos": [
+    [
+     62.0,
+     249.08
+    ]
+   ]
+  },
+  "_otros": []
+ },
+ {
+  "nombre": "Zinogre",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zinogre.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Zinogre_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": null,
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": null
+   },
+   {
+    "titulo": "Talento",
+    "texto": null
+   }
+  ],
+  "ficha": {
+   "clase": null,
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": null,
+   "iconos": [
+    "mountains",
+    "forest"
+   ]
+  },
+  "comportamiento": null
+ }
+]

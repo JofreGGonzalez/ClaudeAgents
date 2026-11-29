@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Gogmazios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gogmazios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gogmazios_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Impregnado de un fluido pegajoso, a este gigantesco dragón anciano no parece pesarle el Matadragones clavado en su lomo. Los testigos afirman que, a pesar de su enorme tamaño, esta misteriosa bestia es capaz de alzar el vuelo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano colosal con una estructura parecida a la del Gore Magala y el Shagaru Magala, pero con las alas proporcionalmente mayores, armadas con enormes garras con las que camina y se yergue. Su cuerpo está protegido por gruesas escamas, caparazones y espinas de color índigo, y siempre recubierto de una sustancia pegajosa como el alquitrán. Su cabeza tiene una cresta en forma de alabarda, y bajo la mandíbula unos orificios incandescentes dibujan una segunda cara."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pese a su tamaño puede volar gracias a sus potentísimas alas y, al parecer, a un esqueleto ligero. El aceite que lo cubre es muy viscoso y volátil: deja charcos que atrapan a sus presas y que acaban prendiendo y estallando. Su cola y sus garras actúan como pedernales y prenden fuego al golpear. Escupe chorros de brea y un rayo de aceite hirviendo que provoca grandes explosiones, y aplasta a sus rivales con su peso."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.920,5 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hábitat de origen es desconocido; el Gremio sospecha que procede de los pantanos. Se le encontró hibernando bajo la ciudad de Azuz y vive en regiones volcánicas. Suele atacar la Caserna de Dundorma.",
+   "iconos": [
+    "volcano",
+    "castle",
+    "forest"
+   ]
+  },
+  "comportamiento": "Como el Teostra, tiene una dieta muy inusual de azufre y pólvora, que consume en grandes cantidades asaltando arsenales y almacenes; en esos ataques se le han quedado pegadas al cuerpo armas antiguas como el Matadragones de su lomo. Pese a su tamaño es muy esquivo y evita a los humanos, por lo que lo llaman «espectro», pero cuando hay un encuentro es muy agresivo y destruye todo lo que se interpone en su camino."
+ }
+]

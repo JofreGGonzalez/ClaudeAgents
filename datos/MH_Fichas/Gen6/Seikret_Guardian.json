@@ -1,0 +1,35 @@
+[
+ {
+  "nombre": "Seikret Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seikret Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Seikret_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Wyverns artificiales creados por una civilización ancestral. Recorren a toda prisa las Ruinas de Wyveria en busca de leche de wyvern, su fuente de energía. A diferencia del Seikret primigenio, son agresivos y tienen garras afiladas y peligrosas en las patas delanteras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a partir del Seikret, por lo que conserva su silueta general. Muestra la coloración gris y blanca común a todos los Guardianes y tiene los ojos completamente negros. Las plumas de la cabeza y del lomo son más rígidas y puntiagudas, y sus patas delanteras están armadas con garras más largas y afiladas que las de un Seikret normal. Surgen de pequeños capullos o vainas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Atacan con dientes y garras, y realizan saltos impulsados por la energía de los Guardianes (wylact) que provocan pequeñas explosiones al caer, como sus parientes de mayor tamaño. Son rápidos y, si se sienten en peligro, llaman a otros Seikret Guardianes para rodear al enemigo. Son el único constructo pequeño y el único que puede despertarse antes de la inclemencia."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se encuentran en las Ruinas de Wyveria, donde se incuban en capullos durante la Vigilia del Wyvern y eclosionan al llegar el Despertar.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan a los cazadores en cuanto los ven. Viajan en parejas o tríos y, al despertar, emiten una llamada que despierta a todos los Seikret Guardianes cercanos. Por su naturaleza artificial no forman parte real del ecosistema, aunque el Xu Wu los caza como presa."
+ }
+]

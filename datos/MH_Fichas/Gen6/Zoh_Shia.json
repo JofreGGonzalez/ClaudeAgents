@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Zoh Shia",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zoh Shia.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Zoh_Shia_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Un Guardián colosal que ha estado alimentándose de la energía de la Tea Dracónida. Su cuerpo está revestido de leche de wyvern cristalizada, lo que le permite regenerarse. Bajo su manto blanco, su cuerpo palpita de energía oscura, que revela si despierta todo su poder ancestral.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el más poderoso de los constructos de Wyveria. Al principio parece un dragón «angelical» envuelto en un caparazón blanco de cristal de wylact, con la cara lisa en forma de casco, una cola larguísima y alas sin membrana armadas con garras y cristales como plumas. Bajo esa coraza, su carne es negra, con venas azules luminosas. Cuando pierde el cristal, muta en una abominación negra como el carbón: la cabeza se alarga, se llena de dientes y le brotan cuernos retorcidos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los Guardianes, golpea con alas y cuerpo y provoca explosiones de wylact que cristalizan la zona, y regenera su coraza cuando se daña. Tras mutar despierta poderes de fuego y rayo comparables a los de los Fatalis: llamaradas, explosiones y rayos rojos. Su ataque definitivo es un aliento de fuego amplificado por enormes cristales. Mientras quede un fragmento de su cuerpo cerca de una fuente de energía, puede volver a formarse."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±4.623,59 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Permanece sellado en el Santuario de la Tea Dracónida, en el corazón de las Ruinas de Wyveria, donde renace cada vez que muere.",
+   "iconos": [
+    "tower",
+    "castle"
+   ]
+  },
+  "comportamiento": "Fue creado como arma definitiva de Wyveria, pero se volvió contra sus creadores y aniquiló su civilización. Los supervivientes solo lograron sellarlo, y durante milenios se ha alimentado de la Tea Dracónida; ese drenaje provoca las inclemencias de las Tierras Prohibidas. Al ser artificial, no forma parte de ningún ecosistema. El Gremio intenta contenerlo hasta hallar cómo destruirlo."
+ }
+]

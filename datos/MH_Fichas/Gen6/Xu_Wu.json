@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Xu Wu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Xu Wu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Xu_Wu_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Depredadores cefalópodos entre cuyas presas se incluyen grandes Guardianes. La mucosidad de sus tentáculos se endurece muy rápido y se vuelve afilada como cuchillas, de ahí que lo llamen el «Asesino Perforador». Sus enormes fauces ocultas le permiten devorar presas muy grandes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un cefalópodo de ocho tentáculos parecido a un pulpo, más esbelto que el Nu Udra: seis son largos y flexibles y dos, muy reducidos, están delante. Su piel es negra verdosa, nudosa, con venas doradas y turquesa y apéndices como raíces. La cabeza, en forma de bulbo o seta, lleva una «corona» que parece una boca y una placa que recuerda a una sonrisa macabra. La verdadera boca, enorme y azul brillante, está en la cara inferior, rodeada de anillos de dientes. Es ciego."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Segrega por los tentáculos una mucosidad dorada que se endurece en cuchillas y lanzas con las que apuñala, corta o barre, o que lanza como proyectiles. Estira mucho los tentáculos para atacar de lejos. Su cuerpo blando se cuela por grietas para atacar por sorpresa, y a veces se envuelve en una niebla blanca para despistar. Su ataque más potente es saltar girando con la boca abierta sobre su víctima, a la que intenta tragar."
+   }
+  ],
+  "ficha": {
+   "clase": "Cefalópodo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.242,7 cm",
+    "±1.745,37 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la extensa red de cuevas bajo las Ruinas de Wyveria y solo de vez en cuando sube a la superficie. Allí tiene su guarida, donde pone los huevos.",
+   "iconos": [
+    "cave",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es el único depredador natural de los Guardianes, al que se ha especializado, y está en la cima de la cadena alimentaria de Wyveria. Es agresivo, pero prefiere presas heridas o muertas; evita al Arkveld Guardián y al Zoh Shia. Arrastra a sus presas a su guarida para digerirlas. Allí eclosionan sus crías, los Xu Yo, durante la bonanza."
+ }
+]

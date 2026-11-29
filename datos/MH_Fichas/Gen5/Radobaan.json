@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Radobaan",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Radobaan.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Radobaan_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un wyvern bruto gigantesco que se alimenta de los huesos de los cadáveres del Valle Putrefacto y usa parte de ellos como armadura. Se enrolla como una bola para atacar y desplazarse.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un pariente cercano del Uragaan y comparte su constitución robusta, su enorme mentón y los cuernos de las cejas. Su piel es negra y, como en su entorno no hay minerales, se recubre de huesos que fija con una sustancia pegajosa, parecida al alquitrán, que segrega por la piel: huesos alargados en el lomo, una hilera de vértebras espinosas alrededor del mentón, cuernos de Diablos sobre las patas traseras y un trozo de hueso a modo de máscara sobre un ojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se enrolla en forma de rueda para desplazarse y embestir a gran velocidad, y es capaz de frenar en seco, corregir la trayectoria o girar como una peonza. Golpea con su pesado mentón provocando temblores, lanza los huesos afilados de su cuerpo con coletazos y, como el Uragaan, libera por los poros del vientre un gas somnífero. Es más pequeño y ágil que su primo, pero pierde el equilibrio con más facilidad al rodar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.587,05 cm",
+    "±2.182,20 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Valle Putrefacto, donde los montones de huesos le proporcionan a la vez alimento y material para su armadura; también aparece en las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es en general pasivo y no ataca a un cazador que no le moleste, aunque se vuelve agresivo si se le ataca. Se alimenta de huesos de cadáveres y escarba en los osarios del Valle para reponer su armadura cuando la pierde. En la cadena alimentaria del Valle queda por debajo del Odogaron."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Gran Baggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Baggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Great_Baggi_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Wyverns carnívoros como los Jaggi. Tienen crestas craneales y piel blanca azulada adaptada a la nieve. Ordenan a otros Baggi que rodeen a las presas y los aturden con un líquido tranquilizante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un Baggi macho maduro que ha tomado el mando de su propia manada, y el mayor de los wyverns can: más grande y robusto que el Gran Jaggi. Su piel es azulada con marcas amarillas y luce mechones de pelo en el pecho, el lomo y la ancha cola. Tiene patas gruesas, un morro alargado, ojos amarillos y penetrantes que brillan en la oscuridad y una gran cresta craneal curvada hacia delante."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca como el Gran Jaggi, con mordiscos, embestidas y coletazos, pero es capaz de interrumpir sus combinaciones para cambiar de ataque y sorprender a su rival. Su arma más temida es un fluido somnífero que escupe y que duerme a su víctima en pocos segundos. Con un rugido ordena a sus Baggi que rodeen a la presa y la duerman con sus propios escupitajos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±839,12 cm",
+    "±1.457,97 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Gobierna las manadas de Baggi de la gélida Tundra, y también se ha visto en las Islas Heladas y en la Isla Desierta.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "cave",
+    "beach"
+   ]
+  },
+  "comportamiento": "Es el líder astuto de los Baggi: embosca a las presas con su manada y coordina el ataque para acorralarlas y adormecerlas antes de rematarlas. La dureza de la Tundra lo ha hecho más resistente y fuerte que el Gran Jaggi. Es hostil con otros monstruos grandes: si coincide con ellos, deja de lado al cazador y lleva a sus subordinados a atacarlos. Cuando está débil se retira a dormir a su guarida."
+ }
+]

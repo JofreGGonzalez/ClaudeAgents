@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Malzeno Primordial",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malzeno Primordial.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Primordial_Malzeno_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "La forma original del Malzeno antes de ser corrompido por los Qurio. Normalmente maneja sus alas y su cola con la elegancia de un caballero, pero bajo la influencia de los Qurio recurre a medios rastreros y, en su estado de «Sed de sangre», despliega un poder tremendo mientras parece luchar contra una fuerza que lo domina.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Malzeno común, pero de aspecto más robusto: casi todo su cuerpo, sus alas y su cresta están cubiertos de placas y cuchillas plateadas y doradas, como una armadura. No tiene Qurio en el cuerpo; el pecho lo protege una placa más gruesa, las membranas de sus alas son de un morado azulado oscuro y sus cuernos están menos retorcidos. Infestado por los Qurio, su armadura se ennegrece; al borde de la muerte, brilla con una luz anaranjada."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Supera al Malzeno común en fuerza, agilidad y resistencia, y lucha como un caballero, usando sus alas acorazadas para atacar y defenderse junto con la cola, con tanta precisión que atraviesa Qurio en el aire. Rechaza la ayuda de los Qurio y los mata, pero si lo infestan aprovecha su energía con más eficacia, y en sus estados de «Sanguinación», «Furia sangrienta» y «Sed de sangre» se vuelve cada vez más rápido, agresivo y devastador."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.873,47 cm",
+    "±2.477,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es el antiguo señor del Bastión de Elgado y también aparece en el Templo Olvidado, las Grutas de Lava y la Arena Olvidada.",
+   "iconos": [
+    "castle",
+    "mountain",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "A diferencia de la mayoría de dragones ancianos, es pacífico y convivía con los humanos: el reino lo veneraba como un protector que juzgaba a los malhechores. Es inteligente y parece comprender emociones como la gratitud o el odio, pero es territorial y feroz si se le provoca. Es enemigo acérrimo del Gaismagorm y de los Qurio, a los que considera una plaga; aun infestado, lucha por resistirse a ellos."
+ }
+]

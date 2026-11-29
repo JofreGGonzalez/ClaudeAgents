@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Zar Dalamadur",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shah Dalamadur.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Shah_Dalamadur-Head_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Una subespecie de Dalamadur que se reconoce por las espinas rojas de su lomo. Aunque se creía que solo existía en las leyendas, los numerosos avistamientos de los últimos años hacen temer que su aparición sea el presagio de un futuro terrible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "A pesar de su reputación como subespecie, es en realidad un Dalamadur común que acaba de mudar la piel, quizá tras cientos de años. Igual de colosal que él, se distingue por sus relucientes escamas de color claro y por sus espinas, que han pasado del gris azulado al rojo intenso y al dorado. Hay quien dice que las espinas de su cabeza son más grandes de lo normal, pero su enorme tamaño impide confirmarlo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todas las capacidades del Dalamadur: su tamaño y fuerza descomunales, la lengua paralizante, el aliento abrasador, el gran rayo ígneo y la lluvia de meteoros. Tras la muda no puede regular su temperatura ni su metabolismo: cuando se enfría, su cuerpo se endurece y resiste casi cualquier ataque; cuando se calienta, se ablanda y desprende un calor que vuelve incandescente todo lo que toca. Las zonas con las espinas al rojo son las más blandas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±44.039,7 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha encontrado en el Risco Afilado del Monte Cielo, adonde vuelve tras mudar; se desconoce dónde y en qué circunstancias realiza la muda.",
+   "iconos": [
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es más agresivo y feroz que el Dalamadur común, con ataques más rápidos y potentes, probablemente porque, como muchos reptiles, se siente vulnerable e inquieto tras la muda. Los avistamientos confirmados son muy escasos, por lo que apenas se sabe nada de él. Según los cuentos, cuando una gran montaña renace el cielo y la tierra se tiñen de rojo, y su aparición es temida como símbolo de muerte y renacimiento."
+ }
+]

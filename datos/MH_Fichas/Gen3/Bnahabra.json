@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Bnahabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bnahabra.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Bnahabra.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Insectos voladores que habitan en la mayoría de entornos. Atacan con un veneno paralizante. Ponen huevos en la carroña, además de un fluido corporal que acelera la descomposición. El fuego les atrae.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a los Vespoid y recuerdan a una avispa o a un mosquito gigante. Tienen un tórax acorazado de color rosa con forma de bumerán y un abdomen gris que termina en un gran aguijón. Sus alas iridiscentes cambian de color según la región: marrones en desiertos, verdes en selvas, azules en zonas frías y rojas en volcanes. Su cuerpo es frágil y se rompe con facilidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vuelan con soltura y atacan lanzándose sobre el intruso para clavarle el aguijón, cuyo veneno puede paralizarlo. A diferencia de los Vespoid, disparan además un líquido corrosivo que reduce la resistencia de la víctima a un elemento distinto según su hábitat: fuego en volcanes, hielo en zonas frías, trueno en desiertos y agua en bosques."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±78,84 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Veneno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Están presentes en casi todos los hábitats, desde islas y bosques inundados hasta desiertos, tundras y volcanes; abundan en cuevas y zonas sombrías.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "SnowMountainRedondo",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Viven en enjambres y a menudo descansan inmóviles en paredes, techos o troncos, como si estuvieran muertos, hasta que una criatura se acerca; entonces huyen o atacan. La luz y el fuego los atraen. Ponen sus huevos en la carroña junto con un fluido que acelera su descomposición, por lo que desempeñan un papel de descomponedores en su ecosistema."
+ }
+]

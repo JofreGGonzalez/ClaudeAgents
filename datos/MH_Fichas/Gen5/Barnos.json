@@ -1,0 +1,38 @@
+[
+ {
+  "nombre": "Barnos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Barnos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Barnos_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Dracoalados muy insistentes que han prosperado en condiciones muy adversas. Atacan a los intrusos con un ácido único y, a continuación, se lanzan sobre ellos en grandes masas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a un pterodáctilo de aspecto primitivo, con una cresta dirigida hacia atrás y un pico alargado y puntiagudo lleno de dientes cónicos. Tienen los ojos rojos y una coloración marrón con tonos rojizos. Sus patas traseras terminan en garras afiladas y poseen un par de alas dracónicas muy grandes que les permiten volar con gran habilidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son los dracoalados más violentos y los únicos que atacan a los cazadores por iniciativa propia. Rocían a sus objetivos con un agente ácido que les reduce la defensa, debilitándolos antes de que el resto del grupo se abalance sobre ellos desde el aire. Su vuelo ágil les permite hostigar a sus víctimas sin exponerse demasiado."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan entornos hostiles del Nuevo Mundo, como el Gran Desfiladero, el Torrente Eterno y el Lecho de los Ancianos, una región volcánica donde la vida es especialmente dura.",
+   "iconos": [
+    "canyon1",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Son territoriales y atacan a cualquier intruso que entre en su espacio, normalmente en grupo. A menudo se les ve revoloteando alrededor del gigantesco Zorah Magdaros, posiblemente en busca de restos de comida. Cada región del Nuevo Mundo tiene un pariente cercano: los Mernos en el Bosque Primigenio, los Noios en el Yermo de Agujas y los Raphinos en los Altiplanos Coralinos."
+ }
+]

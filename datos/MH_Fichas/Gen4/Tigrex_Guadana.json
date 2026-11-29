@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Tigrex Guadaña",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tigrex garra sombría.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Grimclaw_Tigrex_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Su potencia física le permite arrollar cualquier cosa a su paso, y su poder en bruto supera a toda la fuerza tecnológica que el ser humano ha desarrollado durante siglos. Incluso los cazadores más veteranos tiemblan ante su nombre. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Tigrex común, aunque del tamaño de un Tigrex Ígneo. Sus garras delanteras son más grandes y, junto con la cabeza, las alas y la cola, están endurecidas y recorridas por venas y escamas de un azul brillante que laten visiblemente. Cuando se enfurece, esas venas pasan a latir en rojo y se hacen visibles también en su pecho."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Posee los ataques del Tigrex Pardo con algunos cambios y otros propios. Gracias a sus patas delanteras más desarrolladas, arranca y lanza rocas y bolas de nieve mayores que las del Tigrex común; si falla una carga, clava las garras para girar en seco y arrojarle una roca enorme a su objetivo. Puede soltar rugidos explosivos por sorpresa y, como golpe más temible, finge un rugido para descargar las garras contra el suelo y levantar una explosión de escombros."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.036,26 cm",
+    "±2.333,21 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Tigrex común, se adapta a casi cualquier entorno al que viaje en busca de presas, desde las Cimas Árticas y la Zona Polar hasta el Desierto, las Dunas o la Fronda Arcaica.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "desertRound",
+    "travelRedondo",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es mucho más hostil que el Tigrex común y destroza todo lo que se interpone en su camino. Por su peligrosidad, el Gremio solo permite cazarlo a cazadores expertos con un permiso especial."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Qurupeco",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Qurupeco.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Qurupeco_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro de plumaje único. Conocidos por usar sus órganos vocales torácicos para imitar los llamados de otros monstruos, primero convocándolos, luego usando la distracción para huir. Escupen un peligroso fluido corporal combustible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un ave de tamaño mediano con rasgos de pterosaurio: pico alargado, alas membranosas y cuello largo. Su plumaje es verde lima con tonos amarillos y morados, y tiene una pequeña cresta marrón. En el pecho lleva una bolsa vocal roja que se hincha al cantar, como la de un ave fragata, mientras su pico se abre en forma de trompeta. En las alas tiene dos pedernales, su cola se despliega como un abanico de colores y sus pies son algo palmeados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es un imitador magistral: con sus órganos vocales imita las llamadas de otros monstruos para atraerlos y huir aprovechando la distracción, y con otros cantos se cura o refuerza su ataque y su defensa y los de los monstruos cercanos. Al chocar los pedernales de las alas produce chispas que hacen estallar la mucosidad inflamable que escupe. Picotea, embiste, da coletazos y puede volar. Su bolsa vocal lo hace sensible a los ruidos fuertes."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±772,8 cm",
+    "±1.085,4 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pese a su aspecto tropical y exótico, solo habita en zonas templadas y desérticas, como la Isla Desierta, los Llanos Arenosos y las Cumbres Borrascosas.",
+   "iconos": [
+    "beach",
+    "desertRound",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Se alimenta de pescado y anida en lugares altos. Es un monstruo delicado que, cuando se siente en peligro, recurre a la imitación: llama a otros monstruos, desde pequeños como los Jaggi hasta grandes depredadores como el Rathian o el Deviljho, y aprovecha la confusión para escapar. Despliega su cola de colores probablemente como advertencia ante posibles atacantes."
+ }
+]

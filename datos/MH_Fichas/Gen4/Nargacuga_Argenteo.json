@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Nargacuga Argénteo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nargacuga Viento Plateado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Silverwind_Nargacuga_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Vetas blancas como el brillo de una hoja pulida. Destellos de una cola que surca la tierra, parte la roca y hiende el cielo. El Nargacuga Argénteo invoca un vendaval cortante, y el incauto no se da cuenta hasta que su cabeza cae de sus hombros. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Nargacuga común, aunque suele ser más grande. Como el Nargacuga Lunar, tiene zonas de pelaje y escamas blancas, pero en su caso forman rayas plateadas brillantes que también recorren las espinas de su cola. Sus garras, su pico y las cuchillas de sus alas tienen un brillante tono azulado. Su cola tiene más púas que la de su pariente y las mantiene siempre erizadas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es más rápido y fuerte que el Nargacuga común y algo más hábil lanzando las púas de su cola. Su rasgo más temible, que le ha valido el apodo de «Sombra Blanca Cortavientos», son las ondas cortantes que genera con los coletazos más rápidos y potentes: atraviesan las defensas de sus enemigos y les abren heridas profundas que sangran sin parar."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.617,21 cm",
+    "±2.127,91 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en la Isla Desierta, los Picos Nublados, la Jungla, la Fronda Arcaica, el Pináculo Sagrado y la Torre, entornos boscosos o montañosos como los de su pariente.",
+   "iconos": [
+    "eyes",
+    "mountain",
+    "rain",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es más agresivo que el Nargacuga común y, a diferencia de él, prefiere atacar a distancia con sus ondas cortantes. El Gremio lo considera una gran amenaza y solo permite cazarlo a cazadores experimentados con una licencia especial."
+ }
+]

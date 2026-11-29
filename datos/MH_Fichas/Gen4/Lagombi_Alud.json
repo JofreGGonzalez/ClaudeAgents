@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Lagombi Alud",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lagombi Baron de nieve.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Snowbaron_Lagombi_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El forajido de las tierras heladas: el Lagombi Alud se desliza alegremente por todo el territorio que ha reclamado como suyo. Sus juegos, sin embargo, pueden acabar con un pueblo más sepultado bajo una avalancha. Un enemigo peligroso para el que se necesita una licencia especial.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Lagombi común, aunque de mayor tamaño. Su pelaje es más largo en las patas, la cola y el lomo, y se oscurece hasta un tono marrón en la mitad inferior del cuerpo y a lo largo de la espalda; su peto ventral es morado. El pelo de sus antebrazos ha crecido tanto que tapa las placas que los protegen. Sus orejas son más largas y duras, y acaban en una punta ovalada en lugar de trapezoidal."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más fuerte que el Lagombi común: levanta montones de nieve mayores que su propio cuerpo y los arroja contra sus atacantes. Se desliza sobre la barriga con más velocidad, potencia y control que su pariente, levantando tanta nieve y hielo a su paso que congela a quienes están cerca. Su cuerpo es tan pesado que algunos de sus ataques provocan temblores."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±607,52 cm",
+    "±799,36 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las mismas regiones heladas que el Lagombi común, como las Cimas Árticas y el Canal Helado, aunque se le ve mucho menos; en raras ocasiones aparece en la Zona Polar.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es un forajido que se adueña de un territorio y lo recorre deslizándose con desenfado, como si jugara. Sus juegos son peligrosos para los humanos: puede provocar avalanchas que sepultan pueblos enteros. Por eso el Gremio solo permite cazarlo a cazadores avanzados con una licencia especial."
+ }
+]

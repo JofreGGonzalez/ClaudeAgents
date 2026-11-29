@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Arkveld",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Arkveld.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Arkveld_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un monstruo conocido en la comisión como el «Espectro Blanco». Cuentan que de sus alas salen unos apéndices parecidos a cadenas. Considerado extinto hace mucho tiempo, se desconoce la naturaleza de esta especie.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern volador de aspecto lúgubre y estructura parecida a la del Seregios. Su cuerpo pálido está protegido por escamas grises y placas, y un denso pelaje blanco le cubre el cuello, la cola y las pequeñas membranas de las alas, lo que le da el nombre de «Espectro Blanco». Tiene cuernos de carnero que se curvan hacia abajo como colmillos, una mandíbula acorazada y patas con dos dedos hacia delante y dos hacia atrás. De las muñecas le salen los cadenáculos: dos tendones con filas de huesos que acaban en cuchillas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Blande los cadenáculos como látigos o como enormes espadas, los extiende para golpear a distancia y atrapa a sus rivales con ellos para absorber su energía elemental, que convierte en energía draco. Cargados, se dividen en dos pares y causan explosiones de draco al golpear. Es ágil y acrobático; también embiste con los cuernos, muerde y estira la cola hacia atrás. Vuela pese a sus escasas membranas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.483,22 cm",
+    "±2.083,17 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo existe en las Tierras Prohibidas, donde aparece como invasor en todas sus regiones: Llanos Barlovento, Bosque Escarlata, Cuenca Oleosa, Acantilados del Témpano y Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "forest",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Se creía extinto, pero la especie resurgió cuando un Arkveld Guardián absorbió energía suficiente para volver a su forma original y fértil. Desde entonces es un superdepredador nómada y agresivo sin enemigos naturales: desafía a Rey Dau, Uth Duna y Nu Udra y absorbe la energía de monstruos menores. En reposo limpia sus cadenas con dientes y garras, y a veces las arrastra en círculos por el suelo, quizá para detectar energía."
+ }
+]

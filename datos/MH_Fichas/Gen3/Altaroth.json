@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Altaroth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Altaroth.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Altaroth.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Insectos que habitan en muchas zonas. Absorben fruta, setas y miel y las llevan al nido. Luego pueden recogerse estos materiales de sus abdómenes hinchados, cuyos colores están relacionados con la sustancia que llevan dentro.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a hormigas gigantes, con grandes mandíbulas, un tórax amarillo en forma de collar y potentes patas traseras de color verde. Su abdomen, gris y muy flexible, funciona como un saco de almacenamiento: al llenarse de alimento se hincha y cambia a verde, azul, amarillo, blanco o marrón según la sustancia que haya absorbido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Absorben setas, bayas y miel con unas mandíbulas especializadas y los guardan en el abdomen hasta llegar al nido. Para defenderse muerden con sus grandes mandíbulas y disparan desde el abdomen un líquido amarillo verdoso, un ácido fórmico que debilita temporalmente la defensa de quien lo recibe. Si muere con el abdomen lleno, este conserva lo que transportaba."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±239,1 cm"
+   ],
+   "debilidades": [
+    "Veneno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pueden vivir en casi cualquier entorno: se han visto en islas, bosques inundados, llanuras arenosas, picos neblinosos y volcanes.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "mountain",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Como las hormigas, viven en colonias subterráneas lideradas por una reina. Salen del nido en pequeños grupos para recoger los recursos cercanos y vuelven para abastecer a la colonia. Los obreros, más pequeños, recolectan; los soldados, más grandes, atacan a cualquier intruso. Ante una amenaza, los que van cargados huyen al nido y los demás se enfrentan al intruso."
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Hermitaur Pétreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Hermitaur Puño de Piedra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGen-Stonefist_Hermitaur_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "El Hermitaur Pétreo es un Daimyo Hermitaur con una gigantesca pinza izquierda que le sirve también de robusto escudo negro. Su armadura hace pedazos las armas y desvía los disparos, que acaban acribillando al propio cazador. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Daimyo Hermitaur común, aunque mucho más grande y de un intenso color azul morado en el cuerpo, las patas y las pinzas. Sus antenas son más largas, y el cráneo de Monoblos que lleva a la espalda como concha también es enorme. Su rasgo más llamativo es la pinza izquierda, superdesarrollada, con grandes púas en los bordes y extremadamente dura, que funciona como un escudo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su gran pinza es tan dura que las armas rebotan en ella y los proyectiles salen despedidos, salvo cuando se ablanda y suelta vapor tras caer derribado. La fuerza de sus golpes depende de la pinza con que ataque, y los de la gigante son devastadores. Lanza un chorro de agua más potente que el de su pariente, pero ataca sobre todo con placajes, saltos y embestidas con el cuerno de Monoblos, en el que puede acumular energía para barrer a sus enemigos."
+   }
+  ],
+  "ficha": {
+   "clase": "Carapaceon",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.449,89 cm",
+    "±1.793,68 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado sobre todo en la Isla Desierta, pero también en zonas desérticas como el Desierto y las Dunas, en la Isla Ingel y en la Torre.",
+   "iconos": [
+    "beach",
+    "desertRound",
+    "volcano2",
+    "tower"
+   ]
+  },
+  "comportamiento": "Se protege tras su enorme pinza como un guerrero tras su escudo y, cuando está en guardia, de vez en cuando se asoma para vigilar a su alrededor. Si no está enfurecido es capaz de excavar para escapar de las trampas. Por su fuerza, el Gremio solo permite cazarlo a cazadores avanzados con una licencia especial."
+ }
+]

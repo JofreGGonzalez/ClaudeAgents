@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Goss Harag",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Goss Harag.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Goss_Harag_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Monstruo nativo de climas gélidos. Su pelaje espeso lo protege del frío inclemente mientras vaga por los páramos nevados en busca de presas. Inhala el aire helado para congelar sus fluidos corporales y forma con ellos cuchillas de hielo en los brazos. Cuando se enfurece, se pone rojo y se vuelve extremadamente peligroso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una gran bestia con colmillos con rasgos de oso, de yeti y del namahage, un demonio del folclore japonés. Un pelaje lanudo blanco y marrón le cubre casi todo el cuerpo, pero la cara y los antebrazos están protegidos por una gruesa piel escamosa azul pálido que se vuelve roja al enfurecerse. Tiene pequeños ojos amarillos brillantes, un hocico respingón, cuatro cuernos romos como de hielo y patas con escamas negras; las delanteras, de dedos largos y garras, le permiten caminar a cuatro patas o erguido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Inhala aire frío para congelar sus propios fluidos, que escupe en un aliento helado o usa para formar espadas y garrotes de hielo en los brazos. Con ellos encadena tajos y golpes demoledores y llega a lanzarlos como proyectiles. Su enorme fuerza y su peso le permiten derribar e inmovilizar a sus enemigos con golpes que crean ondas de choque, y pese a su volumen salta grandes distancias y acelera de golpe."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±643,25 cm",
+    "±906,04 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita regiones heladas como las desoladas Islas Heladas, y también se encuentra en el Bastión y en las Fuentes Infernales; su pelaje le permite sobrevivir al frío extremo.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es un superdepredador agresivo que suele dominar los territorios helados donde se instala. Patrulla su territorio con frialdad calculadora, caza con frecuencia criaturas más pequeñas y se enfrenta con ferocidad a cualquier rival. Unos antiguos mensajes de las Islas Heladas hablan de exploradores que volvieron sin armas tras ver una sombra que portaba un cuchillo."
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Shara Ishvalda",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shara Ishvalda.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Shara_Ishvalda_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Misterioso dragón anciano capaz de manipular la propia tierra. La vibración de sus alas remodela el suelo y arrebata a los cazadores el terreno bajo sus pies.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene dos formas. Al principio aparece cubierto de rocas, arena y minerales, como una estatua gigantesca cuya cabeza apenas se distingue. Bajo ese caparazón oculta su verdadera forma: un dragón esbelto y atlético de piel como corteza y piedra, en tonos amarillos, morados, rosados y blancos, con dos grandes ojos normalmente cerrados, crestas en forma de corona y una cola formada por estructuras entrelazadas. En lugar de alas tiene apéndices como manos de cuatro dedos finos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Emite y controla vibraciones sónicas desde la punta de sus «alas» para descomponer y remodelar el suelo: crea arenas movedizas, excava la tierra como si fuera agua, provoca temblores y erupciones y dispara rayos supersónicos. Sus vibraciones pueden hundir masas de tierra y alterar biomas a gran distancia, y su «canto» trastorna a otros monstruos. Casi ciego, se orienta con un órgano en la frente. Su coraza de roca le sirve para defenderse y aplastar."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.910,91 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive casi siempre bajo tierra; se le descubrió excavando a lo largo del Torrente Eterno y reside en la Isla Origen, en el corazón del Nuevo Mundo.",
+   "iconos": [
+    "cave",
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Pasa la mayor parte de su vida enterrado, abriendo fisuras con las que absorbe la bioenergía que fluye por el Nuevo Mundo, y solo se muestra si se le perturba. Entonces intenta alejar al intruso protegido por su coraza; si la pierde, se vuelve hiperagresivo y no abandona la lucha ni malherido. Su canto atrajo a los Legiana y motivó la expedición al Arroyo de Escarcha. Sus poderes tectónicos lo convierten en una amenaza para continentes enteros."
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Barroth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Barroth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Barroth_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Normalmente se quedan bajo el barro, quizás para protegerse del calor, incluso atacan arrojando barro. Cargan frenéticamente contra todo aquello que perturbe sus barrizales.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern bruto bípedo que recuerda a un dinosaurio. Su cuerpo está cubierto de placas rígidas de color marrón anaranjado que lo protegen del duro clima del desierto. Tiene ojos pequeños y rojos, una boca llena de largos dientes en forma de clavija, garras toscas y patas anchas para no hundirse en el lodo. Lo más llamativo es la enorme cresta craneal en forma de pala, la «corona», en cuya parte superior se abren sus fosas nasales."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Gracias a la posición de sus fosas nasales puede sumergirse casi por completo en el barro fresco durante los días más calurosos. Usa la cabeza como una pala excavadora: embiste con furia ciega y aplasta con la corona todo lo que encuentra a su paso. También golpea con la cola y se sacude para lanzar el barro que lo cubre, que embarra a sus enemigos, dificulta sus movimientos y les provoca la plaga de agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.217,1 cm",
+    "±1.744,3 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Fuego",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Está adaptado a los desiertos cálidos, como los Llanos Arenosos o las Dunas, donde pasa la mayor parte del tiempo en los barrizales; en ocasiones visita zonas más frescas, como la Isla Desierta.",
+   "iconos": [
+    "desertRound",
+    "canyon2",
+    "beach"
+   ]
+  },
+  "comportamiento": "Aunque es dócil por naturaleza, se vuelve extremadamente territorial si se le molesta: primero lanza un rugido de advertencia y, si no basta, ataca sin descanso hasta acabar con la amenaza. Es insectívoro y derriba los hormigueros de los Altaroth para comerse a sus ocupantes. Se revuelca en la tierra y el barro para refrescarse y marca su territorio con lodo."
+ }
+]

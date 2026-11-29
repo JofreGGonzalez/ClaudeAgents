@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Gran Girros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gran Girros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Great_Girros_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Monstruo que se alimenta rapiñando los restos de comida que caen desde los Altiplanos Coralinos. Es el líder de las manadas de Girros y cuenta con unos enormes colmillos que paralizan a sus presas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es muy parecido a un Girros, pero mucho mayor y más robusto. Camina a cuatro patas como un varano y su cabeza recuerda a la de una cobra o una víbora, con ojos rojos y dos llamativas marcas amarillas. Está cubierto de escamas negras como el ónice, con franjas amarillas en la nuca. En el cuello tiene una capucha que, al abrirse, deja ver unos órganos rojizos parecidos a branquias, y de su boca sobresalen dos colmillos enormes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus colmillos están llenos de un veneno tan potente que un solo mordisco basta para paralizar a una presa del tamaño de un Radobaan; además, escupe un fluido amarillo paralizante. Durante el combate llama a los Girros para que acribillen a la víctima con mordiscos coordinados; si se le daña la capucha, pierde la capacidad de dirigirlos. Al contrario que los Girros, es inmune al trueno y débil al agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±937,30 cm",
+    "±1.316,44 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Valle Putrefacto, donde aprovecha la abundancia de cadáveres y restos caídos desde los Altiplanos Coralinos; también aparece en las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es un carroñero activo que busca constantemente cadáveres de los que alimentarse; como el Gran Jagras, regurgita parte de la comida para su manada. Lidera a los Girros del Valle y suele moverse con dos escoltas. Es sorprendentemente agresivo y se atreve incluso con el Odogaron, el depredador dominante de la zona, aunque este lo supera con facilidad en cuanto se libra de la parálisis."
+ }
+]

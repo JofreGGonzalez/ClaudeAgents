@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Capabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gowngoat.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Gowngoat_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros de colas peludas, de pelo color pizarra. Algunos estudiosos creen que les permiten hacerse una bola y pasar por rocas; otros, que sirven para ocultar y proteger a sus crías. Gentiles por naturaleza, viven en rebaños que huyen en bloque si se les ataca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son herbívoros cuadrúpedos con aspecto de oveja, aunque están inspirados en el takin, un bóvido de montaña del Himalaya. Su constitución recuerda a la de los Slagtoth. Lucen mechones de pelo marrón en el cuello y el lomo y una enorme cola larga y esponjosa, gris pizarra y blanca, que les cae como un vestido. Tienen orejas con largos mechones colgantes, una cresta en la frente con dos cuernos cortos y pezuñas hendidas; el centro del lomo y las patas delanteras están desnudos y cubiertos de escamas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen medios de ataque y ante el peligro huyen en lugar de luchar. Su defensa es su cola: se cree que pueden enroscarse con ella para hacerse una bola y confundirse con una roca a ojos de los depredadores, o bien usarla para cubrir y proteger a sus crías recién nacidas."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en pequeños rebaños en el Bastión, la región de tierras altas del reino de Elgado.",
+   "iconos": [
+    "mountain",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Son dóciles y gregarios: pasan la mayor parte del tiempo pastando o durmiendo en rebaño. Se asustan con facilidad y el grupo entero huye cuando se le ataca. Son la presa principal de los depredadores del Bastión."
+ }
+]

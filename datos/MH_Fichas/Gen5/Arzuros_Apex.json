@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Arzuros Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Arzuros Ápex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Arzuros_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un Arzuros tan poderoso que fue coronado Apex. Lleno de ira y terror por toda la eternidad, quizá por las cicatrices que cubren su cuerpo, arrasa con quien se interponga en su camino con sus colosales patas delanteras. La llamada de un Apex instila su furia atormentada en las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Arzuros común, pero, como todos los Apex, mucho más grande, con el cuerpo casi negro y el pelaje gris oscuro. Tiene los ojos rojos y el cuerpo surcado de cicatrices rojas, sobre todo en los brazos, que brillan cuando se enfurece. Al igual que el Arzuros Ámbar, ha desarrollado unas patas delanteras enormes. Su rugido es más gutural, con un timbre metálico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más fuerte que un Arzuros común: aplasta a sus presas con sus enormes zarpas, sus embestidas y cargas son especialmente destructivas y derriban defensas de un solo golpe y, enfurecido, golpea el suelo, lanza rocas y asesta zarpazos devastadores. Su rugido enfurece a los monstruos cercanos y atrae a otros para que le ayuden. Como su pariente, roba la miel que encuentra para comérsela."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita las tierras de Kamura, como el Templo Olvidado y el Bosque Inundado, y encabeza las hordas del Frenesí que asaltan la Fortaleza; también aparece en el Bastión.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca todo lo que ve. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y a incontables luchas, lo que le dio un poder y una furia enormes, pero vive en un estado constante de rabia y terror hacia el Ibushi; huyendo de él, lidera las hordas del Frenesí y destruye todo lo que se interpone."
+ }
+]

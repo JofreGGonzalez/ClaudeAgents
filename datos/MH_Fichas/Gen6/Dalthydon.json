@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Dalthydon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dalthydon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Dalthydon_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros que viven en rebaños y cambian de hábitat en respuesta a los cambios climáticos. Se crían como ganado y son fundamentales en la vida humana. Aunque suelen ser mansos, ante una amenaza adoptan una formación defensiva y embisten con sus corazas craneales.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a dinosaurios bípedos parecidos al Olorotitan, con rasgos de oveja: orejas largas, una densa lana blanca y parda sobre la piel gris y pupilas horizontales como las de las cabras. Tienen el hocico alargado y rectangular, una gran cresta craneal en forma de escudo y cuernos en espiral como los de un carnero. Las crías tienen la cresta sin desarrollar, no tienen cuernos y son de colores claros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su única arma es la coraza craneal, con la que embisten a los atacantes, de forma parecida a los Kestodon. Cuando el rebaño corre peligro, los adultos forman un frente defensivo para proteger a las crías. Su lana y su leche son muy apreciadas por los humanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Alternan entre los Llanos Barlovento y el Bosque Escarlata según la estación. En la aldea de Kunafa se crían como ganado.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "forest"
+   ]
+  },
+  "comportamiento": "Son dóciles y viven en rebaños pequeños que se desplazan según el clima. Son presa fácil de depredadores como el Gajios y el Doshaguma. En Kunafa se crían por su leche, con la que se elabora el famoso queso de la aldea, y por su lana. Por su diseño y su nombre parecen parientes cercanos de los Kestodon."
+ }
+]

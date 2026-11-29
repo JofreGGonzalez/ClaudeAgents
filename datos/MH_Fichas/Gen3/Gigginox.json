@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Gigginox",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gigginox.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Gigginox_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Wyverns que habitan en la Tundra. Aturden a las presas con veneno y luego congelan la carne en cuevas. Como viven en la oscuridad su vista está deteriorada. Detectan a las presas por el calor corporal. Son muy fértiles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerda al Khezu, pero es cuadrúpedo, ancho y aplanado, sin reservas de grasa ni venas visibles. Su piel elástica es blanca grisácea por encima, oscureciéndose casi hasta el negro al enfurecerse, y rojo oscuro por debajo. Cabeza y cola se parecen mucho y llevan manchas blancas con órganos luminosos morados que imitan ojos, igual que el vientre. Su boca, redonda como la de una sanguijuela, está llena de dientes afilados. Es la forma adulta del Giggi."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ciego, detecta a sus presas con un órgano sensible al calor corporal. Es mucho más ágil que el Khezu: se impulsa con las cuatro patas y la cola, trepa por paredes y techos y, desde ellos, puede atrapar a una víctima con la boca para devorarla. Su cuello y su cola se estiran hasta el doble de su longitud. Su arma principal es el veneno, que escupe o libera como niebla por los poros, y deposita con la cola sacos de Giggi o bolsas de veneno que estallan."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±982,8 cm",
+    "±1.266,7 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las frías y oscuras cuevas de hielo de la Tundra, cuyas paredes y techos recorre con facilidad.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un cazador sigiloso: aturde a sus presas con veneno y después congela su carne en el nido para conservarla; también se alimenta de los huesos acumulados en su cueva. Es extremadamente fértil y siembra todo su territorio de sacos de huevos de los que nacen los Giggi, que se dispersan por lugares oscuros y húmedos. Al excitarse cambia de color y partes de su cuerpo se endurecen."
+ }
+]

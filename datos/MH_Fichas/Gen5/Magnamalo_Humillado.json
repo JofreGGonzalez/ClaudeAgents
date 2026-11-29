@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Magnamalo Humillado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Magnamalo Humillado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Scorned_Magnamalo_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante del Magnamalo aún más retorcida y malvada. Lleno de odio, se le conoce como Magnamalo Humillado. Cuando se rodea de fuego infernal, crecen las cuchillas de sus brazos y su armadura se endurece, y a veces condensa este fuego para dar tajos con él, como si fuera una espada.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Magnamalo común, pero con las hojas de los brazos alargadas y dentadas de forma irregular, colmillos más grandes y placas dorsales más afiladas que se despliegan cuando se enfurece. Le faltan el cuerno y el ojo derechos, perdidos al parecer en combate (de ahí su nombre, que alude a su honor perdido), y su cuerpo, de un morado más oscuro y surcado de cicatrices rojas brillantes como las de los Apex, está siempre envuelto en un fuego infernal rosado y volátil."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Años de odio y de cicatrices de batalla le han dado una fuerza física superior y un dominio perfecto del fuego infernal, con ataques explosivos más complejos y de mayor alcance. Concentra el gas en sus hojas para encadenar tajos feroces o prolongar el alcance de sus golpes. En el cénit de su furia entra en un estado de «fuego infernal desatado»: parte de sus llamas se vuelven rojas y causan plaga de dragón."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.802,67 cm",
+    "±2.343,47 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Ronda los territorios de Kamura y Elgado: el Templo Olvidado, el Bosque Inundado, las Grutas de Lava, el Palacio Coralino y el Bastión.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo y violento que el Magnamalo común. Fiel a su título de «Malicia definitiva», ataca a cualquiera que invada su territorio y parece buscar activamente monstruos peligrosos para combatirlos y devorarlos; es capaz de abatir a muchos grandes depredadores y de igualar o superar a dragones ancianos. Kamura lo teme especialmente y envía cazadores en cuanto aparece."
+ }
+]

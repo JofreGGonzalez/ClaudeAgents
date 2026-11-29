@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Jhen Mohran Sagrado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Santificado Jhen Mohran.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Hallowed_Jhen_Mohran_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Subespecie de Jhen Mohran cuya apariencia se asemeja a la del cristal titilando en la oscuridad. Inspira tanto asombro y admiración que se rumorea que cazadores de todo el territorio vienen a observarlo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Jhen Mohran, por lo tanto, comparte casi todas sus características. Es algo más grande que la especie común y se diferencia sobre todo por su color: en lugar de la piel arenosa de su pariente, su cuerpo está cubierto de mineral de baticita y de cristales valiosos de un violeta intenso, que le dan el aspecto de un cristal que titila en la oscuridad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es aún más fuerte y temible que el Jhen Mohran común: resiste más daño y golpea con más fuerza. Como su pariente, nada a través de la arena, embiste lateralmente, salta por encima de lo que encuentra a su paso y aplasta con su enorme papada; además, es capaz de expulsar un enorme túnel de arena por la boca, un ataque exclusivo de esta subespecie."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±11.161,9 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Jhen Mohran común, recorre las dunas del Gran Desierto, el único lugar donde se ha avistado.",
+   "iconos": [
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es relativamente tranquilo, pero contraataca a los surcadunas que lo atacan, pues los ve como posibles rivales. Es aún más venerado y valioso que su pariente por los minerales y cristales que lo cubren, y la noticia de un avistamiento atrae a cazadores de todo el territorio."
+ }
+]

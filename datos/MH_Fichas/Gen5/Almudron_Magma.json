@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Almudron Magma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Almudron Magma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Magma_Almudron_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "A diferencia del Almudron común, el Almudron Magma vive en las Grutas de Lava y manipula magma en lugar de barro. Segrega un líquido especial que funde el suelo y le permite moverse libremente bajo tierra. Es muy agresivo y ataca sin tregua a quien pise su territorio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Almudron, por lo tanto, comparte casi todas sus características. Se diferencia de él por su coloración gris azulada y carmesí, con un brillo rojo que asoma por las juntas de su caparazón, ennegrecido como la roca volcánica. Es algo más pequeño que el Almudron común. Su cola, recubierta de lava en vez de barro, acumula magma para atacar, y al enterrarse partes de su cuerpo brillan con un naranja incandescente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca con más frecuencia que el Almudron común: con su cola esparce magma por el suelo y lanza olas de lava. Segrega un líquido que funde el terreno y le permite sumergirse en el suelo volcánico, lo que calienta y ablanda algunas partes de su cuerpo. Levanta pilares de magma y roca que acaban estallando y, como su pariente con el barro, forma con la cola una bola de magma que usa como maza y que explota al chocar contra el suelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.478,94 cm",
+    "±3.341,18 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en las Grutas de Lava, donde se sumerge en el suelo volcánico como su pariente en el lodo.",
+   "iconos": [
+    "volcanic",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es muy agresivo: ataca con una furia implacable a cualquiera que invada su territorio, incluidos los Uroktor que comparten su hábitat."
+ }
+]

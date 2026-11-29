@@ -1,0 +1,1964 @@
+[
+ {
+  "nombre": "Bégimo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Behemoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Behemoth_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una poderosa bestia llegada de otro mundo, apodada el «Rey de las Bestias». Sus enormes cuernos y su porte musculoso desafían a la naturaleza, y su poder no tiene parangón en el reino animal.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una criatura de otro mundo: un coloso cuadrúpedo de piel morada, casi sin pelo salvo una melena de pelo negro y erizado en el lomo. Su torso y sus patas delanteras son desmesuradamente musculosos, mientras que las traseras lo son menos. Su cabeza, vagamente canina, lleva un par de cuernos afilados y unos penetrantes ojos azules que nunca se cierran. Su gruesa cola termina en largos pelos como púas. Cuando fija a un enemigo, sus ojos y su cuerpo brillan en rojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Además de una fuerza física excepcional, con la que embiste, da zarpazos, cabezazos y agarres que causan sangrado, es uno de los poquísimos seres del mundo de Monster Hunter capaces de usar magia auténtica: invoca tornados, rayos, meteoritos y cometas, hace estallar el suelo y se cura a sí mismo. Su conjuro más temible, el Eclipse Meteoro, abate a cualquiera que no se resguarde tras una roca. Tiende a fijarse en el enemigo que más le hostiga."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±3.423,65 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó al Nuevo Mundo a través de una brecha y cayó como un meteorito en el Lecho de los Ancianos, la única región donde se le ha visto.",
+   "iconos": [
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es increíblemente agresivo e irascible; no se sabe si por su hostilidad natural, por la agitación de haber sido arrastrado de repente al Nuevo Mundo o por ambas cosas. En su llegada se le vio con un Dodogama entre las fauces. En su mundo de origen es una de las criaturas más temibles, por su fuerza, sus conjuros y los ataques que desata al morir."
+ },
+ {
+  "nombre": "Gaismagorm",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gaismagorm.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Gaismagorm_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un monstruo descomunal que vive en las profundidades más oscuras desde la antigüedad y excava con sus antebrazos pétreos. Vive en simbiosis con los Qurio y se alimenta de su fuerza vital; cuando escoge dónde anidar, abre un enorme cráter hasta la superficie por el que salen los Qurio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano colosal, de tamaño y estructura similares al Gogmazios. Avanza con sus enormes y diestros antebrazos, desarrollados a partir de las alas como en los Magala, mientras arrastra sus patas traseras, casi vestigiales. Su caparazón azulado emite un brillo celeste por la boca, los brazos y el lomo, y sobre él crecen grandes cristales rojos con la energía de los Qurio. Tiene dos cuernos retorcidos como de cabra, una boca que al abrirse forma un pentagrama invertido y una cola acabada en grandes ganchos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es el verdadero anfitrión de los Qurio: manipula la energía que le aportan para lanzar bolas de fuego explosivas por la boca y los conductos de los brazos, propulsarse, disparar rayos que provocan réplicas en el suelo y hacer llover cristales rojos explosivos. Dirige enjambres de Qurio y se cubre con una armadura de Qurio cristalizados que desprende al enfurecerse. Su fuerza le permite excavar, trepar y lanzar rocas; aspira con violencia y ruge con tal fuerza que hiere."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±4.807,54 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es un dragón subterráneo que vive en las profundidades; su nido está en las profundidades del Abismo Cavernoso, un enorme cráter que él mismo abrió hacia la superficie.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Existe desde tiempos antiguos y solo era conocido en los mitos como el «Archidemonio del Abismo». Excava hasta encontrar un nido y abre un agujero para que los Qurio salgan a alimentarse de los monstruos; mientras, aguarda aletargado su energía y emerge cuando tiene suficiente. Es hostil con toda forma de vida salvo los Qurio y la consume sin medida, lo que lo convierte en una amenaza calamitosa para Elgado y su reino."
+ },
+ {
+  "nombre": "Ibushi de Viento",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ibushi la Serpiente Viento.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Wind_Serpent_Ibushi_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "¿Dónde está mi reina? ¿Dónde está mi señora?\nSoy tempestad encarnada y desataré furia asoladora\npara encontrarnos por fin en el filo de la aurora.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el macho de la especie de la Narwa de Trueno, inspirado en el fūjin, el dios del viento japonés. Tiene un cuerpo largo de leviatán, brazos desarrollados, patas traseras como aletas y fauces dobles que se abren en varias partes. Su piel lisa está adornada por una coraza dura, espinosa y azul clara, con cuernos estrechos que apuntan hacia arriba y hacia delante. En los brazos, el lomo, el pecho y la cola tiene sacos de viento marcados por «branquias» luminosas. Es la menor de las dos serpientes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus sacos producen un gas especial que expulsa por las branquias para volar libremente, incluso boca abajo, y controlar el viento. Combinado con el elemento dragón que genera, lanza ráfagas de viento dracónico, un chorro de aire a presión por la boca, tornados y corrientes ascendentes que lanzan por los aires a sus enemigos, y levanta rocas para arrojarlas. Es también muy fuerte físicamente y allí donde va desata tormentas que arrancan árboles y arrasan el paisaje."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.068,6 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Surca los cielos sin rumbo fijo en busca de su pareja; se le ha visto sobre la Fortaleza y en el Palacio Coralino, donde se reúne con la Narwa.",
+   "iconos": [
+    "castle",
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Cada cincuenta años emerge para aparearse y vaga sin descanso buscando a su «reina», ajeno a todo lo demás salvo a lo que se cruce en su camino. Sus vientos aterrorizan a los monstruos, que huyen en masa hacia Kamura y causan el Frenesí; los pocos que sobreviven a sus tormentas se convierten en monstruos Apex, que aun así le temen. Al reunirse con la Narwa custodia el nido y le cede su fuerza vital, lo que probablemente le cuesta la vida.",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 104.5,
+    "w": 92.0,
+    "h": 39.0,
+    "align": "1",
+    "pt": "11"
+   }
+  }
+ },
+ {
+  "nombre": "Kulve Taroth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kulve Taroth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Kulve_Taroth_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una dragona anciana que se protege con un manto de metal reluciente sobre sus escamas. Parte de ese metal precioso procede de las armas de los cazadores que intentaron abatirla. Su ecología y su coraza varían en cada avistamiento, lo que exige una investigación a fondo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano gigantesco, cuadrúpedo y con aspecto de lagarto, de postura parecida a la del Gran Jagras. Todo su cuerpo está cubierto por un hermoso manto de oro que forma grandes bloques en el lomo y una larga cola de material acumulado. Su rasgo principal son dos enormes cuernos en espiral, como de carnero, que bajo el oro parecen de lapislázuli. Sin el manto, sus escamas son doradas y negras con zonas como esmeraldas, y sus ojos recuerdan a los de un carnero o una rana."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Exhala grandes cantidades de aire sobrecalentado, capaz de fundir el oro al instante, con el que lanza un rayo ígneo que convierte el suelo en zonas ardientes y hace llover oro fundido desde el techo. Ataca con mordiscos, zarpazos y cargas, y se entierra para reaparecer en otro punto. El peso de su manto la vuelve lenta y deliberada, pero cuando se desprende de él se mueve con una velocidad y una fuerza asombrosas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.573,25 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cree que su nido está en las profundidades de las Cavernas de El Dorado, unas grutas cuajadas de oro bajo el Nuevo Mundo.",
+   "iconos": [
+    "cave"
+   ]
+  },
+  "comportamiento": "Su ecología es un misterio. La descubrió la Primera Flota, y su manto contiene reliquias antiguas que pueden restaurarse como armas, aunque se desconoce de dónde las obtiene. Al principio es dócil y apenas ataca, pero se vuelve cada vez más agresiva al ser hostigada, y al perder su manto ataca con toda su fuerza. Si no se la acosa lo suficiente, huye."
+ },
+ {
+  "nombre": "Malzeno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malzeno.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Malzeno_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón recubierto de elegantes escamas plateadas. Ataca a su presa por la espalda y de noche para extraerle la energía vital con los Qurio. Aunque tiene un aspecto casi regio, tras extraer energía puede tornarse de un agresivo y sangriento color carmesí: esta forma, temida por muchos, se conoce como Sanguinación.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Inspirado en los vampiros europeos, tiene la silueta de un dragón europeo, parecida a la del Velkhana, con escamas oscuras y plateadas y enjambres de Qurio, pequeñas criaturas voladoras parecidas a sanguijuelas, en el cuello, el pecho y las patas delanteras. Sus alas, grises por encima y rojas por debajo, rematan en una gran garra, y puede envolverse en ellas como en una capa. Luce dos grandes cuernos dorados, una gorguera en el cuello y una cola acabada en tres puntas móviles. Al absorber energía, sus ojos y alas brillan y su cuerpo se oscurece."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vive en simbiosis con los Qurio: los dirige para drenar la vida de sus presas y dispara racimos de su energía, y muchos de sus golpes causan la plaga sangrienta, que merma poco a poco la salud. Exhala energía de dragón en rayos y ondas que provocan erupciones. Es muy acrobático y, pese a su delgadez, golpea con fuerza brutal; su cola puede levantar y lanzar a un Lunagaron. Se teletransporta tras cubrirse con las alas, y en la Sanguinación se mueve aún más rápido y sus ataques estallan."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.843,47 cm",
+    "±2.477,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su dominio principal son las ruinas del Bastión, en Elgado, pero también aparece en el Templo Olvidado y en las Grutas de Lava de Kamura.",
+   "iconos": [
+    "castle",
+    "volcanic",
+    "mountain"
+   ]
+  },
+  "comportamiento": "Es un dragón solitario, poderoso y agresivo. Caza Capabras o Slagtoth y envía a los Qurio a drenar su energía vital para rematarlas con la cola. Se adueñó del Bastión, al que atacó y convirtió en su dominio. Antaño fue pacífico y convivía con los humanos, pero, tras enfrentarse al Archidemonio del Abismo, quedó forzado a la simbiosis con los Qurio y cambió de forma."
+ },
+ {
+  "nombre": "Namielle",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Namielle.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Namielle_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano supuestamente capaz de controlar el agua y utilizarla como escudo. Ha sido avistado en contadas ocasiones, y los informes hablan de «explosiones de agua» y «luces brillantes». Su existencia permanece rodeada de misterio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano de aspecto anfibio que combina rasgos de manta raya, pez abisal y medusa. Sus enormes alas son negras por encima y azul claro por debajo, con franjas de bioluminiscencia irisada que palpitan sin cesar. Su cabeza, roja y azul, tiene dos crestas y largos bigotes como los de un pez gato, y sus patas son cortas, como las de una salamandra. Cuando se queda sin agua y se seca, su cuerpo adquiere un tono beis lechoso."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se recubre de una mucosa acuosa que produce absorbiendo agua y mezclándola con sus fluidos, y la dispara en chorros a presión. Planea por el aire como una manta raya sin batir las alas y, en tierra, se desliza sobre el agua que esparce. Un órgano especial genera electricidad con la que electrifica su cuerpo y hace estallar en vapor los charcos que ha creado. Su reserva de agua es limitada: si la agota, se seca y queda vulnerable."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Agua",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.822,94 cm",
+    "±2.560,31 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en el Nuevo Mundo, donde es el dragón anciano dominante de los Altiplanos Coralinos; también habita las Tierras Destino.",
+   "iconos": [
+    "coral",
+    "wave"
+   ]
+  },
+  "comportamiento": "Es aparentemente pasivo y solo lucha cuando se le provoca. Incluso amenazado, al principio se limita a intentar alejar a su agresor, hasta que se ve obligado a combatir con todas sus fuerzas."
+ },
+ {
+  "nombre": "Narwa de Trueno",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Narwa la Serpiente del Trueno.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Thunder_Serpent_Narwa_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "¡Mi rey, oh, mi rey! Venid deprisa.\nCon mi grácil relámpago partamos la tierra indivisa.\nCercenemos el cielo, desgajemos los terrenos.\nAlcancemos el paraíso entre vendavales y truenos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la hembra de una especie de dragón anciano formada por ella y el Ibushi de Viento, inspirada en el raijin, el dios del trueno japonés. Como el Amatsu, tiene un cuerpo largo de leviatán, brazos desarrollados, pequeñas patas traseras como aletas y una larga cola; sus fauces dobles se abren en varias partes. Es amarilla y naranja, con tentáculos dorados de la cabeza a la cola, dos grandes cuernos hacia atrás y un enorme saco dorado entre las patas traseras. Es la mayor de las dos serpientes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus vesículas de trueno moradas, en la cabeza, el pecho, el lomo, los brazos y la cola, generan y acumulan electricidad y crean el campo electromagnético con el que levita, incluso boca abajo, y eleva rocas y objetos metálicos a su alrededor. Prefiere atacar a distancia con descargas, anillos y rayos de energía morada, y su cuerpo electrificado abrasa a quien lo toca. Su carga crece durante el combate y su sola presencia desata violentas tormentas eléctricas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±3.875,05 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Aguarda a su pareja en el Palacio Coralino, un lugar remoto y elevado donde ambos dragones establecen su nido.",
+   "iconos": [
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Cada cincuenta años, ella y el Ibushi emergen para aparearse: él vaga buscándola mientras ella espera en el lugar que ha elegido. La perturbación que causan enloquece a otros monstruos y desencadena el Frenesí que asola Kamura. Es menos móvil que el Ibushi, pero más inteligente y agresiva. Ambos se comunican con ondas que algunos wyverianos perciben («resonancia»). Al aparearse, absorbe la bioenergía del Ibushi y se convierte en Narwa la Creadora.",
+  "maquetacion": {
+   "intro": {
+    "x": 46.0,
+    "y": 104.5,
+    "w": 92.0,
+    "h": 39.0,
+    "align": "1",
+    "pt": "11"
+   }
+  }
+ },
+ {
+  "nombre": "Narwa la Creadora",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Narwa la Creadora.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Narwa_The_Allmother_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Tras absorber la fuerza vital de su «rey», Narwa se ha transformado y se ha imbuido de un nuevo poder. Ahora posee el dominio del viento del Ibushi además de su propio control del rayo, y ansía aniquilarlo todo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es la forma que adopta la Narwa de Trueno tras aparearse. Su piel dorada se oscurece hasta un morado intenso, varias de sus vesículas de trueno y de sus colas se alargan como las del Ibushi y brillan en morado y rosa, y sus ojos alternan entre el amarillo y el rojo. En el saco de su vientre aparecen ocho orbes dorados: sus huevos fecundados. Como en su forma normal, suele flotar boca abajo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al consumir la bioenergía del Ibushi hereda su control del viento y potencia el suyo sobre la electricidad. Sus anillos y esferas eléctricas son ahora más fuertes, rápidos y amplios, y se combinan con ráfagas de viento, torbellinos y vendavales que atraen o expulsan a sus enemigos. Su electromagnetismo es tan poderoso que levanta del suelo varios Dracomatadores enterrados y los hace girar a su alrededor antes de desatar una explosión devastadora."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±3.875,05 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Permanece en el Palacio Coralino, el lugar donde ella y el Ibushi formaron su nido y donde custodia sus huevos.",
+   "iconos": [
+    "coral",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es mucho más agresiva que en su forma normal: tras el apareamiento la mueve el instinto de proteger sus huevos fecundados y considera una amenaza a cualquier otro ser vivo, al que ataca y destruye sin vacilar. Su poder se tiene por legendario y sin rival en la región de Kamura: supera con facilidad al Magnamalo e incluso a dragones ancianos como el Teostra, el Kushala Daora o el Malzeno. Es el origen del Frenesí."
+ },
+ {
+  "nombre": "Nergigante",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nergigante.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Nergigante_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un terrible dragón anciano que aparece cuando hay otros dragones ancianos en las cercanías. Erizado de afiladas púas, solo vive para sembrar la destrucción, y su asombroso poder de regeneración le permite recuperarse de las heridas casi al instante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano robusto, de aspecto demoníaco o de gárgola, con escamas negras y detalles morados y naranjas. Tiene dos enormes cuernos retorcidos como los de un toro, grandes alas de murciélago y unas patas delanteras muy desarrolladas que maneja de forma casi humana. Todo su cuerpo está cubierto de púas que vuelven a crecer al romperse: brotan blancas y blandas y, con el tiempo, se endurecen y oscurecen hasta volverse negras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Carece de poderes elementales: abruma a sus rivales con una fuerza y una velocidad extremas, con mordiscos, zarpazos, coletazos, cabezazos, embestidas y violentas caídas en picado. Su regeneración le permite ignorar el daño; las púas endurecidas potencian sus golpes y salen disparadas como metralla al quebrarse. Cuando todo su cuerpo está cubierto de púas negras, se eleva y se estrella contra el suelo, rompiéndolas todas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.626,35 cm",
+    "±2.310,14 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viaja cada década al Nuevo Mundo durante la Migración de los Ancianos; se le ha visto en el Gran Desfiladero, el Torrente Eterno, el Lecho de los Ancianos y el Yermo de Agujas.",
+   "iconos": [
+    "canyon1",
+    "volcanic",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo: lucha aunque se dañe a sí mismo y se vuelve más feroz cuanto más herido está. Ataca todo lo que ve, pero se ensaña sobre todo con otros dragones ancianos, a los que caza y devora para obtener energía; por eso perseguía al Zorah Magdaros, y se cree que es la forma que tiene la naturaleza de mantenerlos a raya. Vence al Kushala Daora, al Teostra y a la Lunastra."
+ },
+ {
+  "nombre": "Safi'jiiva",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Safijiiva.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Safijiiva_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "La forma adulta del Xeno'jiiva. Es capaz de absorber la energía de su entorno, tanto para curarse como para transformar el ecosistema a su antojo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran dragón rojo que, a diferencia de su forma juvenil, ya no tiene un aspecto sobrenatural y recuerda a un dragón occidental clásico. Sus escamas, rígidas y extraordinariamente resistentes, son rojas con detalles oscuros en los cuernos, las patas, las púas y el borde de las alas; las membranas y el vientre son de color tostado. Una hilera de púas le recorre del cuello a la punta de la cola. Mantiene los brazos flexionados y el pecho pegado al suelo, por lo que parece más pequeño de lo que es."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lleva al extremo el control de la bioenergía del Xeno'jiiva: la absorbe libremente de su entorno para potenciarse y regenerar casi al instante sus heridas, y la descarga en explosiones, rayos que saturan el suelo y barridos de gran alcance. Su ataque definitivo, el Zafiro del Emperador, es una esfera de energía azul que estalla y arrasa toda la zona. Al límite entra en un estado supercrítico, más agresivo pero con la piel reblandecida."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón",
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.799,78 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra en el Valle Remoto, un rincón aislado de las Tierras Destino donde un Xeno'jiiva logró mudar las veces suficientes para alcanzar la madurez.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es violento con cualquiera que se le acerque, aún más que su forma juvenil, pero mucho más inteligente y calculador: prefiere atacar a distancia, anticipa los movimientos de sus rivales y se centra en la mayor amenaza. Drena la energía de la tierra sin importarle lo que le rodea, hasta el punto de remodelar o destruir ecosistemas enteros, y cuando agota una zona busca otra. Algunos lo consideran un «ser perfecto»."
+ },
+ {
+  "nombre": "Shara Ishvalda",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shara Ishvalda.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Shara_Ishvalda_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Misterioso dragón anciano capaz de manipular la propia tierra. La vibración de sus alas remodela el suelo y arrebata a los cazadores el terreno bajo sus pies.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tiene dos formas. Al principio aparece cubierto de rocas, arena y minerales, como una estatua gigantesca cuya cabeza apenas se distingue. Bajo ese caparazón oculta su verdadera forma: un dragón esbelto y atlético de piel como corteza y piedra, en tonos amarillos, morados, rosados y blancos, con dos grandes ojos normalmente cerrados, crestas en forma de corona y una cola formada por estructuras entrelazadas. En lugar de alas tiene apéndices como manos de cuatro dedos finos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Emite y controla vibraciones sónicas desde la punta de sus «alas» para descomponer y remodelar el suelo: crea arenas movedizas, excava la tierra como si fuera agua, provoca temblores y erupciones y dispara rayos supersónicos. Sus vibraciones pueden hundir masas de tierra y alterar biomas a gran distancia, y su «canto» trastorna a otros monstruos. Casi ciego, se orienta con un órgano en la frente. Su coraza de roca le sirve para defenderse y aplastar."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.910,91 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive casi siempre bajo tierra; se le descubrió excavando a lo largo del Torrente Eterno y reside en la Isla Origen, en el corazón del Nuevo Mundo.",
+   "iconos": [
+    "cave",
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Pasa la mayor parte de su vida enterrado, abriendo fisuras con las que absorbe la bioenergía que fluye por el Nuevo Mundo, y solo se muestra si se le perturba. Entonces intenta alejar al intruso protegido por su coraza; si la pierde, se vuelve hiperagresivo y no abandona la lucha ni malherido. Su canto atrajo a los Legiana y motivó la expedición al Arroyo de Escarcha. Sus poderes tectónicos lo convierten en una amenaza para continentes enteros."
+ },
+ {
+  "nombre": "Vaal Hazak",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Vaal Hazak.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Vaal_Hazak_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano de aspecto grotesco que habita en lo más profundo del Valle Putrefacto. Utiliza los letales efluvios del valle en lo que parece ser una relación simbiótica.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano largo y esbelto, de tamaño similar al Teostra o al Kushala Daora. Sus escamas plateadas o verdosas quedan ocultas bajo un manto carnoso y rojizo de carne en descomposición, sujeto por púas en forma de gancho, que también le cubre las alas. Su rasgo más extraño es su mandíbula inferior doble, cada mitad armada con larguísimos colmillos como los de un pez abisal. Tiene ojos rojos, dos marcas amarillas brillantes en la cabeza y garras en forma de hoz en los dedos y las alas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se envuelve en el efluvio, un miasma que absorbe la vida y debilita la fuerza y la resistencia de quien lo acumula. Lo lanza en un chorro concentrado por la boca o lo extiende como una nube tóxica, incluso desde el aire, y puede reabsorberlo de sus víctimas para curarse mientras las mata. Ataca con cargas, mordiscos y coletazos; pese a su tamaño es ágil y da grandes saltos. Aunque tiene alas, rara vez vuela."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.843,95 cm",
+    "±2.598,30 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita lo más profundo del Valle Putrefacto, cuyo vapor letal aprovecha en una aparente simbiosis y entre cuyos osarios se entierra.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Vive en solitario y no permite que otros monstruos invadan su territorio: no siempre reacciona ante un cazador, pero se vuelve agresivo en cuanto se encuentra con un monstruo grande, y vence al Odogaron. Se alimenta de criaturas infectadas por el efluvio y suele enterrarse entre los montones de huesos del valle."
+ },
+ {
+  "nombre": "Velkhana",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Velkhana.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Velkhana_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un dragón anciano que congela todo lo que encuentra. Según la leyenda, controla el frío y con su aliento helado hace surgir de la nada enormes agujas de hielo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón de aspecto clásico, con el cuerpo esbelto y erguido de dragones ancianos como el Kushala Daora. Sus escamas y su caparazón tienen un brillo cristalino único, en tonos azules y morados, y su cabeza luce una corona de pequeños cuernos como una tiara. Suele cubrirse con una armadura de finas agujas de hielo que forma un cuerno en su cabeza y protege sus alas, patas y cola, larga y flexible como una lanza. Sus escamas de cristal son, en realidad, magma enfriado de golpe."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Controla el frío gracias a sus escamas cargadas de mineral: exhala un fluido superenfriado que se congela al instante, con el que lanza rayos de hielo, levanta muros y espinas que estallan y forma su armadura. También dispersa nubes heladas que congela de golpe para hacer llover bloques de hielo. Es ágil y escurridizo, y apuñala desde varios ángulos con su cola de lanza; si se la cortan, se fabrica otra de hielo."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±2.336,45 cm",
+    "±3.245,06 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Aunque domina el hielo, recorre el Viejo y el Nuevo Mundo, desde bosques y tundras hasta desiertos y volcanes, sin que su armadura se derrita; necesita zonas volcánicas para formar sus escamas.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "volcanic",
+    "lakeRound",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Hasta hace poco se le tenía por un mito. Como muchos dragones ancianos, es muy territorial y ataca con saña a los intrusos; congela a criaturas más pequeñas y a sus rivales y deja sus cadáveres helados en su dominio como advertencia. Se descubrió que mudaba sus escamas en el Lecho de los Ancianos."
+ },
+ {
+  "nombre": "Xeno'jiiva",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Xenojiiva.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Xenojiiva_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Una nueva especie descubierta en las profundidades del Lecho de los Ancianos. Ni su relación con los demás dragones ancianos ni su ecología están claras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gigantesco dragón anciano cuadrúpedo de aspecto sobrenatural. Partes de su cuerpo emiten un brillo azul etéreo que hace que su piel parezca cristalina y translúcida, y su pecho resplandece en rojo y naranja al enfurecerse. Sus enormes alas, como las de una mariposa, tienen los bordes deshilachados, y sus largas patas acaban en garras parecidas a manos. Además de sus dos ojos, tiene seis órganos sensoriales naranjas a lo largo de los cuernos. Al madurar y mudar incontables veces, se convierte en un Safi'jiiva."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Antes de nacer hiberna en un capullo y atrae hasta él a dragones ancianos moribundos para absorber su bioenergía. Tras eclosionar, la libera como una llama azul que dispara en ráfagas explosivas o rayos concentrados que funden el suelo y causan plaga de dragón o de fuego; su cuerpo genera un calor enorme. Aunque al principio es torpe, aprende rápido a dominar su poder. Al límite entra en un «estado crítico» en el que su energía se desborda en explosiones, pero queda más expuesto."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Dragón"
+   ],
+   "envergadura": [
+    "±4.509,10 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra únicamente en la Confluencia de Destinos, en lo más hondo del Lecho de los Ancianos, donde converge la bioenergía que fluye por todo el Nuevo Mundo.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo desde el instante en que sale del capullo y posee un poder inmenso desde su nacimiento, aunque lo descarga sin control y puede agotarse. Se cree que es la razón por la que los dragones ancianos migran al Nuevo Mundo: su bioenergía sirve para incubarlo. Era totalmente desconocido para el Gremio."
+ },
+ {
+  "nombre": "Zorah Magdaros",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zorah Magdaros.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Zorah_Magdaros_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un dragón anciano que surge de la tierra como un volcán. La Comisión de Investigación aún no ha averiguado ni hacia dónde se dirige ni por qué.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un colosal dragón anciano semiacuático del tamaño de una montaña, cubierto de una piel rocosa, escombros y magma endurecido. Tiene rasgos de tortuga: un caparazón montañoso en el lomo bajo el que puede replegarse y una boca con pico. Camina a cuatro patas, con las traseras más grandes que las delanteras. De su caparazón brotan sin cesar fuego, humo y lava, como un volcán andante. Tiene tres núcleos de magma en el lomo y un cuarto en la cabeza, sus puntos débiles."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su tamaño y su piel rocosa le dan una fuerza y una resistencia increíbles: atraviesa fortificaciones y terreno sin dificultad y es prácticamente inmune a los ataques normales, salvo a armas de asedio como balistas, cañones o el Dracomatador. Expulsa magma sin cesar por los cráteres de su cuerpo, lo que le permite lanzar una lluvia de bombas de lava, escupir enormes chorros de magma y fuego y aplastar con el peso de sus patas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±25.764,59 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Cruzó el océano durante la Migración de los Ancianos y fue interceptado en el Gran Desfiladero y el Torrente Eterno, rumbo al Lecho de los Ancianos.",
+   "iconos": [
+    "wave",
+    "canyon1",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es relativamente dócil y suele ignorar las amenazas, aunque causa enormes destrozos con solo desplazarse; si se le enfurece, responde con todo su peso. A lo largo de su larga vida acumula minerales en el caparazón, parte de los cuales se funden en la lava que lo nutre. En realidad, se dirigía al Lecho de los Ancianos para morir, perseguido por el Nergigante."
+ },
+ {
+  "nombre": "Almudron Magma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Almudron Magma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Magma_Almudron_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "A diferencia del Almudron común, el Almudron Magma vive en las Grutas de Lava y manipula magma en lugar de barro. Segrega un líquido especial que funde el suelo y le permite moverse libremente bajo tierra. Es muy agresivo y ataca sin tregua a quien pise su territorio.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Almudron, por lo tanto, comparte casi todas sus características. Se diferencia de él por su coloración gris azulada y carmesí, con un brillo rojo que asoma por las juntas de su caparazón, ennegrecido como la roca volcánica. Es algo más pequeño que el Almudron común. Su cola, recubierta de lava en vez de barro, acumula magma para atacar, y al enterrarse partes de su cuerpo brillan con un naranja incandescente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca con más frecuencia que el Almudron común: con su cola esparce magma por el suelo y lanza olas de lava. Segrega un líquido que funde el terreno y le permite sumergirse en el suelo volcánico, lo que calienta y ablanda algunas partes de su cuerpo. Levanta pilares de magma y roca que acaban estallando y, como su pariente con el barro, forma con la cola una bola de magma que usa como maza y que explota al chocar contra el suelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±2.478,94 cm",
+    "±3.341,18 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en las Grutas de Lava, donde se sumerge en el suelo volcánico como su pariente en el lodo.",
+   "iconos": [
+    "volcanic",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es muy agresivo: ataca con una furia implacable a cualquiera que invada su territorio, incluidos los Uroktor que comparten su hábitat."
+ },
+ {
+  "nombre": "Anjanath Fulgúreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Anjanath Fulgúreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Fulgur_Anjanath_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Temido como el «wyvern de fauces de trueno», esta subespecie de Anjanath, extremadamente adaptable, electrifica sus fauces y su membrana dorsal con cada golpe, que se vuelven así aún más poderosos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Anjanath, por lo tanto, comparte casi todas sus características, con el aspecto de un dinosaurio depredador. Se diferencia de él por su pelaje blanco brillante, que lo camufla en la nieve, su piel gris claro y su cabeza de un naranja vivo, con franjas gris oscuro de la cabeza a la cola. Sus «alas» dorsales ocultas son grises por fuera y de un azul violáceo por dentro; al cargarse, se cubren de chispas azules y su cresta nasal y el interior de su boca se iluminan con una luz azul."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como el Anjanath común, derriba a sus rivales con sus poderosas mandíbulas y patas, pero tiene una afinidad única por el trueno: un órgano especial de su cuerpo genera energía eléctrica que combina con su enorme fuerza física. No escupe fuego como su pariente: cuando está cargado, lanza a sus oponentes una mucosa conductora electrificada, y sus fauces y velas dorsales descargan electricidad con cada mordisco."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.481,81 cm",
+    "±2.008,68 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hogar es el Arroyo de Escarcha, cuya nieve le sirve de camuflaje, pero gracias a su gran capacidad de adaptación recorre casi todo el Nuevo Mundo.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "SnowMountainRedondo",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Usa su electricidad para defenderse y para cazar grandes presas, como los Popo. Con su fuerza bruta y su dominio del trueno es capaz de plantar cara a grandes depredadores como el Barioth o el Tigrex, y se impone sobre monstruos como el Tobi-Kadachi Vípero."
+ },
+ {
+  "nombre": "Arzuros Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Arzuros Ápex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Arzuros_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un Arzuros tan poderoso que fue coronado Apex. Lleno de ira y terror por toda la eternidad, quizá por las cicatrices que cubren su cuerpo, arrasa con quien se interponga en su camino con sus colosales patas delanteras. La llamada de un Apex instila su furia atormentada en las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Arzuros común, pero, como todos los Apex, mucho más grande, con el cuerpo casi negro y el pelaje gris oscuro. Tiene los ojos rojos y el cuerpo surcado de cicatrices rojas, sobre todo en los brazos, que brillan cuando se enfurece. Al igual que el Arzuros Ámbar, ha desarrollado unas patas delanteras enormes. Su rugido es más gutural, con un timbre metálico."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más fuerte que un Arzuros común: aplasta a sus presas con sus enormes zarpas, sus embestidas y cargas son especialmente destructivas y derriban defensas de un solo golpe y, enfurecido, golpea el suelo, lanza rocas y asesta zarpazos devastadores. Su rugido enfurece a los monstruos cercanos y atrae a otros para que le ayuden. Como su pariente, roba la miel que encuentra para comérsela."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita las tierras de Kamura, como el Templo Olvidado y el Bosque Inundado, y encabeza las hordas del Frenesí que asaltan la Fortaleza; también aparece en el Bastión.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca todo lo que ve. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y a incontables luchas, lo que le dio un poder y una furia enormes, pero vive en un estado constante de rabia y terror hacia el Ibushi; huyendo de él, lidera las hordas del Frenesí y destruye todo lo que se interpone."
+ },
+ {
+  "nombre": "Barioth Cynodon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Barioth Cynodon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Frostfang_Barioth_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una variedad de Barioth capaz de lanzar un gélido ataque de aliento que ralentiza a sus presas. Ten cuidado: el ataque te puede congelar a ti también.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Barioth común, pero con rasgos de individuo veterano: un cuerpo más robusto y un pelaje más denso, que le cubre también la cara, la cabeza y el cuello. Sus colmillos, su rasgo más característico, ya no son ambarinos: están oscurecidos y completamente cubiertos de hielo en la parte delantera. Sus púas, garras y caparazón tienen un tono blanco azulado porque están recubiertos de escarcha."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lanza un aliento bajo cero, muy parecido al del Velkhana, que congela el suelo y levanta barreras de hielo para limitar los movimientos de sus rivales; quien los toca queda cubierto de hielo y entorpecido, momento que aprovecha para abalanzarse sobre él con un salto devastador. También escupe proyectiles de hielo explosivos. Conserva la potencia física del Barioth, aunque salta menos y recurre más a su aliento."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha avistado únicamente en el Arroyo de Escarcha, entre ventiscas oscuras y campos helados.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es un individuo que ha vivido muchos años en las zonas heladas del Nuevo Mundo, lo que le ha dado su pelaje denso y su poderoso aliento, y es más feroz que el Barioth común. Solo se conoce en estado templado. Aprovecha cualquier momento en que su presa queda atrapada por la escarcha para lanzarse sobre ella; enfurecido, puede repetir ese salto dos veces seguidas."
+ },
+ {
+  "nombre": "Bazelgeuse Magma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bazelgeuse Magma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Seething_Bazelgeuse_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante de Bazelgeuse cuyo cuerpo parece estar en ascuas, casi a punto de estallar. Sus escamas explosivas relucen con una luz azul pálida y arden aún más que las del Bazelgeuse; cuando brillan así, están tan calientes que podrían calcinar la propia tierra con su volátil fuerza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Bazelgeuse común, pero con un tono azul metálico y unas escamas que están siempre encendidas, con un brillo naranja intenso como el magma: su estado normal equivale al estado sobrecalentado de su pariente. Puede ir todavía más allá: su cabeza y su cola se ponen al rojo blanco y, en su punto de mayor volatilidad, sus escamas adquieren un brillo morado. Su rugido es mucho más gutural y ronco."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ha llevado sus escamas explosivas a un grado devastador: las lanza con solo sacudir la cabeza o la cola, sin necesidad de bombardear desde el aire, y como están siempre calientes no tiene que detonarlas con el cuerpo. En su segundo estado, las escamas brillan moradas, se adhieren incluso a las paredes y estallan con un enorme radio. Cuando todas brillan, se eleva, las esparce y se estrella con una explosión colosal. Prefiere combatir en tierra."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo",
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Bazelgeuse común, es un monstruo invasor que puede aparecer en casi cualquier zona del Nuevo Mundo, del Bosque Primigenio al Lecho de los Ancianos, y en Kamura y Elgado.",
+   "iconos": [
+    "volcanic",
+    "lakeRound",
+    "desertRound",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es tan agresivo como el Bazelgeuse común, o más, y mucho más peligroso por el amplio radio de sus explosiones; a veces ataca incluso a otros de su especie. Choca en disputas territoriales con el Deviljho, en las que ambos salen malparados, y es un depredador temido por otros monstruos grandes, como el Tetranadon."
+ },
+ {
+  "nombre": "Bishaten Sanguina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bishaten Naranja Sanguíneo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Blood_Orange_Bishaten_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie que debe su nombre a su pelaje rojizo. Curiosa por naturaleza, llega a acercarse a los asentamientos humanos. Guarda en su bolsa ventral piñas combustibles y escupe un aliento de fuego concentrado, aunque más peligrosas que el aliento son las piñas que prende con él.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Bishaten, por lo tanto, comparte casi todas sus características: aspecto simiesco con rasgos de pájaro, alas emplumadas en los brazos, cola acabada en una «mano» y bolsa en el vientre. Se diferencia de él por su plumaje y su pelaje, naranjas y negros en lugar de azules y blancos, con la punta de las alas y los mechones amarillos, el lomo blanco y la piel roja. Si el Bishaten se inspira en el tengu, esta subespecie parece basada en el daitengu o tengu rojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su gran diferencia es que escupe fuego. En lugar de caquis, lanza piñas muy explosivas que prende con su aliento o que estallan por el impacto; las hace girar a su alrededor como peonzas o las deja clavadas en el suelo como minas para detonarlas después. Conserva la agilidad acrobática de su pariente, maneja la cola con más destreza, encadenando varios golpes, y se sostiene sobre ella, posición en la que se le puede derribar."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±832,31 cm",
+    "±1.054,26 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su hábitat original es el Bastión de Elgado, pero se le ha visto también en el Templo Olvidado y los Llanos Arenosos, desplazado por la llegada de los Tres Señores.",
+   "iconos": [
+    "desertRound",
+    "mountain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es solitario y agresivo, curioso hasta el punto de acercarse a los asentamientos humanos, y conserva la astucia de su pariente: si se le provoca, responde con fuego, e incluso ataca a otros Bishaten y les lanza piñas explosivas por diversión. Es lo bastante fuerte como para empatar con un Almudron, pero debe cuidarse de amenazas como el Rathalos o el Gore Magala Caótico."
+ },
+ {
+  "nombre": "Diablos Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_DiablosApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Diablos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Diablos tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Sus cuernos increíblemente desarrollados hacen sus cargas aún más mortíferas, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Diablos común, pero, como todos los Apex, mucho más grande, con una coloración más oscura y sanguinolenta, con cierto brillo azulado. Se parece mucho al Diablos Sanguinario: tiene los ojos rojos y el cuerpo surcado de cicatrices que se iluminan cuando se enfurece o ataca. Sus cuernos son mucho más grandes y desarrollados que los de su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ataques son mucho más potentes que los de un Diablos común. Como el Diablos Sanguinario, excava en espiral bajo la arena, encadena varias embestidas seguidas y puede cargar en mitad de su rugido. Golpea el suelo con la cola y, enfurecido, lanza una carga masiva rematada con un giro devastador; su ataque final consiste en enterrarse y salir disparado destrozando todo a su paso. Su rugido enfurece a los monstruos cercanos y atrae a otros."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.157,39 cm",
+    "±2.838,67 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita los Llanos Arenosos de Kamura y las Fuentes Infernales, y encabeza las hordas del Frenesí que asaltan la Fortaleza.",
+   "iconos": [
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es tan brutal y agresivo como el Diablos Sanguinario o más, y ataca sin piedad todo lo que ve, en un estado de furia constante. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y vive dominado por la rabia y el terror hacia él, lo que le lleva a liderar las hordas del Frenesí. Al igual que los Diablos comunes, los Apex luchan entre sí."
+ },
+ {
+  "nombre": "Espinas Llameante",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Flaming Espinas.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Flaming_Espinas_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Espinas de colores algo más apagados que conserva la audacia de su pariente: los ataques corrientes no bastan para despertarlo. Su aliento contiene un veneno potente y un ácido denso que deteriora las armaduras; recibirlo de frente es una sentencia.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Espinas, por lo tanto, comparte casi todas sus características. Se diferencia de él por su caparazón marrón, con espinas, garras y cuernos de un rojo anaranjado intenso, y por sus ojos verdes. Cuando se enfurece, su cuerpo se cubre de venas brillantes, entre naranjas y amarillas, que se propagan por todo su cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce llamaradas más grandes y potentes que el Espinas común y resiste mejor el daño. En lugar de paralizar, su aliento contiene un ácido concentrado capaz de fundir la armadura de sus presas, además de veneno. Su capacidad más notable es cargar su aliento antes de liberarlo de golpe en una enorme explosión de fuego que esparce nubes tóxicas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.489,7 cm",
+    "±2.812,0 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en solitario en lo alto de la Torre y de la Arena Olvidada, y también se le encuentra en el Bastión, la Garganta y la Cima del Gran Bosque.",
+   "iconos": [
+    "tower",
+    "castle",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Como el Espinas común, es dócil y pasivo y solo ataca si se le provoca. Duerme gran parte del día y suele encontrarse en ese estado. Una vez enfurecido, en cambio, se muestra más agresivo que el Espinas común. Es lo bastante poderoso como para enfrentarse a dragones ancianos como el Teostra e incluso vencerlos."
+ },
+ {
+  "nombre": "Glavenus Acídico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Glavenus Acídico.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Acidic_Glavenus_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Glavenus que habita el Valle Putrefacto. Sobre su cola se ha cristalizado un fluido corrosivo que salpica ácido con cada mandoble.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Glavenus, por lo tanto, comparte casi todas sus características. Se diferencia de él por su cuerpo de tonos esmeralda y azul, con púas y cuernos gris oscuro, y por sus ojos rojo oscuro. Su cola suele estar cubierta de cristales amarillos de ácido; al rasparlos, aparece debajo una hoja azul apagado con forma de katana, más ligera que la cola en forma de espadón del Glavenus común."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Alterna entre dos estados: con la cola cubierta de cristales ácidos, más pesada, lucha como el Glavenus común y sus golpes dejan charcos corrosivos que reducen la defensa; tras afilarla y desprender los cristales, su cola ligera le permite tajos y estocadas mucho más precisos, además de amplios barridos. El ácido, muy rico en azufre, corroe al contacto; para afilar la cola, se la limpia con los colmillos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita el Valle Putrefacto, donde acumula ácido en su cola para defenderse y cazar; también aparece en las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "cave"
+   ]
+  },
+  "comportamiento": "Defiende con agresividad su territorio y se enfrenta en disputas con el Tigrex, el Tigrex Pardo, el Odogaron, el Odogaron Ébano y el Diablos. Recupera fuerzas alimentándose de Raphinos."
+ },
+ {
+  "nombre": "Legiana Aullador",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Legiana Aullador.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Shrieking_Legiana_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una variante de Legiana envuelta en escarcha blanca. Está especializada en congelar a sus presas con el intenso frío que emite para después lanzarse sobre ellas desde lo alto.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Legiana común en su estructura, pero de mayor tamaño, con marcas más grandes en las alas y unos órganos congelantes más desarrollados, que se extienden por la parte inferior de las alas y por la cola. Su coloración es negra en lugar de azul, y su pecho, su cola y los dibujos de sus alas están incrustados de hielo erizado de púas, que se puede quebrar para debilitar su poder."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al adaptarse al Arroyo de Escarcha, su dominio del hielo ha mejorado aún más: muchos de sus ataques cubren grandes áreas de púas de hielo, lanza oleadas heladas mientras conserva sus carámbanos y ejecuta potentes picados desde el aire. Con un sonido sobrenatural puede llamar a un Legiana común para que luche a su lado."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.529,78 cm",
+    "±2.252,98 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Arroyo de Escarcha, a cuyo frío extremo se ha adaptado, y también aparece en las Tierras Destino.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Sus poderes congelantes mejorados y su habilidad en el vuelo lo convierten en una de las mayores amenazas del Arroyo de Escarcha. Coopera con los Legiana comunes: los atrae con su llamada y ambos luchan juntos sin dañarse, y el Legiana común lo sigue de una zona a otra. Es la única relación cooperativa entre monstruos grandes conocida que no se debe a una pareja de macho y hembra."
+ },
+ {
+  "nombre": "Leshen Antiguo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Leshen Ancestral.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Ancient_Leshen_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Un viejo Leshen que llegó a través de un portal para hacerse con el control del Bosque Primigenio. En ocasiones se le venera como a una deidad local.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un Leshen de edad avanzada y se parece mucho a su contraparte más joven: un cuerpo humanoide de raíces y madera, cabeza de cráneo animal y largos brazos con garras. Es más grande, y su cabeza es un cráneo más grueso, de alce en lugar de ciervo, con una cornamenta mucho mayor. De su torso brota una densa vegetación verdosa con ramas en todas direcciones, partes de su cuerpo están cubiertas de musgo y setas, como un árbol viejo, y su cintura y su brazo derecho están adornados con huesos y cráneos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su dominio sobre las criaturas que convoca ha mejorado con los años: invoca más Jagras y Buitresaurios a la vez para que luchen por él. Además, lanza sobre sus enemigos una maldición que hace que los monstruos cercanos los ataquen, o los inmoviliza con raíces para que sus siervos acaben con ellos impunemente. Ataca con raíces y se teletransporta con más soltura que el Leshen, y marca a un enemigo para que los Jagras invocados lo ataquen solo a él."
+   }
+  ],
+  "ficha": {
+   "clase": "Relicto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±633,81 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó a través de un portal y se adueñó del Bosque Primigenio, en cuyas profundidades reina como un espíritu del bosque.",
+   "iconos": [
+    "eyes",
+    "thicket"
+   ]
+  },
+  "comportamiento": "La vejez lo ha vuelto aún más malicioso y rencoroso con los enemigos del bosque. En su mundo de origen se le venera como a un dios del bosque para aplacar su ira; aunque en general le importa poco que le rindan culto, en algunos casos ha concedido favores a quienes respetan los bosques."
+ },
+ {
+  "nombre": "Magnamalo Humillado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Magnamalo Humillado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Scorned_Magnamalo_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variante del Magnamalo aún más retorcida y malvada. Lleno de odio, se le conoce como Magnamalo Humillado. Cuando se rodea de fuego infernal, crecen las cuchillas de sus brazos y su armadura se endurece, y a veces condensa este fuego para dar tajos con él, como si fuera una espada.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Magnamalo común, pero con las hojas de los brazos alargadas y dentadas de forma irregular, colmillos más grandes y placas dorsales más afiladas que se despliegan cuando se enfurece. Le faltan el cuerno y el ojo derechos, perdidos al parecer en combate (de ahí su nombre, que alude a su honor perdido), y su cuerpo, de un morado más oscuro y surcado de cicatrices rojas brillantes como las de los Apex, está siempre envuelto en un fuego infernal rosado y volátil."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Años de odio y de cicatrices de batalla le han dado una fuerza física superior y un dominio perfecto del fuego infernal, con ataques explosivos más complejos y de mayor alcance. Concentra el gas en sus hojas para encadenar tajos feroces o prolongar el alcance de sus golpes. En el cénit de su furia entra en un estado de «fuego infernal desatado»: parte de sus llamas se vuelven rojas y causan plaga de dragón."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.802,67 cm",
+    "±2.343,47 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Ronda los territorios de Kamura y Elgado: el Templo Olvidado, el Bosque Inundado, las Grutas de Lava, el Palacio Coralino y el Bastión.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo y violento que el Magnamalo común. Fiel a su título de «Malicia definitiva», ataca a cualquiera que invada su territorio y parece buscar activamente monstruos peligrosos para combatirlos y devorarlos; es capaz de abatir a muchos grandes depredadores y de igualar o superar a dragones ancianos. Kamura lo teme especialmente y envía cazadores en cuanto aparece."
+ },
+ {
+  "nombre": "Mizutsune Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_MizutsuneApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Mizutsune tan poderoso que fue coronado como Apex. Vive poseído por la ira y el terror, quizá por las innumerables heridas que cubren su cuerpo. Sus burbujas y su enorme cola apartan sin problema a cualquier enemigo, y su rugido contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Mizutsune común, pero, como todos los Apex, más grande y de tonos más oscuros, con heridas por todo el cuerpo. El pelaje de sus brazos es morado, y su torso y su cola son de un azul profundo; las crestas de su cabeza y su lomo enrojecen al enfurecerse. A diferencia de otros Apex, sus ojos no brillan en rojo. Solo se conocen ejemplares machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Usa burbujas como el Mizutsune común, pero cargadas de fuego infernal, como el del Magnamalo, que se comportan como las del Tengen Mizutsune. Enfurecido, asesta un gran coletazo ascendente y crea burbujas que orbitan a su alrededor mientras lanza un chorro de agua en espiral. Durante el Frenesí también usa burbujas explosivas. Su rugido enfurece a los monstruos cercanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.110,57 cm",
+    "±2.506,31 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Recorre las tierras de Kamura y Elgado, del Templo Olvidado y las Islas Heladas al Bosque Inundado y la Jungla, y encabeza las hordas del Frenesí en la Fortaleza.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "SnowMountainRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca nada más ver a un intruso, muy lejos del carácter tranquilo del Mizutsune común. Como los demás Apex, vive en un estado de rabia y terror hacia el Ibushi de Viento, cuyas tormentas sobrevivió, y lidera las hordas del Frenesí. Mantiene una rivalidad con el Zinogre Apex, como sus parientes comunes."
+ },
+ {
+  "nombre": "Mizutsune Violeta",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Mizutsune Violeta.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Violet_Mizutsune_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Leviatanes conocidos por su hermoso pelaje color lila. Usan el fluido que segregan para deslizarse y atacar a sus presas con burbujas llenas de gas. Aunque parecen criaturas elegantes, la apariencia se desvanece cuando se envuelven en llamas pálidas y bañan su entorno en un infierno de fuego blanco, bello pero mortal.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una especie rara de Mizutsune; conserva las características típicas de la especie. Se distingue por sus escamas blanco lila con vetas índigo, sus aletas índigo y su pelaje negro, que brilla con un tenue azul cuando se potencia. Como muchas especies raras, es algo más grande que el Mizutsune común. Como en su pariente, solo se conocen ejemplares machos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A la agilidad grácil del Mizutsune une una secreción aceitosa, en lugar de espuma, que prende por la fricción de su cuerpo: lanza burbujas en llamas que persiguen a sus presas tras una pausa, chorros que se encienden al impactar y charcos que estallan al prender. Si aumenta la secreción se envuelve en llamas blancas, que potencian todos sus golpes, hasta que se dañan lo suficiente sus partes en llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.738,0 cm",
+    "±2.269,9 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en muy pocas ocasiones, solo en las Fuentes Infernales y en la Arena Olvidada.",
+   "iconos": [
+    "volcanic",
+    "tower"
+   ]
+  },
+  "comportamiento": "Como su pariente, le gusta dormir cuando no lucha, pero reacciona con violencia ante cualquier intruso. Vence con facilidad a monstruos como el Tigrex, aunque debe disputar el territorio a los Apex, a otras especies raras igual de poderosas y a dragones ancianos."
+ },
+ {
+  "nombre": "Odogaron Ébano",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Odogaron Ébano.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Ebony_Odogaron_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Odogaron que recorre el territorio en busca de su próxima comida y a menudo lleva presas recién cazadas en la boca. Es mucho más feroz que su pariente y se le ha visto exhalar humo negro por la boca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Odogaron, por lo tanto, comparte casi todas sus características. Como él, tiene escamas y protuberancias óseas que parecen tejido muscular, pero de un azul oscuro y negro azabache, de ahí su nombre. Sus garras aserradas son de un rojo sangre más intenso, quizá por la sangre de sus presas, su cola brilla como la obsidiana, sus ojos brillan en rojo y de su boca brota un humo negro con propiedades de elemento dragón, como el del Deviljho Salvaje."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Combate con la misma precisión letal que el Odogaron común: zarpazos, coletazos y mordiscos con sus poderosas mandíbulas en cuanto ve un hueco. Además, suma barridos y ataques de área, el humo que genera en la boca provoca la plaga de dragón y escupe trozos de la carne que va comiendo impregnados de energía dragón. Lleva siempre su última presa en la boca como reserva con la que potenciar sus capacidades cuando lo necesita."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.249,88 cm",
+    "±1.722,05 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita sobre todo el Valle Putrefacto y los Altiplanos Coralinos, como su pariente, pero merodea por casi todo el Nuevo Mundo, hasta el Arroyo de Escarcha, en busca de presas.",
+   "iconos": [
+    "lakeRound",
+    "coral",
+    "forest",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es agresivo y está siempre de caza. Su ferocidad le lleva a atacar incluso a los Odogaron comunes: se le vio matar a uno en los Altiplanos Coralinos y arrojar su cadáver al Valle Putrefacto."
+ },
+ {
+  "nombre": "Paolumu Somnus",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Paolumu Somnus.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Nightshade_Paolumu_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Paolumu capaz de dormir a sus presas. Produce un potente gas sedante que almacena en el saco de su garganta y que expulsa y esparce para dejar sin sentido a los incautos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Paolumu, por lo tanto, comparte casi todas sus características: un gran wyvern volador con aspecto de murciélago. Se diferencia de él por su pelaje suave, negro o morado oscuro, en lugar de blanco y rosa, con la cola del mismo tono. Su cara es de un blanco pálido y su piel, morada. En el cuello luce dos franjas cian que, al hincharse, revelan dos grandes círculos rojos parecidos a ojos, como las plumas de un pavo real, con los que intimida a sus atacantes; sus alas tienen círculos rojos en los bordes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es mucho más hábil en el aire que el Paolumu común: se hincha de una sola inspiración, vuela a gran velocidad y con trayectorias imprevisibles soltando el aire acumulado, y puede volar incluso sin hincharse. Su capacidad más distintiva es un gas azul verdoso que exhala inflado, un potente narcótico que duerme a quien lo respira; forma pequeñas nubes o una enorme, vuelve a aspirarlas y las dispersa con el viento de su cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.006,16 cm",
+    "±1.406,33 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "A diferencia de su pariente de los Altiplanos Coralinos, habita principalmente el Yermo de Agujas; también se le encuentra en el Bosque Primigenio y en las Tierras Destino.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Paolumu común. Mientras su primo se alimenta de huevos de coral, la dieta de esta subespecie se basa en las hormigas porteadoras del desierto. Aprovecha su agilidad en el aire para hostigar a sus enemigos y dormirlos con su gas antes de atacarlos."
+ },
+ {
+  "nombre": "Pukei-Pukei Coralino",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pukei-Pukei Coralino.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Coral_Pukei-Pukei_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Un wyvern ave que almacena agua en su cuerpo, enriquecida por las plantas que consume. Cuando se siente amenazado, expulsa un potente chorro por la boca o por la cola.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Pukei-Pukei, por lo tanto, comparte casi todas sus características. Se diferencia de él por su coloración: la cara, las patas y las garras de las alas son de un naranja vivo que se vuelve rojo cuando se enfurece, el resto del cuerpo, de plumas amarillas y escamas rosadas, tiene un tono rosado rojizo, y el vientre y la punta de la cola son violetas. Estos colores le sirven de camuflaje entre los vistosos corales de su hábitat."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En lugar de veneno, usa el agua: almacena grandes cantidades en la cola bebiendo de las plantas esponjosas de los Altiplanos Coralinos y la dispara en chorros a alta presión, como una manguera, también por la boca tras comer ciertas plantas; además escupe bolas de agua. Maneja la cola con más eficacia que el Pukei-Pukei común. Es el primer wyvern ave conocido que ataca con agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo vive en los Altiplanos Coralinos y permanece cerca de los corales que forman trampas en el suelo, porque almacenan gran cantidad de agua; también aparece en las Tierras Destino.",
+   "iconos": [
+    "coral"
+   ]
+  },
+  "comportamiento": "Es más agresivo que el Pukei-Pukei común y ataca con más decisión. Se alimenta de las plantas del coral, de las que obtiene el agua que almacena en su cuerpo."
+ },
+ {
+  "nombre": "Rakna-Kadaki Pira",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rakna-Kadaki Pira.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Pyre_Rakna-Kadaki_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Rakna-Kadaki repleta de material explosivo, cubierta de una tela rojo oscuro resistente a las explosiones. Dirige a su prole con un órgano sonoro especial, golpea sus patas delanteras como pedernales para provocar estallidos y extiende la explosión a sus crías mediante hilos detonadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Rakna-Kadaki, por lo tanto, comparte casi todas sus características. Se diferencia de ella por su exoesqueleto gris claro con marcas rojas, sus ganchos y espinas de un naranja intenso como el fuego y su tela de seda negra como el carbón, con bordes rojizos y resistente a las explosiones. Sus cuernos son mucho más largos, lo que le da un aspecto demoníaco. Su cuerpo está cargado de material explosivo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como la Rakna-Kadaki común, atrapa a sus presas con telas, pero ahora explosivas, y combina el fuego con la plaga explosiva. Usa a sus crías, las Pyrantula, en muchos más ataques: las une a ella con hilos que actúan como mechas y los prende para hacerlas estallar como minas vivientes (ellas resisten las explosiones), y las deja sobre el terreno para que ataquen o se coloquen en posición. Un órgano sonoro le permite darles órdenes muy elaboradas."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, habita zonas volcánicas: las Grutas de Lava y las Fuentes Infernales de Kamura y el Bastión de Elgado, donde prospera su prole.",
+   "iconos": [
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Comparte la ecología de la Rakna-Kadaki común, pero es mucho más agresiva y peligrosa. Es astuta: usa a sus Pyrantula como cebo para atraer a sus presas a una emboscada, ordena a sus crías que las rodeen y las sometan y las remata con sus llamas. Entre sus presas conocidas está el Volvidon."
+ },
+ {
+  "nombre": "Rathalos Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Rathalos tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Su hálito despide llamas ardientes que consumen el mismo aire, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Rathalos común y recuerda al Rathalos Maldito, aunque conserva más rasgos del Rathalos normal en el tono de su piel. Como los demás Apex, tiene los ojos rojos y el cuerpo cubierto de cicatrices rojas. Su rasgo más llamativo es el pecho y la garganta, que brillan con un naranja incandescente cuando escupe fuego o ruge, señal de la enorme llama que arde en lo hondo de su garganta."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ataca como un Rathalos común, abalanzándose desde el aire y escupiendo fuego, pero sus zarpazos lanzan por los aires a sus víctimas para rematarlas con una bola de fuego. Sus bolas de fuego son mucho más grandes y lentas, y al impactar se cargan un instante antes de estallar en un amplio radio, como las del Rathalos Maldito. En vuelo lanza un poderoso aliento de fuego dirigido y, enfurecido, se eleva y cubre la zona de bolas de fuego que estallan segundos después. Su rugido enfurece a los monstruos cercanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.818,4 cm",
+    "±2.305,8 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha visto en el Templo Olvidado, las Grutas de Lava y las Fuentes Infernales, y encabeza las hordas del Frenesí en la Fortaleza; también aparece en el Bastión.",
+   "iconos": [
+    "mountain",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extraordinariamente violento y agresivo y ataca nada más ver a un intruso. Como los demás Apex, sobrevivió a las tormentas del Ibushi de Viento y a incontables luchas; vive en un estado constante de rabia y terror hacia él y, huyendo, lidera las hordas del Frenesí que asaltan Kamura."
+ },
+ {
+  "nombre": "Rathian Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathianApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Rathian_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una Rathian tan poderosa que fue coronada Apex. Llena de ira y terror por toda la eternidad, quizá por las cicatrices que cubren su cuerpo. Su cola exuda un veneno más mortífero que el de cualquier monstruo normal. La llamada de un Apex instila su furia atormentada en las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntica a la Rathian común y se parece mucho a la Rathian Maldita: tiene el cuerpo surcado de cicatrices rojas y los ojos rojos, que brillan intensamente cuando se enfurece. Sus dientes son mucho más afilados que los de una Rathian normal, sus alas y patas presentan púas nuevas o más grandes y su cola, como la de la Rathian Maldita, luce espinas mucho mayores."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques de la Rathian común, con algunos cambios: clava en el suelo púas venenosas que liberan una nube de veneno mortal, mucho más potente que el normal, y lanza coletazos en diagonal. Enfurecida, ejecuta un peligroso triple coletazo que esparce numerosas púas. Su rugido, más estridente y potente, siembra el pánico entre los monstruos y los enfurece."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.936,82 cm",
+    "±2.299,98 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Recorre las tierras de Kamura, del Templo Olvidado y el Bosque Inundado a los Llanos Arenosos y las Grutas de Lava, y encabeza las hordas del Frenesí en la Fortaleza; también aparece en la Jungla.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "desertRound",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Como su contraparte masculina, el Rathalos Apex, es excepcionalmente brutal, feroz y agresiva, y ataca todo lo que ve. Superviviente de las tormentas del Ibushi de Viento, vive en un estado constante de rabia y terror hacia él y lidera las hordas del Frenesí que asaltan Kamura."
+ },
+ {
+  "nombre": "Somnacanth Aurora",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Somnacanth Aurora.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Aurora_Somnacanth_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "La luz ilumina el polvo esparcido en torno a esta subespecie y hace que su fantástica apariencia resplandezca. Rocía chorros helados en lugar de polvo somnífero contra quien ose invadir su territorio, y usa el frío que emana de su cuerpo para helar los alrededores y moverse con fluidez sobre el hielo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Somnacanth, por lo tanto, comparte casi todas sus características. Se diferencia de él por su cuerpo amarillo pálido y sus aletas azul hielo con degradados morado oscuro. Su bioluminiscencia es blanca en lugar de azul claro, y una fina capa de escarcha le cubre el cuerpo y las aletas. Al enfurecerse, la cresta de su cabeza brilla en azul y morado como una aurora boreal. En su interior posee un saco criogénico, origen de sus poderes helados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su saco criogénico le permite liberar aire frío desde el interior de su cuerpo: lanza un rayo de hielo, una niebla helada que congela al instante una amplia zona y un grito que provoca varias explosiones de escarcha, con capacidades comparables a las del Barioth o el Goss Harag. Congela el suelo a su alrededor para deslizarse con rapidez y rodear a sus presas. Pasa más tiempo en tierra que su pariente y se yergue menos sobre la cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.375,04 cm",
+    "±1.900,35 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en pocas zonas, sobre todo en regiones frías como las Islas Heladas y el Bastión, donde pasa más tiempo en tierra firme que el Somnacanth común.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es agresivo con cualquiera que invada su territorio. Atrae a sus presas con su voz de sirena, las rodea deslizándose sobre el hielo, las agota con su frío y las remata; después las arrastra a un lugar oculto para comerlas. Caza monstruos pequeños como los Izuchi y detesta al Aknosom, cuyas llamas perturban su aire frío, por lo que suele expulsarlo de su zona."
+ },
+ {
+  "nombre": "Tobi-Kadachi Vípero",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tobi-Kadachi Vípero.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Viper_Tobi-Kadachi_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una subespecie de Tobi-Kadachi cuya cola segrega una toxina y cuyos colmillos paralizan a sus presas. Además, es capaz de planear sin necesidad de trepar antes a los árboles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Tobi-Kadachi, por lo tanto, comparte casi todas sus características: cara de culebra, cuerpo esbelto de ardilla, manto de pelo en el lomo y una cola tupida armada con púas. Se diferencia de él por su coloración, en tonos marrones, bronce y naranja tostado, con el vientre que pasa del amarillo al azul pálido, por sus ojos amarillo dorado en lugar de rojos y por las púas adicionales que le crecen en la cola. El contraste entre sus escamas oscuras y su pelaje naranja intenso sirve de aviso de su toxicidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No usa el trueno, pero cuenta con un temible arsenal de estados: genera un veneno nocivo, más potente que el de otros monstruos, que inyecta con los colmillos o con las púas de la cola, que dispara como proyectiles para envenenar a varios enemigos a la vez, como hace el Nargacuga con las suyas. Sus colmillos también paralizan, una combinación letal de veneno e inmovilización. Conserva las membranas para planear alrededor de sus rivales."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita principalmente el Arroyo de Escarcha, la región helada del Nuevo Mundo, y también aparece en las Tierras Destino.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Es un depredador ágil que combina veneno y parálisis para someter a sus presas. Pese a su arsenal, sale malparado frente a monstruos más fuertes como el Anjanath Fulgúreo, que se impone sobre él."
+ },
+ {
+  "nombre": "Zinogre Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_ZinogreApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Zinogre_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Zinogre tan poderoso que fue coronado Apex. Su cuerpo muestra laceraciones, como si hubiera quedado a merced de una tormenta, y parece dominado por la ira y el terror. Cada golpe de sus patas delanteras despide chispas feroces, y su llamada contagia su furia a las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Zinogre común, pero con una coloración muy distinta: pelaje amarillo, ojos rojos y escamas de un azul verdoso oscuro, grises en algunas zonas. En el vientre presenta pequeñas marcas rojas brillantes, y al cargarse aparecen otras más grandes, de color naranja, en las patas delanteras. Como todos los Apex, es más grande que su pariente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Además de los ataques del Zinogre, da volteretas hacia delante, también electrificadas, seguidas de zarpazos eléctricos, y lanza un gancho ascendente que libera tres ondas eléctricas en abanico. Crea orbes eléctricos sobre los que hace caer rayos en hilera y, al final, en forma de aspa a su alrededor mientras aúlla. Muchos de sus movimientos recuerdan a los del Zinogre Tormenta. Controla a los insectos trueno y está siempre sobrecargado."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo",
+    "Fuego",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como su pariente, habita el Templo Olvidado y el Bosque Inundado; también se le ha visto en las Fuentes Infernales, la Jungla y el Bastión, y en la Fortaleza durante el Frenesí.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "thicket",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca todo lo que ve. Es el más fuerte de los Apex y lo bastante valiente como para enfrentarse al Amatsu; disputa el territorio con otros Apex y con dragones ancianos, y mantiene una rivalidad con el Mizutsune Apex. Como los demás, vive dominado por el terror hacia el Ibushi de Viento y lidera las hordas del Frenesí."
+ },
+ {
+  "nombre": "Chameleos Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chameleos elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Chameleos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Camaleones que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: su veneno y su físico son superiores, y quien lo pierde de vista acaba sumido en una pesadilla tóxica. En el colmo de su ira entra en su estado elevado y su cuerpo empieza a brillar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Camaleones común, pero con un aspecto notablemente distinto: es casi todo gris y negro, y solo la cabeza, las patas, las alas y la cola conservan un leve tono morado. Como los demás dragones ancianos elevados, su cuerpo está cubierto de heridas pálidas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción de los Qurio y absorber su energía, sus capacidades físicas han aumentado y su veneno se ha vuelto más volátil: lanza nuevos ataques venenosos de mayor alcance y provoca enormes explosiones tóxicas. Es más agresivo con sus ataques físicos, como atrapar e inmovilizar a sus presas con la lengua, y puede volverse invisible mientras ataca."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.249,06 cm",
+    "±2.811,32 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en el Templo Olvidado, el Bosque Inundado, las Fuentes Infernales, la Jungla y el Bastión.",
+   "iconos": [
+    "rain",
+    "thicket",
+    "mountain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Se comporta como el Camaleones común, pero es mucho más feroz tras haber sobrevivido a la infección y haberse apropiado de la energía de los Qurio. Por su enorme poder, su agresividad y su naturaleza anómala se le considera una amenaza grave para el ecosistema y, a la vez, un valioso objeto de estudio, por lo que el Gremio ordena abatirlo de inmediato."
+ },
+ {
+  "nombre": "Kushala Daora Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kushala Daora elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Kushala_Daora_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Kushala Daora que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: domina tormentas destructivas y acorrala a sus presas con un arsenal más variado que el de su pariente. En el colmo de su ira entra en su estado elevado y su cuerpo empieza a brillar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Kushala Daora común, pero con la mayor parte del cuerpo oscurecida; solo la cabeza, las alas y el torso conservan su color gris metálico. Como los demás dragones ancianos elevados, está cubierto de heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción, su físico y sus ataques de viento han mejorado de forma espectacular: lanza ráfagas de viento con sus zarpazos, provoca enormes explosiones de aire y dispara rayos que hacen brotar géiseres de viento del suelo. En su estado elevado, su viento adquiere un tono dorado y lo envuelve un aura de viento aún más intensa teñida de llamas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón",
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.747,7 cm",
+    "±2.388,52 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en las Islas Heladas, los Llanos Arenosos, las Fuentes Infernales, la Jungla y el Bastión.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "desertRound",
+    "thicket",
+    "castle"
+   ]
+  },
+  "comportamiento": "Se comporta como el Kushala Daora común, pero es mucho más feroz tras haber sobrevivido a la infección de los Qurio y haberse apropiado de su energía. Su poder, su agresividad y su naturaleza anómala lo convierten en una amenaza grave para el ecosistema, por lo que el Gremio ordena abatirlo de inmediato."
+ },
+ {
+  "nombre": "Malzeno Primordial",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Malzeno Primordial.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Primordial_Malzeno_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "La forma original del Malzeno antes de ser corrompido por los Qurio. Normalmente maneja sus alas y su cola con la elegancia de un caballero, pero bajo la influencia de los Qurio recurre a medios rastreros y, en su estado de «Sed de sangre», despliega un poder tremendo mientras parece luchar contra una fuerza que lo domina.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Malzeno común, pero de aspecto más robusto: casi todo su cuerpo, sus alas y su cresta están cubiertos de placas y cuchillas plateadas y doradas, como una armadura. No tiene Qurio en el cuerpo; el pecho lo protege una placa más gruesa, las membranas de sus alas son de un morado azulado oscuro y sus cuernos están menos retorcidos. Infestado por los Qurio, su armadura se ennegrece; al borde de la muerte, brilla con una luz anaranjada."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Supera al Malzeno común en fuerza, agilidad y resistencia, y lucha como un caballero, usando sus alas acorazadas para atacar y defenderse junto con la cola, con tanta precisión que atraviesa Qurio en el aire. Rechaza la ayuda de los Qurio y los mata, pero si lo infestan aprovecha su energía con más eficacia, y en sus estados de «Sanguinación», «Furia sangrienta» y «Sed de sangre» se vuelve cada vez más rápido, agresivo y devastador."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.873,47 cm",
+    "±2.477,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es el antiguo señor del Bastión de Elgado y también aparece en el Templo Olvidado, las Grutas de Lava y la Arena Olvidada.",
+   "iconos": [
+    "castle",
+    "mountain",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "A diferencia de la mayoría de dragones ancianos, es pacífico y convivía con los humanos: el reino lo veneraba como un protector que juzgaba a los malhechores. Es inteligente y parece comprender emociones como la gratitud o el odio, pero es territorial y feroz si se le provoca. Es enemigo acérrimo del Gaismagorm y de los Qurio, a los que considera una plaga; aun infestado, lucha por resistirse a ellos."
+ },
+ {
+  "nombre": "Nergigante Regio",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nergigante Regio.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Ruiner_Nergigante_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Incontables batallas han endurecido a esta variante de Nergigante. Además de regenerarse, sus púas se vuelven más duras a medida que pierde fuerzas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Nergigante común en su constitución, pero con escamas y caparazón más oscuros y de brillo metálico. Su rasgo distintivo son unas púas negras metálicas que le crecen entre las púas óseas habituales, en los antebrazos, la nuca y las alas. Son mucho más duras y letales que las normales, pero no se regeneran con rapidez y tardan en alcanzar su tamaño completo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Endurecido por innumerables combates, supera físicamente al Nergigante común y es igual de implacable o más. Sus púas metálicas crecen poco a poco a medida que sufre daño y, cuando alcanzan su tamaño máximo, sus golpes con esas partes estallan en una metralla mayor que provoca sangrado. Suma dos nuevas caídas en picado, con las alas y con las patas delanteras. Empieza la lucha con sorprendente lentitud y se vuelve cada vez más brutal conforme avanza el combate."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.663,31 cm",
+    "±2.310,15 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se le ha visto en todas las regiones del Nuevo Mundo, desde el Bosque Primigenio hasta el Arroyo de Escarcha y la Isla Origen.",
+   "iconos": [
+    "lakeRound",
+    "volcanic",
+    "SnowMountainRedondo",
+    "coral"
+   ]
+  },
+  "comportamiento": "Es tan agresivo como el Nergigante común y caza con una ferocidad tremenda, pero muestra inteligencia y paciencia: no se lanza a por todas si no le conviene y está dispuesto a dejar que otros hagan el trabajo antes de abalanzarse para comer, en contraste con el hambre salvaje de su pariente. Como él, elimina a los monstruos que amenazan el equilibrio del entorno."
+ },
+ {
+  "nombre": "Shagaru Magala Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shagaru Magala Elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Shagaru_Magala_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Shagaru Magala que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: libera mayores cantidades de virus del Frenesí, que estallan con un radio mayor, y aplasta con sus poderosas alas-brazo a todo lo que se cruza en su camino.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Shagaru Magala común, pero con la mayor parte del cuerpo oscurecida; solo las alas y la cabeza conservan su color blanco tostado. En la punta de las alas, de la cola y de los cuernos presenta heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su afinidad con el virus del Frenesí lo hace inmune al de los Qurio, cuya energía absorbe con facilidad. Con más fuerza y velocidad, usa sus alas-brazo con efectos aún más devastadores y produce enormes cantidades de virus: sus golpes dejan charcos de Frenesí explosivos y réplicas, y su ataque más fuerte invoca varios pilares de virus que convergen sobre su objetivo y estallan."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.561,98 cm",
+    "±2.030,58 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en las Fuentes Infernales, el Bastión y la Arena Olvidada.",
+   "iconos": [
+    "volcanic",
+    "castle",
+    "tower"
+   ]
+  },
+  "comportamiento": "Se le considera una amenaza mayor que el Shagaru Magala común e incluso que el Gore Magala Caótico, porque combina el poder de los Qurio con el del virus del Frenesí. Es, junto al Valstrax Carmesí Elevado, el más fuerte de los dragones ancianos elevados."
+ },
+ {
+  "nombre": "Teostra Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Teostra Elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Teostra_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Teostra que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: envuelto en llamas, libera más polvo explosivo y desata una cadena incesante de explosiones hasta reducir a cenizas todo lo que le rodea.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Teostra común, pero con la mayor parte del cuerpo oscurecida y el pelo de la melena y de la cola de tonos más naranjas, amarillos o incluso blancos. Como los demás dragones ancianos elevados, está cubierto de heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción, su físico y su potencia de fuego han aumentado: genera mucho más polvo explosivo, con el que desata una andanada continua de explosiones, y lanza nuevos ataques de fuego de mayor alcance. En su estado elevado su supernova es aún más devastadora y libera ondas de choque en llamas adicionales."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.736,44 cm",
+    "±2.201,88 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en los Llanos Arenosos, las Grutas de Lava y el Bastión, entornos cálidos acordes con su naturaleza ígnea.",
+   "iconos": [
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Se comporta como el Teostra común, pero es mucho más feroz tras haber sobrevivido a la infección de los Qurio y haberse apropiado de su energía. Su poder, su agresividad y su naturaleza anómala lo convierten en una amenaza grave para el ecosistema, por lo que el Gremio ordena abatirlo de inmediato. Los ejemplares conocidos son machos."
+ },
+ {
+  "nombre": "Vaal Hazak Espóreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Vaal Hazak Espóreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Blackveil_Vaal_Hazak_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una variante de Vaal Hazak cubierta de esporas, que escupen un torrente de efluvio tóxico a cualquiera que se acerque.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Vaal Hazak común en su aspecto general, pero en lugar de los tonos rojo oscuro y plata luce una coloración verde y blanca lechosa. Está cubierto de hongos pálidos, como bolas peludas parecidas al musgo, que liberan sin cesar un aura de esporas blancas muy tóxicas; recubren su cabeza, pecho, lomo y cola y llegan a taparle los ojos y dejarlo ciego, aunque recupera la vista si se le rompen. En conjunto, su aspecto recuerda al de un Khezu."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como el Vaal Hazak, ataca sobre todo con el efluvio, pero lo usa además para localizar presas e infectar a otros monstruos. Las pústulas han convertido su aliento en un gas como el esmog que se adhiere al suelo durante un tiempo. Al potenciarse, rejuvenece sus musgos, que expulsan efluvio volátil y explosivo, cada vez con más violencia, y puede llenar la zona de concentraciones letales de gas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita zonas muy húmedas donde pueda proliferar el hongo con el que vive en simbiosis: el Bosque Primigenio, el Valle Putrefacto y la zona boscosa de las Tierras Destino.",
+   "iconos": [
+    "forest",
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es pasivo y solo ataca si se le provoca. Su musgo no solo infecta a los monstruos, sino también el entorno, que transforma en su terreno ideal; su cercanía se delata por una espesa niebla verde de esporas eflúvicas."
+ },
+ {
+  "nombre": "Valstrax Carmesí",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax Resplandor Carmesí.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Crimson_Glow_Valstrax_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un Valstrax mutante que recibe el terrible apodo de «brillo carmesí». Este dragón anciano suele retirarse a grandes alturas, pero su propia energía lo ha enloquecido y ahora acomete contra todo cuanto ve: una vez elige una presa, se abalanza sobre ella y la sacude entre sus alas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Valstrax común, pero la energía dracónica desbocada que recorre su cuerpo le deja marcas rojas brillantes permanentes que van del pecho a las alas. Sus alas tienen otro diseño, más parecido a toberas de escape, y brillan en rojo como las de un Valstrax enfurecido; al inhalar aire se iluminan y expulsan energía dragón. Enfurecido, la energía le brota por las fosas de la nuca, el pecho y los hombros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su mutación le impide contener y controlar su elemento dragón, que se le escapa del cuerpo sin cesar: en vuelo suelta cascadas de bolas de fuego explosivas y en combate llena el terreno de zonas de energía dracónica que estallan. Sus ataques de energía son menos controlados pero mucho más potentes y volátiles, y puede descargar un rayo masivo de elemento dragón. Cae en picado desde la alta atmósfera para sorprender a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.796,06 cm",
+    "±2.551,22 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha avistado en todas partes, de las Islas Heladas y los Llanos Arenosos a las Grutas de Lava, la Jungla y el Bastión, pues desciende desde las alturas allí donde ve una presa.",
+   "iconos": [
+    "mountains",
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Valstrax común y menos esquivo: el dolor constante que le provoca su energía desbocada ha alterado su conducta y ataca sin discriminar, incluso a dragones ancianos peligrosos como el Amatsu. Se le considera una amenaza equivalente a la Narwa y a los Apex más fuertes."
+ },
+ {
+  "nombre": "Valstrax Carmesí Elevado",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Valstrax Carmesí elevado.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Risen_Crimson_Glow_Valstrax_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Un Valstrax Carmesí que ha logrado superar la aflicción. Al dominar el virus de los Qurio ha ganado una gran fuerza y nuevas habilidades: su abundante energía dracónica le da más agilidad y un poder explosivo aún más devastador. Muy pocos pueden resistir sus feroces ataques.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Valstrax Carmesí, pero con la mayor parte del cuerpo oscurecida; solo la cabeza y el torso conservan su color gris metálico. En la punta de las púas y en las toberas de las alas presenta heridas que parecen quemaduras y que brillan con un naranja intenso cuando entra en su estado elevado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Tras vencer la aflicción, su fuerza y su velocidad han aumentado, y su energía dracónica se ha vuelto aún más inestable: desata violentas explosiones de mayor alcance, golpea con las alas dejando más energía explosiva tras de sí y concentra todo su poder en una sola ala para asestar un golpe devastador. En su estado elevado, antes de caer en picado bombardea a su objetivo desde el aire con ráfagas de energía."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.836,88 cm",
+    "±2.408,35 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Valstrax Carmesí, aparece en casi cualquier región de Kamura y Elgado, desde las Islas Heladas hasta las Grutas de Lava y el Bastión.",
+   "iconos": [
+    "mountains",
+    "desertRound",
+    "volcanic",
+    "castle"
+   ]
+  },
+  "comportamiento": "Ya violento de por sí, se vuelve más agresivo que nunca al potenciarse su energía desbocada con la de los Qurio. Se le considera una amenaza mayor aún que el Valstrax Carmesí y uno de los dragones ancianos elevados más fuertes, junto al Shagaru Magala Elevado."
+ }
+]

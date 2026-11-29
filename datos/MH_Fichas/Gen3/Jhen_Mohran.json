@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Jhen Mohran",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jhen Mohran.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH3U-Jhen_Mohran_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "Puede obtenerse un raro mineral del lomo de estos dragones; por ello se les considera símbolos de prosperidad. Tragan gran cantidad de material orgánico y siempre los rodean Delex carroñeros, que los pescadores usan para localizarlos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un dragón anciano de tamaño colosal, de cuerpo largo, rechoncho y casi serpentino, que parece una pequeña montaña cubierta de sedimentos de color marrón apagado. Una gran cresta rocosa le recorre el lomo, donde se acumulan minerales valiosos. Tiene dos fuertes patas delanteras con pezuñas y unas patas traseras casi desaparecidas. Su rasgo más destacado son dos colmillos enormes, largos, afilados e increíblemente resistentes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se desplaza por la fina arena del desierto como si nadase, o arrastra su enorme cuerpo con las patas delanteras. Traga grandes cantidades de arena y materia orgánica al avanzar. Para defenderse embiste lateralmente con todo su cuerpo, lanza rocas desde el lomo, barre con los colmillos y aplasta con su enorme papada; también salta fuera de la arena como una ballena."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±11.161,9 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive únicamente en el Gran Desierto, por cuyas dunas viaja; sus llegadas a las cercanías de la ciudad de Loc Lac vienen precedidas de tormentas de arena.",
+   "iconos": [
+    "desertRound",
+    "castle"
+   ]
+  },
+  "comportamiento": "Suele ser un monstruo tranquilo que se alimenta de cualquier cosa que encuentra a su paso, siempre acompañado por bancos de Delex que aprovechan sus restos. Solo ataca a los surcadunas cuando se siente amenazado, y apenas presta atención a los cazadores que trepan por su lomo. Por el mineral de su espalda se le considera un símbolo de prosperidad, pero su tamaño amenaza a las ciudades y barcos que encuentra en su camino."
+ }
+]

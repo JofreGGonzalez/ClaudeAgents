@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Najarala Abisal",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tidal Najarala.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Tidal_Najarala_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Una subespecie de Najarala que saca un partido letal a su largo cuerpo. El Najarala Abisal escupe una sustancia acuosa a sus enemigos e incluso usa sus propias escamas para desviar ese líquido y alcanzar a las presas más esquivas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Najarala, por lo tanto, comparte casi todas sus características. Es más colorida que la especie común: su cuerpo es azulado con marcas amarillas y rosadas y el vientre grisáceo, y sus hileras de espinas son de color fucsia, violeta, verde y turquesa. Pese a ser tan llamativos, estos colores le permiten camuflarse a la perfección en su hábitat helado."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Ha perdido la capacidad de su pariente para hacer estallar sus escamas con vibraciones. A cambio, escupe proyectiles de agua que hace rebotar en las escamas impermeables que siembra por su territorio, de modo que cambian de dirección y persiguen a su objetivo sin que tenga que moverse; incluso pueden alcanzar a quien está a su espalda. Como el Najarala común, rodea y estrangula a sus presas con su largo cuerpo y las paraliza con sus colmillos."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern serpiente",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±3.933,4 cm",
+    "±5.271,5 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en el Canal Helado, donde se camufla y excava a través del hielo, aunque también se le ve en zonas de clima más suave, como el Vergel Eterno.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "wave",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es un cazador astuto que acecha a sus presas desprevenidas: las sorprende excavando bajo el hielo con su duro pico o deslizándose con gran habilidad por su superficie, y las acorrala combinando sus escupitajos con las escamas sembradas antes de enroscarse sobre ellas. Se cree que obtiene el agua que lanza del tiempo que pasa en el mar."
+ }
+]

@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Pez",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Pez.png",
+  "icono": "Monster Hunter/Monstruos/MH3U-Fish_Icon.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "En esta categoría entran peces carnívoros (Sharq, bagre), migratorios (atún, arowana) y nadadores (mólido, perciforme). Suelen huir cuando les atacan, por lo que los cazadores prefieren usar arpones.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Bajo este nombre se agrupan diversas especies acuáticas que se clasifican en tres grupos: migratorios, nadadores y carnívoros. Tienen la anatomía típica de los peces, con aletas, escamas y cola, y su tamaño varía desde los pequeños bancos de atunes hasta los grandes tiburones. Cuando están muy heridos, los carnívoros nadan cojeando."
+   },
+   {
+    "titulo": "Tipos",
+    "texto": "Migratorios: atún y arowana, que viajan en bancos.\nNadadores: mólido (pez luna) y perciformes (medusas, que en realidad no son peces).\nCarnívoros: Sharq (tiburón) y bagre o siluro, hoy conocido como Gajau, grandes y agresivos, capaces de atacar a quien se acerque."
+   }
+  ],
+  "ficha": {
+   "clase": "Pez",
+   "clase_icono": "dead-fish",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pueblan las aguas marinas de la Isla Desierta y los ríos y lagunas del Bosque Inundado.",
+   "iconos": [
+    "wave",
+    "lake"
+   ]
+  },
+  "comportamiento": "La mayoría son pacíficos y huyen nadando en cuanto reciben daño, por lo que solo pueden capturarse con arpón. Los carnívoros, en cambio, atacan a quien se acerca. Son probablemente una fuente de alimento importante para muchas criaturas acuáticas y semiacuáticas. Los mólidos se dejan ver en el Bosque Inundado durante la época de cría de los Ludroth."
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Zamtrios Tigre",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tigerstripe Zamtrios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MH4U-Tigerstripe_Zamtrios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Al contrario que su contraparte común, esta subespecie rayada de Zamtrios vive sobre todo en climas desérticos y es capaz de aprovechar su habilidad para cambiar el tamaño de su cuerpo incluso en movimiento, lo que la convierte en un adversario aún más temible.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Zamtrios, por lo tanto, comparte casi todas sus características. Su cuerpo es de color marrón anaranjado, con rayas rojizas que le dan su nombre, mientras que sus aletas son azuladas con motas amarillas y su vientre, celeste claro. A diferencia del Zamtrios común, no puede cubrirse con una armadura de hielo; a cambio, tiene más desarrollada la capacidad de cambiar su tamaño mediante un fluido especial."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se infla y se desinfla a voluntad casi al instante, sin necesidad de recibir daño antes: hinchado, rueda, rebota varias veces y salta de un solo impulso por toda la zona para aplastar a sus enemigos, y vuelve a su tamaño normal expulsando un potente chorro de agua. También escupe una sustancia paralizante. Sus cambios de forma constantes desconciertan a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.458,82 cm",
+    "±1.899,5 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en las Dunas, cerca de zonas húmedas como los oasis y las cuevas, aunque se aleja de ellas a menudo en busca de presas.",
+   "iconos": [
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es un depredador que, pese a vivir en el desierto, depende de la humedad de los oasis y las cuevas. Sale de ellos para cazar presas como los Genprey, a las que somete con sus cambios de forma. Su forma de vida contrasta con la del Zamtrios común, que caza bajo el hielo de los mares fríos."
+ }
+]

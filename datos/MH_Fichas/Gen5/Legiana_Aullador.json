@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Legiana Aullador",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Legiana Aullador.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Shrieking_Legiana_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una variante de Legiana envuelta en escarcha blanca. Está especializada en congelar a sus presas con el intenso frío que emite para después lanzarse sobre ellas desde lo alto.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Legiana común en su estructura, pero de mayor tamaño, con marcas más grandes en las alas y unos órganos congelantes más desarrollados, que se extienden por la parte inferior de las alas y por la cola. Su coloración es negra en lugar de azul, y su pecho, su cola y los dibujos de sus alas están incrustados de hielo erizado de púas, que se puede quebrar para debilitar su poder."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Al adaptarse al Arroyo de Escarcha, su dominio del hielo ha mejorado aún más: muchos de sus ataques cubren grandes áreas de púas de hielo, lanza oleadas heladas mientras conserva sus carámbanos y ejecuta potentes picados desde el aire. Con un sonido sobrenatural puede llamar a un Legiana común para que luche a su lado."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.529,78 cm",
+    "±2.252,98 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Arroyo de Escarcha, a cuyo frío extremo se ha adaptado, y también aparece en las Tierras Destino.",
+   "iconos": [
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Sus poderes congelantes mejorados y su habilidad en el vuelo lo convierten en una de las mayores amenazas del Arroyo de Escarcha. Coopera con los Legiana comunes: los atrae con su llamada y ambos luchan juntos sin dañarse, y el Legiana común lo sigue de una zona a otra. Es la única relación cooperativa entre monstruos grandes conocida que no se debe a una pareja de macho y hembra."
+ }
+]

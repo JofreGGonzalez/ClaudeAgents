@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Rathalos Maldito",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rathalos Rey Aterrador.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Dreadking_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Incluso entre los reyes de los cielos, el Rathalos Maldito es el verdadero rey de reyes. Un gigante sostenido por alas tan negras como los restos carbonizados de sus presas. Los humanos no son dignos de su atención, pero desciende con ira ardiente sobre cualquier intruso. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Rathalos común, aunque más grande y robusto, con garras y púas de la cola más gruesas y una cola más ancha. Su cuerpo es de un rojo carmesí más oscuro que el de su pariente, y sus placas negras tienen un brillo iridiscente. Sus alas, más grandes y fuertes, conservan el mismo dibujo, pero su membrana es marrón oscuro con marcas de color crema, como llamas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva todos los ataques del Rathalos común y añade otros propios. Sus bolas de fuego son mayores y explotan; algunas se quedan en el suelo, pasan del negro al naranja y estallan al cabo de unos segundos en una gran esfera de llamas que abarca una amplia zona. El veneno de sus garras ha evolucionado hasta convertirse en un veneno nocivo. Es más ágil que su pariente: alza el vuelo casi en cualquier momento y combina ataques en tierra y en el aire a gran velocidad."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.954,89 cm",
+    "±2.263,56 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Como el Rathalos común, puede vivir en casi cualquier entorno: se ha visto desde el Bosque Rocoso y la Fronda Arcaica hasta el Volcán, el Hoyo Volcán y la Isla Ingel.",
+   "iconos": [
+    "lakeRound",
+    "travelRedondo",
+    "volcano",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Está en la cima de la cadena alimentaria y su fuerza parece comparable a la del Deviljho Salvaje. Ignora a los humanos mientras no invadan su territorio, pero cae sobre cualquier intruso con furia destructora. El Gremio lo considera una amenaza enorme: solo concede permiso para cazarlo a los cazadores más expertos, en parte para estudiar su anatomía única."
+ }
+]

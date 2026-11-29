@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Safi'jiiva",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Safijiiva.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Safijiiva_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "ciudad_llamas",
+  "intro": "La forma adulta del Xeno'jiiva. Es capaz de absorber la energía de su entorno, tanto para curarse como para transformar el ecosistema a su antojo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran dragón rojo que, a diferencia de su forma juvenil, ya no tiene un aspecto sobrenatural y recuerda a un dragón occidental clásico. Sus escamas, rígidas y extraordinariamente resistentes, son rojas con detalles oscuros en los cuernos, las patas, las púas y el borde de las alas; las membranas y el vientre son de color tostado. Una hilera de púas le recorre del cuello a la punta de la cola. Mantiene los brazos flexionados y el pecho pegado al suelo, por lo que parece más pequeño de lo que es."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lleva al extremo el control de la bioenergía del Xeno'jiiva: la absorbe libremente de su entorno para potenciarse y regenerar casi al instante sus heridas, y la descarga en explosiones, rayos que saturan el suelo y barridos de gran alcance. Su ataque definitivo, el Zafiro del Emperador, es una esfera de energía azul que estalla y arrasa toda la zona. Al límite entra en un estado supercrítico, más agresivo pero con la piel reblandecida."
+   }
+  ],
+  "ficha": {
+   "clase": "Dragón anciano",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón",
+    "Fuego"
+   ],
+   "envergadura": [
+    "±4.799,78 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se encuentra en el Valle Remoto, un rincón aislado de las Tierras Destino donde un Xeno'jiiva logró mudar las veces suficientes para alcanzar la madurez.",
+   "iconos": [
+    "cave",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es violento con cualquiera que se le acerque, aún más que su forma juvenil, pero mucho más inteligente y calculador: prefiere atacar a distancia, anticipa los movimientos de sus rivales y se centra en la mayor amenaza. Drena la energía de la tierra sin importarle lo que le rodea, hasta el punto de remodelar o destruir ecosistemas enteros, y cuando agota una zona busca otra. Algunos lo consideran un «ser perfecto»."
+ }
+]

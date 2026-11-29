@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Baunos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Baunos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Baunos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns alados oriundos de los Llanos Barlovento. En lugar de cazar sus propias presas, se alimentan de la carroña que vislumbran desde las alturas. A la mínima señal de peligro, hacen vibrar las plumas del tórax para emitir un rugido ensordecedor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños dracoalados semejantes a pterosaurios, en concreto a un Dimorphodon. Su piel es de color pardo oscuro, con la cara y el vientre rojos y la cara inferior de las alas rosada. Tienen un pico corto y grueso y los ojos amarillos. El pecho está cubierto de unas plumas especiales que hacen vibrar para producir sonido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vuelan con soltura y aprovechan su altura para localizar cadáveres a gran distancia. Su principal defensa es acústica: al hacer vibrar las plumas del tórax emiten un chillido ensordecedor que intimida a los intrusos. Esas plumas forman las cápsulas chillonas, que los cazadores arrancan con la eslinga; al perderlas, los Baunos caen al suelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ven por todos los Llanos Barlovento, sobre todo en los acantilados rocosos de la zona desértica, donde descansan en lugares altos a salvo de los depredadores.",
+   "iconos": [
+    "desertRound",
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Son carroñeros: sobrevuelan su territorio y descienden en cuanto avistan el cadáver de otro monstruo, en lugar de cazar por sí mismos. Evitan el enfrentamiento y solo recurren a su rugido cuando se sienten amenazados. Durante las inclemencias de los Llanos se refugian para protegerse de los rayos."
+ }
+]

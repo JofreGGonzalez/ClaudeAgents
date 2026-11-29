@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Ceanataur Férreo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ceanataur Ferreo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHGU-Rustrazor_Ceanataur_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "El Ceanataur Férreo ataca a sus agresores con sus enormes pinzas y con la concha de su espalda. Desde su cráneo de Gravios dispara chorros de agua que perforan el suelo, y sus pinzas, afiladas con un Glavenus, cortan el acero. Esta doble naturaleza lo convierte en una fuerza temible. Requiere una licencia de caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntico al Shogun Ceanataur común, salvo por sus pinzas, más grandes y afiladas, con hojas de otra forma y un par de púas curvadas hacia atrás. Normalmente son marrones, pero al afilarlas se recubren del mismo mineral azul que la cola del Glavenus y adquieren un brillo iridiscente, como el arco iris. Siempre se le ha visto con un cráneo de Glavenus, de colmillos azulados, o de Gravios a la espalda, ambos de gran tamaño."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Afila sin cesar sus pinzas contra el cráneo de Glavenus que lleva a cuestas, hasta convertirlas en guadañas capaces de partir cualquier cosa en un destello y de atravesar las armaduras, causando heridas sangrantes y debilitando la defensa. Alterna entre dos cráneos: con el de Glavenus lucha cuerpo a cuerpo e incluso imita su tajo giratorio; con el de Gravios, a distancia, lanzando por su boca potentes chorros de agua."
+   }
+  ],
+  "ficha": {
+   "clase": "Carapaceon",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ha visto en la Ciénaga, el Volcán, el Pico de las Ruinas y la Isla Ingel, entornos muy distintos que van desde los pantanos hasta los volcanes.",
+   "iconos": [
+    "forest",
+    "volcano",
+    "mountain",
+    "volcano2"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que el Shogun Ceanataur común gracias a sus mortíferas pinzas. Como las armaduras de los cazadores no sirven de nada frente a sus ataques, se le conoce también como «Rajaescudos». Por ello el Gremio solo permite cazarlo a cazadores con un permiso especial."
+ }
+]

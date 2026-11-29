@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Brachydios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Brachydios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Brachydios_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Wyverns brutos revestidos de una sustancia verdosa explosiva. Se cree que el material es un hongo mucoso único que se detona con la propia saliva del Brachydios. Estas inigualables criaturas también propinan fuertes puñetazos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Como otros wyverns brutos, se asemeja a un dinosaurio, pero a diferencia de ellos tiene unos brazos largos y muy desarrollados. Su cuerpo robusto está protegido por una coraza azul violácea de placas y crestas de obsidiana. Los puños y el cuerno en forma de torpedo están recubiertos de un moho mucilaginoso verde neón con el que vive en simbiosis. Bajo los antebrazos esconde unas garras sin uso aparente y su cola acaba en una maza en forma de corona."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Golpea con los puños y el cuerno, y salta grandes distancias con sus potentes patas traseras; es mucho más ágil que otros wyverns brutos. Al golpear deja charcos del moho, que al separarse de su cuerpo reacciona químicamente y estalla en segundos; si se pega a una víctima, explota sobre ella. Cuando se le agota, se lame los puños para reactivarlo con la saliva. Su coraza resiste sus propias explosiones. Enfurecido, el moho brilla en amarillo y estalla al instante."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.339,18 cm",
+    "±1.932,69 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su coraza de obsidiana le permite vivir en temperaturas extremas: habita sobre todo en volcanes, pero también en la Tundra y otras zonas heladas, e incluso se ha visto en la Isla Desierta.",
+   "iconos": [
+    "volcano",
+    "SnowMountainRedondo",
+    "beach"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y territorial: ataca con ferocidad todo lo que considera una amenaza y expulsa a otros monstruos de su territorio para hacerse sitio. En el Volcán rivaliza con el Agnaktor, uno de los grandes depredadores de la zona, y llega a matarlo. Cuando está cansado caza Rhenoplos, Popo o Bullfango."
+ }
+]

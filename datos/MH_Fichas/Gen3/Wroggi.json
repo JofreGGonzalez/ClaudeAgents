@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Wroggi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Wroggi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Wroggi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro carnívoros con órganos productores de veneno que van de la boca a la garganta. Se mueven en manadas lideradas por un macho alfa. Los miembros inferiores son muy leales y darían la vida para proteger al líder.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tienen una estructura corporal parecida a la de los Jaggi y los Baggi. Su piel es lisa, húmeda, sin escamas y resistente al agua, de color naranja con marcas marrones. Tienen el hocico fino, grandes ojos amarillos y, a cada lado de la cabeza, una bolsa azul translúcida conectada con sus órganos venenosos, que se hincha como un globo cuando escupen."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Producen veneno en unos órganos que van de la boca a la garganta y lo escupen para debilitar a sus enemigos. Su forma de moverse y sus ataques son los mismos que los de las Jaggia, con mordiscos y golpes de cadera, aunque su veneno los hace más peligrosos. No son tan fuertes ni tan resistentes al veneno como su líder."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Prefieren zonas tropicales y húmedas como el Bosque Inundado, aunque también se encuentran en entornos más secos y calurosos, como el Volcán.",
+   "iconos": [
+    "rain",
+    "lake",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Viven en manadas dirigidas por un macho alfa, el Gran Wroggi, más grande y tóxico, que encabeza las cacerías y da la orden de atacar. Sus miembros le son extraordinariamente fieles y obedecen al instante, hasta el punto de sacrificarse para protegerlo. Por su piel húmeda y su veneno recuerdan a los Ioprey de otras regiones."
+ }
+]

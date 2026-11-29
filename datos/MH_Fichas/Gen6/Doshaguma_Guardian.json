@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Doshaguma Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Doshaguma Guardian.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Doshaguma_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral con la energía de un Doshaguma. No se reproduce ni necesita alimento, y subsiste con leche de wyvern. No es nada ágil, pero sí lo bastante duro como para cargar a través de los ataques sin inmutarse.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Doshaguma, por lo que conserva su silueta de oso y su melena. Se diferencia por el pelaje blanco, las marcas y venas azules luminosas de la cabeza y los antebrazos y los ojos completamente negros, comunes a todos los Guardianes. Su saliva, a diferencia de la del Doshaguma común, es un ácido corrosivo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aprovecha la energía de la leche de wyvern para potenciarse: sus zarpazos provocan grandes explosiones y crean cristales de wylact en los charcos de leche. A diferencia del Doshaguma común, lucha casi siempre erguido sobre las patas traseras. Escupe un ácido que reduce la defensa y regenera sus heridas si no se destruyen pronto. Es lento, pero tan resistente que embiste sin detenerse por los golpes."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.251,42 cm",
+    "±1.724,18 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo tras milenios de letargo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Es agresivo con todo lo que se cruza en su camino e intenta destruirlo; ataca incluso a otros de su especie y a Doshaguma comunes, pero no para establecer una jerarquía. Por su origen artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza. Es el primer Guardián que encuentran los cazadores y compite por el territorio con el Anjanath Fulgúreo Guardián."
+ }
+]

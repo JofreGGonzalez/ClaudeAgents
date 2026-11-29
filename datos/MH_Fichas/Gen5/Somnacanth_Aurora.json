@@ -1,0 +1,44 @@
+[
+ {
+  "nombre": "Somnacanth Aurora",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Somnacanth Aurora.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Aurora_Somnacanth_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "La luz ilumina el polvo esparcido en torno a esta subespecie y hace que su fantástica apariencia resplandezca. Rocía chorros helados en lugar de polvo somnífero contra quien ose invadir su territorio, y usa el frío que emana de su cuerpo para helar los alrededores y moverse con fluidez sobre el hielo.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Somnacanth, por lo tanto, comparte casi todas sus características. Se diferencia de él por su cuerpo amarillo pálido y sus aletas azul hielo con degradados morado oscuro. Su bioluminiscencia es blanca en lugar de azul claro, y una fina capa de escarcha le cubre el cuerpo y las aletas. Al enfurecerse, la cresta de su cabeza brilla en azul y morado como una aurora boreal. En su interior posee un saco criogénico, origen de sus poderes helados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su saco criogénico le permite liberar aire frío desde el interior de su cuerpo: lanza un rayo de hielo, una niebla helada que congela al instante una amplia zona y un grito que provoca varias explosiones de escarcha, con capacidades comparables a las del Barioth o el Goss Harag. Congela el suelo a su alrededor para deslizarse con rapidez y rodear a sus presas. Pasa más tiempo en tierra que su pariente y se yergue menos sobre la cola."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.375,04 cm",
+    "±1.900,35 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en pocas zonas, sobre todo en regiones frías como las Islas Heladas y el Bastión, donde pasa más tiempo en tierra firme que el Somnacanth común.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es agresivo con cualquiera que invada su territorio. Atrae a sus presas con su voz de sirena, las rodea deslizándose sobre el hielo, las agota con su frío y las remata; después las arrastra a un lugar oculto para comerlas. Caza monstruos pequeños como los Izuchi y detesta al Aknosom, cuyas llamas perturban su aire frío, por lo que suele expulsarlo de su zona."
+ }
+]

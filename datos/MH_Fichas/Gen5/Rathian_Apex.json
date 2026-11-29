@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Rathian Apex",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathianApex.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Apex_Rathian_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una Rathian tan poderosa que fue coronada Apex. Llena de ira y terror por toda la eternidad, quizá por las cicatrices que cubren su cuerpo. Su cola exuda un veneno más mortífero que el de cualquier monstruo normal. La llamada de un Apex instila su furia atormentada en las bestias cercanas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es prácticamente idéntica a la Rathian común y se parece mucho a la Rathian Maldita: tiene el cuerpo surcado de cicatrices rojas y los ojos rojos, que brillan intensamente cuando se enfurece. Sus dientes son mucho más afilados que los de una Rathian normal, sus alas y patas presentan púas nuevas o más grandes y su cola, como la de la Rathian Maldita, luce espinas mucho mayores."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Conserva los ataques de la Rathian común, con algunos cambios: clava en el suelo púas venenosas que liberan una nube de veneno mortal, mucho más potente que el normal, y lanza coletazos en diagonal. Enfurecida, ejecuta un peligroso triple coletazo que esparce numerosas púas. Su rugido, más estridente y potente, siembra el pánico entre los monstruos y los enfurece."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.936,82 cm",
+    "±2.299,98 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Recorre las tierras de Kamura, del Templo Olvidado y el Bosque Inundado a los Llanos Arenosos y las Grutas de Lava, y encabeza las hordas del Frenesí en la Fortaleza; también aparece en la Jungla.",
+   "iconos": [
+    "mountain",
+    "rain",
+    "desertRound",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Como su contraparte masculina, el Rathalos Apex, es excepcionalmente brutal, feroz y agresiva, y ataca todo lo que ve. Superviviente de las tormentas del Ibushi de Viento, vive en un estado constante de rabia y terror hacia él y lidera las hordas del Frenesí que asaltan Kamura."
+ }
+]

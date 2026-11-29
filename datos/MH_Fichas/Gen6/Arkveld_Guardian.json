@@ -1,0 +1,45 @@
+[
+ {
+  "nombre": "Arkveld Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Guardián Arkveld.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Arkveld_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una especie artificial creada por una civilización ancestral e imbuida con la energía de un monstruo llamado Arkveld, supuestamente extinto. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Arkveld, por lo que es casi idéntico a él. Se diferencia por su color más blanco, por las venas luminosas azules que le recorren la cabeza, el cuerpo, los brazos y los cadenáculos, y por los ojos completamente negros, comunes a todos los Guardianes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los demás Guardianes, absorbe y libera la energía de la leche de wyvern, pero además absorbe energía elemental de otros monstruos con los cadenáculos y la convierte en draco. Los usa como látigos a distancia o como espadas, y al enfurecerse se dividen en dos y provocan explosiones de draco. Estira la cola para golpear por detrás, y algunos golpes crean cristales de wylact que estallan con su energía."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.666,54 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nació en las Ruinas de Wyveria, donde despertó de su capullo, pero recorrió todas las Tierras Prohibidas en busca de los grandes depredadores de cada región.",
+   "iconos": [
+    "tower",
+    "desertRound",
+    "forest",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que otros Guardianes. Tras despertar atacó la aldea de Nata y viajó por las Tierras Prohibidas para absorber la energía de superdepredadores como el Rey Dau, el Uth Duna o el Nu Udra, e incluso devoró Seikret Guardianes. Su sed insaciable lo volvió una amenaza para todo el ecosistema. Con la energía absorbida acabó recuperando la forma biológica original del Arkveld."
+ }
+]

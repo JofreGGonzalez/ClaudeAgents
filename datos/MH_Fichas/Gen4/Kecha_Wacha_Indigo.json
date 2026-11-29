@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Kecha Wacha Índigo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ash Kecha Wacha.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Ash_Kecha_Wacha_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Al igual que los Kecha Wacha comunes, estas bestias arbóreas se cubren la cara con sus duras orejas cuando se les provoca. Lo que las distingue es su capacidad para escupir bolas de fuego y, por supuesto, su característico pelaje pálido.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Kecha Wacha, por lo tanto, comparte casi todas sus características. En lugar del pelaje naranja brillante de la especie común, tiene un pelaje gris azulado y desvaído, con manchas azul oscuro y tonos negros en las manos, los pies y la cabeza. Sus ojos son azules y su cara, rojiza. La máscara de sus orejas, más duras que las de su pariente, tiene un dibujo amarillo anaranjado sobre fondo oscuro."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "En vez de mocos acuosos, escupe por la nariz un líquido inflamable en forma de bolas de fuego. Planea y se mueve entre los árboles con más destreza que su pariente, y sus garras, más afiladas, están más adaptadas a la lucha que a trepar. Sus orejas endurecidas forman una máscara protectora tan resistente que las armas rebotan en ella; por eso se cubre la cara casi todo el tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±779,77 cm",
+    "±1.329,15 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Comparte los bosques de su pariente, como la Estepa Otoñal, la Selva Jurásica o el Vergel Eterno, pero se mueve mucho más por terreno llano que entre las copas.",
+   "iconos": [
+    "lakeRound",
+    "thicket",
+    "travelRedondo"
+   ]
+  },
+  "comportamiento": "Su ecología es muy parecida a la del Kecha Wacha común, aunque pasa más tiempo en tierra. Es más astuto y retorcido que su pariente: juega con sus presas y las desconcierta con la variedad de sus ataques antes de acabar con ellas."
+ }
+]

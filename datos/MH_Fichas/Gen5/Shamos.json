@@ -1,0 +1,39 @@
+[
+ {
+  "nombre": "Shamos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Shamos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Shamos_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Pequeños monstruos nocturnos. Son especialmente vulnerables a los fogonazos cegadores del Tzitzi-Ya-Ku, pero cuando se juntan en un buen grupo pueden convertirse en una amenaza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns de colmillos cuadrúpedos, de constitución lobuna pero con un aspecto que recuerda al de un pez. Su cabeza es parecida a la de un gato, con orejas dirigidas hacia atrás, enormes ojos naranjas y una boca llena de pequeños colmillos. Las escamas de la cabeza y del lomo son rojizas o rosadas, con una pequeña aleta dorsal, y el vientre, las patas y la cola son azul marino con manchas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus ojos, desproporcionadamente grandes, les permiten ver en la oscuridad más absoluta, lo que los convierte en eficaces cazadores nocturnos que atacan en pequeñas manadas. A cambio, son muy sensibles a la luz: se ciegan con facilidad y suelen retirarse ante cualquier fuente luminosa o ante el fuego."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern de\ncolmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pasan el día en los rincones oscuros de los Altiplanos Coralinos y salen sobre todo de noche; también habitan la zona coralina de las Tierras Destino.",
+   "iconos": [
+    "coral",
+    "cave"
+   ]
+  },
+  "comportamiento": "Son cazadores agresivos y gregarios. Se agrupan para ahuyentar a posibles depredadores, como el Tzitzi-Ya-Ku, al que detestan especialmente por sus destellos cegadores. Por su anatomía y su conducta se cree que podrían estar emparentados con los Jagras."
+ }
+]

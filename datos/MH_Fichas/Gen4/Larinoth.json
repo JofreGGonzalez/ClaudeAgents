@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Larinoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Larinoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Larinoth_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Gigantescos herbívoros, pacíficos hasta que el cazador amenaza a sus crías. Su largo cuello les permite comer hojas y nueces sin cesar para mantener su tamaño; si se les ataca mientras comen, sueltan esos frutos. Sus órganos producen un sonido muy peculiar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un herbívoro de tamaño enorme, mayor incluso que muchos monstruos grandes, con la silueta de un dinosaurio saurópodo como el braquiosaurio. Debe su gran altura a un cuello larguísimo. Su piel es verde oliva, con el vientre amarillo crema, y una hilera de placas con púas le recorre el lomo desde la cola, redondeada como una maza, hasta la cresta de la cabeza. Esas crestas tienen orificios, como una ocarina."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su largo cuello le permite alcanzar las hojas y los frutos de los árboles más altos, inaccesibles para otros herbívoros. La cresta perforada de la cabeza funciona como un órgano sonoro con el que emite sus llamadas características, de donde viene su título de «wyvern cuello cantor». Aunque es pacífico, cuando defiende a sus crías aplasta a los intrusos con las patas delanteras."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [
+    "±2.151,59 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Pasta en las praderas abiertas y los bosques de la Fronda Arcaica, donde abundan los árboles altos de los que se alimenta; también se ha visto en la isla de Hakolo.",
+   "iconos": [
+    "travelRedondo",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Vive en grupos familiares, como los Aptonoth, y pasa el día comiendo para mantener su enorme cuerpo. Es pacífico con los cazadores y con otros monstruos, pero defiende ferozmente a sus crías de cualquier amenaza. Es la presa principal del Glavenus."
+ }
+]

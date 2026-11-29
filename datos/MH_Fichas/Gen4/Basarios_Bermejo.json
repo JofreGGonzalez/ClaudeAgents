@@ -1,0 +1,43 @@
+[
+ {
+  "nombre": "Basarios Bermejo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BasariosRubi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHST2-Ruby_Basarios_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Una variante de Basarios que esparce los cristales de su lomo para defenderse de los atacantes, lo que ofrece la oportunidad de extraer minerales raros. Salta sobre él cuando su caparazón dorsal esté roto para que se dé la vuelta y exponga su débil barriga.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una subespecie de Basarios, por lo tanto, comparte casi todas sus características. Se diferencia de él por el conjunto de cristales rosados que le brotan de todo el lomo y que le permiten camuflarse entre las formaciones cristalinas del Vergel Eterno; su variedad indica una dieta distinta de la de su pariente rocoso. Como vive en un entorno rico en vegetación, su parte inferior está cubierta de musgo y plantas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su caparazón es muy resistente y difícil de penetrar. Al parecer, los cristales que incorpora de las vetas minerales del Vergel refuerzan aún más sus defensas. Ataca como el Basarios común, con proyectiles de fuego y gases venenosos o somníferos, pero además se sacude para lanzar los cristales de su lomo con gran fuerza contra sus enemigos y desprende otros al golpear con el cuerpo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern rocoso",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.269,59 cm",
+    "±1.783,13 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se encuentra en el Vergel Eterno, probablemente porque los cristales rosados de los que se alimenta no existen en ningún otro lugar.",
+   "iconos": [
+    "lakeRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Como el Basarios común, pasa gran parte del tiempo enterrado y camuflado como una roca, aunque sus cristales lo delatan con facilidad. Si se le molesta ataca, pero mientras está enterrado no reacciona con agresividad ante cazadores u otros monstruos que se le acercan. Pese a lo que pueda parecer, no es la forma juvenil del Gravios Negro."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Odogaron Ébano Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Odogaron Ébano Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Ebony_Odogaron_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral e imbuida con la energía del Odogaron Ébano. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern. Trata de arrinconar a sus objetivos con ráfagas de ataques de su cola y sus garras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Odogaron Ébano, por lo que conserva su silueta y sus garras desarrolladas. Se diferencia por las marcas blancas del cuerpo y las patas delanteras, las venas azules luminosas que lo recorren y los ojos completamente negros, comunes a todos los Guardianes. Junto con el Anjanath Fulgúreo Guardián, es el único constructo basado en una subespecie."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha como el Odogaron Ébano: lanza rápidas ráfagas de zarpazos que causan sangrado, coletazos, mordiscos y aliento de draco. Como los demás Guardianes, se potencia con la leche de wyvern: sus garras y su cola provocan explosiones y crean cristales de wylact que detona con su energía de draco. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.222,1 cm",
+    "±1.722,05 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Fue creado como centinela por la antigua civilización de Wyveria y, tras milenios de letargo, ha despertado en los últimos años. Es agresivo con los intrusos. Por su origen artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza; es el único Guardián que se le enfrenta en una auténtica disputa territorial, aunque suele salir perdiendo."
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "nombre": "Garangolm",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Garangolm.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRS-Garangolm_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Monstruo de cuerpo enorme y rígido. Suele ser manso y vive en tierras fértiles. Sus secreciones abonan las plantas, por lo que vive en simbiosis con la flora que le crece encima, y las usa para endurecer las plantas y la tierra que le rodean y potenciar con ellas sus ataques.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una gigantesca bestia con colmillos con aspecto de gorila, cuyo diseño combina el gólem y el monstruo de Frankenstein. Su dorso está cubierto por una coraza gruesa y rígida, verde y marrón, cubierta de musgo, que forma dos grandes puntas sobre los hombros y, en la cabeza, una enorme corona y una placa en el mentón. Sus brazos están muy desarrollados y acorazados, y tiene una cola larga y gruesa acabada en púas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Además de su fuerza descomunal, segrega una savia que hace crecer plantas sobre su cuerpo y endurece la tierra. Al enfurecerse hunde los brazos en el suelo y los saca transformados: el derecho cubierto de roca fundida, cuyas explosiones le impulsan por los aires, y el izquierdo de musgo empapado que estalla en agua. Golpea con ellos, barre con la cola y lanza rocas. En su estado normal es casi inmune a los elementos."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con\ncolmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.529,30 cm",
+    "±1.789,39 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive sobre todo en los pantanos del Bastión de Elgado y vaga también por el Bosque Inundado: zonas fértiles y húmedas donde prospera el musgo de su coraza.",
+   "iconos": [
+    "forest",
+    "rain",
+    "castle"
+   ]
+  },
+  "comportamiento": "Es solitario, pacífico y dócil: suele dormir o recorrer su territorio con calma, y cada día cubre sus brazos de musgo y lava, usando uno para escarbar en busca de hierba y peces y el otro para limpiarse el lomo. Pero se vuelve hostil en cuanto lo atacan, y cuanto más se enfada, más fuerte es. Es uno de los Tres Señores de Elgado y disputa el territorio a monstruos como el Lunagaron."
+ }
+]

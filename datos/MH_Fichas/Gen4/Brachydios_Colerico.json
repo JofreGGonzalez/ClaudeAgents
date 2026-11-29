@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Brachydios Colérico",
+  "titulo_png": "Monster Hunter/Frames/Titulo_BrachydiosFurioso.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWI-Raging_Brachydios_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Variedad de Brachydios mucho más grande de lo habitual en su especie. La baba que recubre su cuerpo se activa con el tiempo y explota con una violencia aún mayor que la de sus congéneres.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una variante del Brachydios común, notablemente más grande y por ello más lenta. Su caparazón es verde oscuro en lugar de violáceo, más duro y resistente que el de la especie normal. Lo que más destaca es que está casi por completo cubierto de una baba explosiva amarillo anaranjada, en los brazos, la cabeza, el lomo y la cola, que se vuelve roja cuando se enfurece. Ese moho es de un tipo anómalo y mucho más volátil."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su baba estalla mucho más deprisa y con más fuerza que la del Brachydios común, y los charcos que deja en el suelo explotan antes. Con el tiempo se vuelve roja e inestable, hasta estallar casi al instante al menor golpe o contacto. Sus ataques son tan potentes que pueden matar de un solo golpe. Llevado al límite, pierde casi toda la baba: su caparazón se agrieta y humea, y esparce una sustancia como lava que hace estallar con un rugido, aunque se hiere a sí mismo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±2.130,5 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se le ha encontrado en la volcánica Isla Ingel y, en el Nuevo Mundo, en las zonas volcánicas de las Tierras Destino, donde su baba alcanza su estado de sobreactivación.",
+   "iconos": [
+    "volcano2",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Como indica su nombre, es mucho más agresivo que el Brachydios común y ataca sin descanso aunque se dañe su propio cuerpo. Es tan tenaz que, si se siente superado, en lugar de huir intenta llevarse a su atacante por delante. Pese a su nombre, no tiene relación con el virus del Frenesí del Gore Magala."
+ }
+]

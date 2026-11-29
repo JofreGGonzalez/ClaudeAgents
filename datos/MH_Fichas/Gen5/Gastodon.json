@@ -1,0 +1,37 @@
+[
+ {
+  "nombre": "Gastodon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gastodon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Gastodon_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Monstruos de instintos gregarios que habitan en el Lecho de los Ancianos. Se alteran con facilidad ante los intrusos y llegan a cargar contra monstruos que les doblan en tamaño.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Parecen un cruce entre un pequeño dinosaurio bípedo y un bisonte. Tienen una constitución similar a la de los Kestodon, pero su cuerpo escamoso es rojizo y en la cabeza lucen una tupida melena oscura y unos cuernos que recuerdan a los de un bisonte. Esa melena, resistente al calor, es mayor en los machos que en las hembras."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su principal arma es la carga con la cabeza y los cuernos, que lanzan en grupo incluso contra monstruos mucho más grandes. Cuando detectan una amenaza, las marcas de su cabeza se iluminan de un rojo intenso como señal de alerta y de agresividad."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se encuentran en el Lecho de los Ancianos, una región volcánica a cuyo clima extremo se han adaptado desarrollando una melena resistente al calor.",
+   "iconos": [
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Viven en manadas y son muy territoriales: se vuelven hostiles en cuanto un cazador se acerca demasiado y atacan en grupo a otros monstruos, incluso mayores que ellos. Pese a su ferocidad, son presa habitual de los grandes depredadores de la zona, como Bazelgeuse o Lavasioth."
+ }
+]

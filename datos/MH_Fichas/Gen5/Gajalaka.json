@@ -1,0 +1,40 @@
+[
+ {
+  "nombre": "Gajalaka",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gajalaka.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Gajalaka_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Pequeña tribu de lynians enmascarados del Nuevo Mundo, conocida como la «tribu de las máscaras extrañas». Desconfiados y belicosos, reciben a los forasteros con cuchillos y bombas, aunque pueden convertirse en valiosos aliados.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños humanoides que se parecen más a los Shakalaka que a los Felynes: carecen de pelaje, tienen la piel de un tono rosa rojizo cubierta en parte con tejidos y llevan una gran máscara tribal roja que solo deja ver sus brillantes ojos amarillos. Los adornos de la máscara varían de color (azul, amarillo o morado) según el estado que provocan sus armas. Los de las Cavernas de El Dorado llevan máscaras doradas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Combaten con cuchillos arrojadizos y bombas impregnados de sustancias que provocan sueño (máscara azul), parálisis (amarilla) o veneno (morada), y los usan tanto contra cazadores como contra monstruos grandes; en plena refriega llegan a envenenarse entre ellos por accidente. Cuando colaboran con un cazador, bombardean al monstruo con armas de tipo bazuca. Al ser derrotados, se entierran en el suelo y escapan."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Su aldea se esconde en las cavernas del Lecho de los Ancianos, pero la llegada de Nergigante y otros monstruos los ha dispersado por el Bosque Primigenio, el Yermo de Agujas, los Altiplanos Coralinos y el Valle Putrefacto.",
+   "iconos": [
+    "cave",
+    "volcanic",
+    "lakeRound",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan en cuanto alguien se les acerca demasiado. Viven en tribu y son la única tribu de lynians del Nuevo Mundo gobernada por un líder más grande y fuerte, el Líder Gajalaka. Si un cazador consigue llegar hasta él y ganarse su confianza, la tribu deja de ser hostil, le muestra sus atajos y le ayuda en las cacerías."
+ }
+]

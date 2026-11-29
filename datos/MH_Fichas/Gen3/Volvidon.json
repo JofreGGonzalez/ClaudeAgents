@@ -1,0 +1,42 @@
+[
+ {
+  "nombre": "Volvidon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Volvidon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHRise-Volvidon_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Bestias dentudas con gruesos caparazones rojos resistentes a la lava. Su cuerpo redondo es ideal para rodar en terrenos calientes y sus largas lenguas les permiten capturar insectos. Su saliva tiene una peligrosa toxina paralizante.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una bestia con colmillos de tamaño mediano, algo mayor que un Aptonoth, que recuerda a un armadillo. Lo cubre una serie de placas rojas, segmentadas en la zona central, que le permiten enrollarse como una bola y resisten la lava. Por debajo es amarillo con marcas azules. Tiene el hocico fino, ojos de aspecto reptiliano, grandes garras en las patas delanteras y una lengua larguísima y pegajosa, como la de un camaleón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se hace una bola para desplazarse rodando y para aplastar a sus enemigos, rodando hacia delante, hacia atrás o hacia los lados, o saltando para caer con todo su peso. Con la lengua atrapa insectos y atrae hacia su boca a presas y rivales. Escupe bolas de saliva que paralizan y libera un gas fétido que impregna a sus víctimas de hedor. También usa zarpazos y embestidas como el Arzuros y el Lagombi."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±613,08 cm",
+    "±892 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habita en lugares cálidos y secos, como los Llanos Arenosos y el Volcán, aunque también se ha visto en la Isla Desierta y otras regiones más templadas.",
+   "iconos": [
+    "desertRound",
+    "volcano",
+    "beach"
+   ]
+  },
+  "comportamiento": "Suele evitar los problemas, pero si se le acorrala se vuelve sorprendentemente agresivo. Es insectívoro y atrapa con su lengua neopterones como los Bnahabra y los Altaroth; se cree que esta dieta es la que da a su saliva su poder paralizante."
+ }
+]

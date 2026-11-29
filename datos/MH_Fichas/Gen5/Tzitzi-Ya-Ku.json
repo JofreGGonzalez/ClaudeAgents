@@ -1,0 +1,41 @@
+[
+ {
+  "nombre": "Tzitzi-Ya-Ku",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Tzitzi-Ya-Ku.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Tzitzi-Ya-Ku_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Extraño monstruo que ciega tanto a sus presas como a sus enemigos con los destellos de un órgano especial situado junto a la cabeza, para después rematarlos con sus fuertes patas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern ave de tamaño medio con aspecto de deinonico, emparentado con el Kulu-Ya-Ku y cubierto de escamas azul marino. Tiene patas traseras largas y potentes con pies anchos y grandes garras, y brazos musculosos con tres dedos alargados para sujetar a sus presas. Una fila de espinas cortas le recorre el lomo. Su rasgo más llamativo son dos aletas retráctiles a los lados de la cabeza que se despliegan en abanico mostrando una cresta de colores vivos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Las aletas de su cabeza son un órgano fotosensible que emite intensos destellos de luz, con los que desorienta y aturde a atacantes y presas para tomar ventaja. Después ataca con potentes patadas, también laterales, y embestidas con las patas, al estilo del Gran Maccao. No puede volar. Si se le daña la cabeza, el alcance de sus destellos se reduce."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±786,76 cm",
+    "±1.117,55 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las zonas bajas y sombrías de los Altiplanos Coralinos, lejos del dominio de los wyverns que gobiernan las cotas altas.",
+   "iconos": [
+    "coral"
+   ]
+  },
+  "comportamiento": "Ocupa un lugar bajo en la cadena alimentaria: usa su coloración oscura para camuflarse y acechar entre la maleza. Ante monstruos más fuertes los deslumbra y huye, aunque tiene la costumbre de lanzar destellos a cuantos están cerca antes de marcharse. No duda en robar a criaturas más vulnerables, como los Shamos, sensibles a la luz. Sus cadáveres sirven de alimento a los Girros del Valle Putrefacto."
+ }
+]

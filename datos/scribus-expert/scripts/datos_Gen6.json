@@ -1,0 +1,1456 @@
+[
+ {
+  "nombre": "Baunos",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Baunos.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Baunos_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns alados oriundos de los Llanos Barlovento. En lugar de cazar sus propias presas, se alimentan de la carroña que vislumbran desde las alturas. A la mínima señal de peligro, hacen vibrar las plumas del tórax para emitir un rugido ensordecedor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños dracoalados semejantes a pterosaurios, en concreto a un Dimorphodon. Su piel es de color pardo oscuro, con la cara y el vientre rojos y la cara inferior de las alas rosada. Tienen un pico corto y grueso y los ojos amarillos. El pecho está cubierto de unas plumas especiales que hacen vibrar para producir sonido."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Vuelan con soltura y aprovechan su altura para localizar cadáveres a gran distancia. Su principal defensa es acústica: al hacer vibrar las plumas del tórax emiten un chillido ensordecedor que intimida a los intrusos. Esas plumas forman las cápsulas chillonas, que los cazadores arrancan con la eslinga; al perderlas, los Baunos caen al suelo."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se ven por todos los Llanos Barlovento, sobre todo en los acantilados rocosos de la zona desértica, donde descansan en lugares altos a salvo de los depredadores.",
+   "iconos": [
+    "desertRound",
+    "canyon1"
+   ]
+  },
+  "comportamiento": "Son carroñeros: sobrevuelan su territorio y descienden en cuanto avistan el cadáver de otro monstruo, en lugar de cazar por sí mismos. Evitan el enfrentamiento y solo recurren a su rugido cuando se sienten amenazados. Durante las inclemencias de los Llanos se refugian para protegerse de los rayos."
+ },
+ {
+  "nombre": "Bulaqchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Bulaqchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Bulaqchi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Neopterones que forman enjambres para subyugar a sus presas, a las que disuelven desde dentro. Inoculan jugos digestivos en los cadáveres con sus bocas en forma de aguja, pero cualquier ruido fuerte basta para inmovilizarlos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Recuerdan a mosquitos gigantes incapaces de volar, con el exoesqueleto amarillo o amarillo verdoso. Tienen grandes ojos compuestos, una boca larga en forma de aguja y pequeñas antenas plumosas como las de las polillas. Su abdomen está cubierto de largos pelos negros que cuelgan como una red y forman una especie de cola. Las patas delanteras les sirven también como órganos sensoriales."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son lentos, pero atacan en enjambre con picotazos, golpes y embestidas, y pueden saltar sobre su víctima para inmovilizarla. Con la boca inyectan jugos digestivos que licuan los tejidos para sorberlos. La gran sensibilidad de sus patas delanteras es también su punto débil: el ruido de una cápsula chillona o de una noctiluca los deja aturdidos."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en enjambres en las cuevas de los Llanos Barlovento, donde se posan en paredes y techos para descansar tras alimentarse.",
+   "iconos": [
+    "cave",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan todo lo que se les acerca. Tienden emboscadas a las manadas de herbívoros que entran en las cuevas, dejándose caer desde el techo, y también se alimentan de carroña. Después de comer quedan hinchados y torpes. A su vez son presa del Chatacabra, que los atrapa con su larga lengua pegajosa."
+ },
+ {
+  "nombre": "Ceratonoth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ceratonoth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Ceratonoth_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Famosos por sus enormes rebaños. Durante las tormentas de arena, los machos usan sus grandes púas para desviar los rayos, y a veces se les forma fulgorita en el cuerpo. Ante un gran depredador, reaccionan rápido para poner a salvo al resto del rebaño.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son herbívoros cuadrúpedos de aspecto reptiliano que se asemejan a pangolines. Tienen un hocico largo y el lomo cubierto de escamas superpuestas de color pardo amarillento. Su cola, casi tan grande como el cuerpo, cuelga baja y está protegida por placas anchas. Los machos son más oscuros y lucen tres grandes púas sobre el lomo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "No tienen capacidad de ataque y su defensa es la huida en manada. Las púas de los machos actúan como pararrayos: atraen las descargas de las tormentas y las conducen al suelo, protegiendo a las hembras y a las crías. Este proceso puede fundir la arena y dejarles fulgorita adherida al cuerpo."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en la sabana de los Llanos Barlovento. En la sequía cruzan las cuevas hacia el desierto en busca de agua, y en la bonanza vuelven a las praderas con sus crías.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Son dóciles y viven en grandes rebaños de machos, hembras y crías. Durante las mareas de arena se agrupan alrededor de los machos, que los guían a un lugar seguro cuando aparece un depredador. Son presa habitual del Doshaguma y del Rey Dau, y los Bulaqchi los asaltan en las cuevas. Por su calma, pequeñas aves (picaescamas) se posan en su lomo."
+ },
+ {
+  "nombre": "Comaqchi",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Comaqchi.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Comaqchi_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Neopterones de los Acantilados del Témpano que apenas se mueven y pasan casi todo el tiempo colgados de los muros en enormes colonias. Sus patas delanteras están adaptadas para golpear, y su cola con aguijón inyecta un somnífero que facilita la caza.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son insectos carnívoros gigantes parecidos a los Bulaqchi, pero con un exoesqueleto rosado, liso, lustroso y cubierto de pequeños pelos. En lugar de un pico afilado tienen un hocico corto. Sus patas delanteras son gruesas y redondeadas, como las de un camarón mantis, y su abdomen termina en un aguijón azulado parecido al de un escorpión."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Dan puñetazos con sus patas delanteras y clavan el aguijón para inyectar una toxina sedante que provoca sueño. Atacando en grupo son capaces de dormir incluso a monstruos grandes. Como los Bulaqchi, son muy sensibles al ruido y quedan aturdidos con una cápsula chillona o una noctiluca."
+   }
+  ],
+  "ficha": {
+   "clase": "Neopterón",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan en las cuevas de los Acantilados del Témpano, adheridos a paredes y otras superficies verticales.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Viven en colonias numerosas y pasan la mayor parte del tiempo inmóviles en las paredes, aunque suelen salir a cazar en pequeños grupos. Asaltan a sus presas en conjunto, las adormecen con el aguijón y así pueden alimentarse sin resistencia."
+ },
+ {
+  "nombre": "Cría de Nerscylla",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Cria de Nerscylla.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nerscylla_Hatchling_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "La forma larval de un temnoceran que vive en los Acantilados del Témpano. En esta fase no pueden usar la membrana ni causar estados alterados como los Nerscylla adultos, pero estos pequeñines hacen piña, acorralan a la presa y después atacan a la vez.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son Nerscylla recién eclosionados y se parecen a los adultos en miniatura. Al ser jóvenes, aún no tienen las pieles de Gypceros con las que se cubren los adultos ni las espinas de veneno cristalizado: su exoesqueleto es simplemente blanco con marcas marrones. Son el primer monstruo pequeño sin nombre propio."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Carecen todavía del veneno, del aguijón somnífero y de la seda de los adultos, así que se limitan a morder. Son frágiles por separado, pero se reúnen por docenas para rodear a la presa y abalanzarse sobre ella todas a la vez. Su gran número las hace molestas incluso para un cazador."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se han encontrado en los Acantilados del Témpano, sobre todo en el nido del Nerscylla, aunque los adultos viven en muchas otras regiones.",
+   "iconos": [
+    "cave",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Viven en colonias numerosas que se instalan en nidos, agujeros y en los cuerpos de las presas. Reaccionan en grupo cuando se las provoca y cazan en masa. Su primera aparición fue en la película de Monster Hunter, donde se las mostraba como parásitos que eclosionaban de huéspedes vivos."
+ },
+ {
+  "nombre": "Dalthydon",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Dalthydon.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Dalthydon_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros que viven en rebaños y cambian de hábitat en respuesta a los cambios climáticos. Se crían como ganado y son fundamentales en la vida humana. Aunque suelen ser mansos, ante una amenaza adoptan una formación defensiva y embisten con sus corazas craneales.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Se asemejan a dinosaurios bípedos parecidos al Olorotitan, con rasgos de oveja: orejas largas, una densa lana blanca y parda sobre la piel gris y pupilas horizontales como las de las cabras. Tienen el hocico alargado y rectangular, una gran cresta craneal en forma de escudo y cuernos en espiral como los de un carnero. Las crías tienen la cresta sin desarrollar, no tienen cuernos y son de colores claros."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su única arma es la coraza craneal, con la que embisten a los atacantes, de forma parecida a los Kestodon. Cuando el rebaño corre peligro, los adultos forman un frente defensivo para proteger a las crías. Su lana y su leche son muy apreciadas por los humanos."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Alternan entre los Llanos Barlovento y el Bosque Escarlata según la estación. En la aldea de Kunafa se crían como ganado.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "forest"
+   ]
+  },
+  "comportamiento": "Son dóciles y viven en rebaños pequeños que se desplazan según el clima. Son presa fácil de depredadores como el Gajios y el Doshaguma. En Kunafa se crían por su leche, con la que se elabora el famoso queso de la aldea, y por su lana. Por su diseño y su nombre parecen parientes cercanos de los Kestodon."
+ },
+ {
+  "nombre": "Gajios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gajios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gajios_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Leviatanes con un hocico inconfundible que habitan junto a las aguas. Si hay bastante profundidad, los Gajios permanecen sumergidos y solo asoman el hocico en busca de presas. Sus cuernos sirven para obtener cápsulas de sangrado, aunque suelen dar guerra.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños leviatanes muy parecidos a los cocodrilos reales, de color verde oscuro. Su rasgo más llamativo es el hocico, relativamente corto, con una hilera de escamas en forma de cuerno a cada lado que le dan el aspecto de una sierra de doble filo. Unos osteodermos planos forman bordes aserrados amarillentos a los lados de la cabeza y del cuerpo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son cazadores al acecho: se quedan sumergidos con solo la punta del hocico fuera del agua y se lanzan sobre las presas que se acercan. Los cuernos del hocico provocan heridas sangrantes; por eso los cazadores los arrancan con la eslinga para fabricar cápsulas de sangrado, aunque el Gajios se defiende con fiereza."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven junto al agua, en el río de los Llanos Barlovento y en varias zonas del Bosque Escarlata, donde pasan la mayor parte del tiempo sumergidos.",
+   "iconos": [
+    "lake",
+    "forest"
+   ]
+  },
+  "comportamiento": "Son solitarios y, como los cocodrilos, pasan casi todo el tiempo en el agua. Atacan a los herbívoros que se acercan a beber, como los Dalthydon. Su diseño está inspirado en el Desmatosuchus, un pariente extinto de los cocodrilos."
+ },
+ {
+  "nombre": "Gelidron",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Gelidron.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Gelidron_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Anfibios muy comunes en la Cuenca Oleosa. Su baba subcutánea los protege de quemaduras, y con sus enormes lenguas carnosas emboscan a sus presas. Por desgracia para ellos, su carne es sabrosísima, lo que los pone en el punto de mira de todo carnívoro... y de los habitantes de Azuz.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son anfibios pequeños, no más altos que una persona, muy parecidos a una salamandra gigante. Tienen el cuerpo rechoncho, las patas cortas, la cabeza grande y negra con ojos diminutos y una cola gruesa. Su piel morada y azul, con motas amarillentas, recuerda a una mancha de aceite sobre el agua. Una espesa capa de mucosa translúcida los cubre por completo y se oscurece cuando se sumergen en el petróleo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su baba subcutánea los aísla del calor y les permite bucear en petróleo y alquitrán sin quemarse. Atrapan a sus presas a gran velocidad con una lengua rosada y pegajosa, y gracias a las almohadillas vellosas y las garras afiladas de sus dedos escalan paredes verticales. Carecen de defensas eficaces: ante una amenaza abren la boca para intimidar y, si no funciona, huyen a las pozas más profundas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en grupos numerosos en las pozas de petróleo y alquitrán de la Cuenca Oleosa, una región seca y calurosa con muy poca vegetación.",
+   "iconos": [
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son lentos, dóciles y sobre todo nocturnos. Se alimentan de crustáceos que viven en el petróleo, como los centollos fangosos, que tragan enteros. Al no haber apenas plantas ni grandes herbívoros, son la base de la cadena alimentaria de la Cuenca: el Kranodath los caza en masa y los habitantes de Azuz los asan enteros. Se cree que solo su alta tasa de reproducción los salva de la extinción."
+ },
+ {
+  "nombre": "Harpios",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Harpios.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Harpios_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns alados que destacan por el largo y afilado cuerno de la cabeza. Por grandes que sean, jamás atacan a los cazadores y prefieren permanecer junto al agua en busca de peces. Cuando los peces grandes empujan a los pequeños a la superficie, se dan auténticos banquetes de Harpios.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son dracoalados de un hermoso color azul celeste y azul oscuro. En la cabeza tienen una cresta amarilla parecida a la aleta dorsal de un pez vela y un cuerno largo y afilado que pueden plegar hacia atrás o alinear con el hocico, como la punta de un arpón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son pescadores expertos: sobrevuelan los bancos de peces y se lanzan en picado al agua para ensartarlos por sorpresa con el cuerno. Este cuerno es tan duro y afilado que los cazadores lo arrancan con la eslinga para usarlo como munición perforante. No tienen otra forma de defenderse y huyen cuando se les ataca."
+   }
+  ],
+  "ficha": {
+   "clase": "Dracoalado",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Habitan sobre todo junto a las aguas del Bosque Escarlata, aunque también anidan en los acantilados de la Cuenca Oleosa.",
+   "iconos": [
+    "forest",
+    "lake",
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son piscívoros y pacíficos: nunca atacan a los cazadores y prefieren huir. Al atardecer se reúnen sobre la presa del Bosque Escarlata durante el frenesí de los peces; vuelan en círculo sobre el banco y van cayendo en picado uno tras otro para arponearlos."
+ },
+ {
+  "nombre": "Kranodath",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Kranodath.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Karanodath_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Carnívoros que habitan en la Cuenca Oleosa. Sus cráneos han evolucionado para expandir y retraer la coraza y embestir a su presa con golpes contundentes. Se alimentan de Gelidron y forman pequeñas manadas, y a veces se encaraman a la cabeza de grandes monstruos para aturdirlos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Tienen la silueta de un dromeosáurido, parecida a la de los Talioth: cuerpo delgado, patas largas, brazos flexibles y una cola larga y rígida. Su cuerpo es oscuro, con tonos grisáceos o negros y bordes dorados en el lomo, y la cabeza tiende al morado. Los ojos son diminutos, casi imperceptibles, y la boca está llena de dientes afilados. Sobre el hocico tienen un casco rojo y, de la cabeza y el cuello, salen cuatro gruesas placas reforzadas con pirita."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Pueden abrir y cerrar a voluntad las cuatro placas del cráneo. Al juntarlas, la cabeza adopta forma de martillo y la usan para dar cabezazos contundentes. Atacan incluso a monstruos grandes: se aferran a su cráneo y lo golpean una y otra vez hasta aturdirlo. Los cazadores aprovechan a veces esta conducta para que aturdan a sus presas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se conocen en la Cuenca Oleosa, donde merodean por las zonas de pozas en las que viven sus presas, los Gelidron.",
+   "iconos": [
+    "volcano"
+   ]
+  },
+  "comportamiento": "Son depredadores que cazan en manadas reducidas. Su presa principal es el Gelidron, al que matan en gran número en una sola cacería y cuyos cadáveres dejan amontonados para otros carroñeros. No dudan en enfrentarse a monstruos grandes que se acercan demasiado mientras comen."
+ },
+ {
+  "nombre": "Piragill",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Piragill.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Piragill_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Leviatanes recubiertos de escamas preciosas y apéndices como cuchillas. Rodean a sus presas en grupo, pero la mayoría son demasiado tímidos para dar el golpe de gracia y esperan la ocasión para lanzarse todos a la vez. En el agua no hay criatura más rápida.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son leviatanes pequeños, esbeltos y de cuello largo, con un cuerpo sinuoso de lagarto cubierto de escamas azules. Una franja azul más oscura les recorre la cabeza y el cuerpo hasta la cola, azul marino, que termina en una pequeña aleta vertical. Su cabeza es pequeña, con un hocico corto y ganchudo parecido al pico de un loro. Desde la nariz hasta casi la punta de la cola tienen una hilera de púas rojas y afiladas unidas por membranas, y sus patas cortas acaban en pies palmeados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son nadadores velocísimos que impulsan su cuerpo sinuoso con los pies palmeados y la aleta de la cola. Sus aletas dorsales afiladas como cuchillas pueden despedazar a quien se acerque demasiado. Cazan en grupo: rodean a la presa y esperan un descuido para atacar todos a la vez."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en las aguas del Bosque Escarlata, que es su hábitat principal.",
+   "iconos": [
+    "forest",
+    "lake"
+   ]
+  },
+  "comportamiento": "Forman grupos de cuatro o cinco ejemplares y siempre atacan en conjunto, tanto a monstruos pequeños como grandes. A pesar de ello son tímidos: casi ninguno se atreve a rematar a la presa, y si muere un miembro del grupo, los demás huyen nadando a gran velocidad."
+ },
+ {
+  "nombre": "Porkeplume",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Porkeplume.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Porkeplume_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Wyverns pájaro que viven en manada en el corazón de las Ruinas de Wyveria. Son muy tímidos y, al mínimo indicio de peligro, se protegen hinchando las cerdas de la cabeza. Si la cosa va a más, un miembro de la manada carga contra el enemigo para que los demás puedan huir.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños wyverns ave bípedos con la silueta de un dinosaurio terópodo, parecidos a un Oviraptor e inspirados en la gallina sedosa. Están cubiertos de un plumaje blanco y esponjoso, pardo en las patas y la cola y anaranjado en la cabeza y el vientre. Tienen pico, y un gran copete de plumas blancas en la cabeza oculta unas cerdas afiladas que se erizan cuando se sienten amenazados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su única defensa son las cerdas del copete: las erizan para disuadir a los atacantes y, si hace falta, embisten con ellas a cabezazos. Son tan afiladas que provocan heridas sangrantes, y por eso los cazadores las usan como cápsulas de sangrado para la eslinga."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en el corazón de las Ruinas de Wyveria, aunque también se ven en los Acantilados del Témpano.",
+   "iconos": [
+    "tower",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Son muy asustadizos y viven en pequeñas manadas. Huyen ante cualquier peligro, cazadores incluidos. Cuando la amenaza persiste, un ejemplar se arriesga a cargar contra el enemigo para que el resto del grupo pueda escapar."
+ },
+ {
+  "nombre": "Rafma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rafma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rafma_Icon.png",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Herbívoros que viven sobre todo en regiones frías y forman manadas con un alfa enorme a la cabeza. Ante una amenaza, el alfa descarga la energía estática de su cuerno para paralizar a los enemigos. Se les ha visto caminar por acantilados vertiginosos, para asombro de los observadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños herbívoros cuadrúpedos parecidos a cabras, de cuerpo robusto, pezuñas y cola corta, y recuerdan bastante a los Anteka. Están cubiertos de un denso pelaje pardo, tienen el hocico chato y la frente protegida por escamas negras. Sus dos cuernos son planos; los del alfa son más grandes, en forma de yunque o de hacha. Unas escamas alineadas sobre el cuello, conectadas con los cuernos, brillan cuando se cargan de electricidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son extraordinariamente ágiles: saltan por los campos nevados y escalan paredes casi verticales sin resbalar. Todos se defienden con cabezazos antes de huir, pero el cuerno de los alfas acumula electricidad estática y sus embestidas descargan una corriente capaz de paralizar incluso a monstruos grandes. Ese cuerno puede arrancarse con la eslinga para obtener munición paralizante."
+   }
+  ],
+  "ficha": {
+   "clase": "Herbívoro",
+   "clase_icono": "green-tea",
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Adaptados al frío y a la montaña, recorren en pequeñas manadas los Acantilados del Témpano, y también se ven en las Ruinas de Wyveria.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Viven en manadas pequeñas encabezadas por un alfa y se alimentan de hierbas y brotes que quedan latentes bajo la nieve. Donde la flora y la fauna escasean son una presa codiciada. El alfa es mucho más belicoso que el resto y arriesga la vida distrayendo a los depredadores mientras la manada escapa. Los machos son más grandes que las hembras y tienen el pelaje más anaranjado."
+ },
+ {
+  "nombre": "Seikret Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Seikret Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Seikret_Icon.png",
+  "estrellas": 1.5,
+  "banda_especial": null,
+  "intro": "Wyverns artificiales creados por una civilización ancestral. Recorren a toda prisa las Ruinas de Wyveria en busca de leche de wyvern, su fuente de energía. A diferencia del Seikret primigenio, son agresivos y tienen garras afiladas y peligrosas en las patas delanteras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a partir del Seikret, por lo que conserva su silueta general. Muestra la coloración gris y blanca común a todos los Guardianes y tiene los ojos completamente negros. Las plumas de la cabeza y del lomo son más rígidas y puntiagudas, y sus patas delanteras están armadas con garras más largas y afiladas que las de un Seikret normal. Surgen de pequeños capullos o vainas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Atacan con dientes y garras, y realizan saltos impulsados por la energía de los Guardianes (wylact) que provocan pequeñas explosiones al caer, como sus parientes de mayor tamaño. Son rápidos y, si se sienten en peligro, llaman a otros Seikret Guardianes para rodear al enemigo. Son el único constructo pequeño y el único que puede despertarse antes de la inclemencia."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se encuentran en las Ruinas de Wyveria, donde se incuban en capullos durante la Vigilia del Wyvern y eclosionan al llegar el Despertar.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Son agresivos y atacan a los cazadores en cuanto los ven. Viajan en parejas o tríos y, al despertar, emiten una llamada que despierta a todos los Seikret Guardianes cercanos. Por su naturaleza artificial no forman parte real del ecosistema, aunque el Xu Wu los caza como presa."
+ },
+ {
+  "nombre": "Talioth",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Talioth.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Talioth_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Carnívoros que merodean por los Llanos Barlovento. Sus inconfundibles mandíbulas están diseñadas para aferrar y retener a sus presas, y cazan y se defienden en grupo. No es raro ver a una manada enfrentarse a monstruos más grandes y vencer por superioridad numérica.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son wyverns ave largos y esbeltos, parecidos a los Velociprey pero más delgados y de extremidades más largas. Sus escamas son de color arena con motas azules y anaranjadas, y por el lomo les corre una hilera de escamas cobrizas y rojizas, afiladas como un cuchillo de sierra. Su rasgo más característico es el pico alargado y cruzado, en forma de tijera, con dientes curvos en los bordes; los ojos son pequeños y quedan cerca de la comisura."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus mandíbulas cruzadas sirven para agarrar a la presa y no soltarla. Saltan sobre monstruos grandes, se aferran a ellos con las fauces y los desgastan atacando en manada. Los cazadores astutos aprovechan esta conducta para que distraigan o debiliten a su objetivo principal."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en manadas en las zonas de sabana y de desierto de los Llanos Barlovento.",
+   "iconos": [
+    "desertRound",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Son carnívoros gregarios que cazan y se defienden en grupo. Suelen descansar lejos de otros monstruos, pero atacan a cualquier criatura que se acerque demasiado. La forma de su pico, parecida a la de los piquituertos, hace pensar que podría servirles para abrir presas acorazadas como los Ceratonoth, aunque es una hipótesis de la comunidad."
+ },
+ {
+  "nombre": "Ajarakan",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Ajarakan.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Ajarakan_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Bestias de colmillos con una coraza inconfundible que protege por completo su lomo. Adhieren metal fundido a su cuerpo y se frotan con él para generar calor suficiente para provocar explosiones e incluso fundir el suelo y los proyectiles.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una gran bestia con colmillos parecida a un simio sin pelo, a medio camino entre un mandril y un gorila. Está cubierto de escamas dentadas que, sobre el lomo y la cabeza, se fusionan en un caparazón con forma de llamas o de flor de loto. La cara y el pecho combinan tonos azules y rojos, y tiene la nariz azul y fauces afiladas. Sus brazos son más largos y musculosos que las piernas, con uñas planas y almohadillas de agarre en lugar de garras. La cola, larga y fina, acaba en un mazo de púas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Es fuerte, rápido y ágil como un Rajang. Golpea con puños y embestidas, y la fricción suelta un polvo inflamable que provoca nitro. Al enfurecerse, frota la coraza con garras y cola hasta ponerla al rojo vivo: así funde el suelo, provoca estallidos de lava y derrite flechas y balas. Lanza rocas ardientes y trepa por tuberías y techos para atacar desde arriba. Su ataque final es un giro semienterrado seguido de un salto y un impacto explosivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.047,92 cm",
+    "±1.455,44 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la Cuenca Oleosa, cuyo calor aprovecha para fundir y endurecer los metales de su coraza, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "volcano",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es territorial y agresivo, y desafía a otros monstruos como el Rompopolo usando su fuerza bruta. Se le considera la mayor amenaza de la región durante la fuente ígnea, cuando se le ve en parejas. Aun así, depredadores versátiles como el Nu Udra pueden con varios a la vez. El pueblo de Azuz lo llama simplemente «Gran Simio»."
+ },
+ {
+  "nombre": "Arkveld",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Arkveld.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Arkveld_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un monstruo conocido en la comisión como el «Espectro Blanco». Cuentan que de sus alas salen unos apéndices parecidos a cadenas. Considerado extinto hace mucho tiempo, se desconoce la naturaleza de esta especie.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern volador de aspecto lúgubre y estructura parecida a la del Seregios. Su cuerpo pálido está protegido por escamas grises y placas, y un denso pelaje blanco le cubre el cuello, la cola y las pequeñas membranas de las alas, lo que le da el nombre de «Espectro Blanco». Tiene cuernos de carnero que se curvan hacia abajo como colmillos, una mandíbula acorazada y patas con dos dedos hacia delante y dos hacia atrás. De las muñecas le salen los cadenáculos: dos tendones con filas de huesos que acaban en cuchillas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Blande los cadenáculos como látigos o como enormes espadas, los extiende para golpear a distancia y atrapa a sus rivales con ellos para absorber su energía elemental, que convierte en energía draco. Cargados, se dividen en dos pares y causan explosiones de draco al golpear. Es ágil y acrobático; también embiste con los cuernos, muerde y estira la cola hacia atrás. Vuela pese a sus escasas membranas."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.483,22 cm",
+    "±2.083,17 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo existe en las Tierras Prohibidas, donde aparece como invasor en todas sus regiones: Llanos Barlovento, Bosque Escarlata, Cuenca Oleosa, Acantilados del Témpano y Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "forest",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Se creía extinto, pero la especie resurgió cuando un Arkveld Guardián absorbió energía suficiente para volver a su forma original y fértil. Desde entonces es un superdepredador nómada y agresivo sin enemigos naturales: desafía a Rey Dau, Uth Duna y Nu Udra y absorbe la energía de monstruos menores. En reposo limpia sus cadenas con dientes y garras, y a veces las arrastra en círculos por el suelo, quizá para detectar energía."
+ },
+ {
+  "nombre": "Balahara",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Balahara.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Balahara_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Leviatanes moradores del desierto con caparazones formados con la fulgorita que crean los rayos. Con su esqueleto flexible y su cuerpo serpenteante crean trampas de arenas movedizas para las presas incautas.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán flexible y serpentino, de silueta parecida a la del Agnaktor o el Lagiacrus. Sus escamas pardas, reforzadas con fulgorita, crecen hacia delante en espiral a lo largo del cuerpo y le dan forma de taladro, sobre todo en la cola. Tiene cuatro patas cortas con garras. Carece de ojos visibles; sus fauces se dividen en tres partes con tres lenguas y dientes como sierras, y dentro brillan varios pares de órganos azules parecidos a ojos. A los lados del cuello tiene branquias."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Nada por la arena girando su cuerpo como una barrena, ataca desde abajo y crea trampas de arenas movedizas que atrapan a cazadores y monstruos. En la superficie muerde, embiste y clava la cola como un taladro. Escupe chorros y bolas de una mucosa negra que provoca plaga de agua. Sus órganos bucales apenas captan luz y su mucosa tiene bacterias luminosas que le ayudan a ver en la oscuridad, pero se guía sobre todo por su fino oído."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±1.702,22 cm",
+    "±2.371,64 cm"
+   ],
+   "debilidades": [
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las dunas de los Llanos Barlovento y en el gran desierto con el que conectan, así como en sus cavernas subterráneas. Solo se le encuentra en zonas arenosas.",
+   "iconos": [
+    "desertRound",
+    "cave"
+   ]
+  },
+  "comportamiento": "Es un depredador intermedio de los Llanos, superado por el Doshaguma y el Rey Dau. Aunque suele verse solo, forma grandes grupos en el desierto y llama a otros para acosar a presas grandes como el Doshaguma. Sus presas caen en sus trampas de arena, donde las atrapa con el cuerpo y las engulle. Descansa medio enterrado, vigilando con la cabeza, y ataca a quien invade su territorio."
+ },
+ {
+  "nombre": "Chatacabra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Chatacabra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Chatacabra_Icon.png",
+  "estrellas": 2.0,
+  "banda_especial": null,
+  "intro": "Una gran especie de anfibio que aprovecha su pegajosa saliva para adherirse piedras a las extremidades delanteras con el fin de potenciar sus ataques. Con su larga lengua atrapa y devora presas como los Bulaqchi.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un anfibio de patas delanteras enormemente fuertes, con una postura y una forma de moverse que recuerdan a las bestias con colmillos simiescas, como el Rajang. A diferencia de los anfibios pequeños, su piel está cubierta de escamas rígidas de color turquesa con dibujos negros, que le evitan perder humedad. Su mandíbula inferior tiene púas, como la de un Deviljho, y en la boca esconde una lengua larguísima. Por su forma parece pariente del Tetsucabra."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con la lengua azota a sus enemigos y se lame los brazos para cubrirlos de una saliva adhesiva. Cuando se agita, frota los brazos contra el suelo y se le pegan piedras y mineral, lo que lo acoraza y aumenta el alcance y la fuerza de sus puñetazos; si se rompe esa capa, cae derribado. También carga con la boca abierta. Su lengua pegajosa le permite capturar Bulaqchi por docenas."
+   }
+  ],
+  "ficha": {
+   "clase": "Anfibio",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±443,48 cm",
+    "±617,89 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive casi siempre en los valles y cañones profundos del noroeste de los Llanos Barlovento; rara vez se aventura por las dunas o las praderas.",
+   "iconos": [
+    "canyon1",
+    "desertRound"
+   ]
+  },
+  "comportamiento": "Es un depredador menor que evita competir con monstruos más fuertes, como el Balahara o el Doshaguma. Se refugia en cañones donde estos no caben ni encuentran alimento, y se alimenta sobre todo de insectos, en especial de Bulaqchi. No es muy agresivo, pero se defiende si alguien permanece demasiado tiempo cerca."
+ },
+ {
+  "nombre": "Doshaguma",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Doshaguma.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Doshaguma_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Bestias de colmillos robustas y territoriales que pueden mostrar un comportamiento muy agresivo y dominan un territorio amplio. A veces se las ha visto en grandes manadas, y no dudan en lanzar todo lo que tienen a mano contra sus enemigos, incluso otros monstruos pequeños.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es una gran bestia con colmillos de andares de oso, cubierta de un espeso pelaje pardo dorado que forma una melena de león en la nuca y el lomo. Como el Arzuros, tiene garras de oso y patas delanteras protegidas por pequeñas placas. Su cara es rojiza, arrugada y sin pelo, con dos almohadillas óseas en el cráneo, ojos muy pequeños y colmillos en ambas mandíbulas. La cola es larga y peluda. Los alfas son más grandes y tienen la cara y la melena más rojas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Confía en su fuerza bruta: golpea y aplasta con las zarpas, muerde y carga con las fauces abiertas para devorar a su objetivo. Es tan fuerte que levanta monstruos pequeños, como los Ceratonoth, y los lanza como piedras. Se yergue sobre las patas traseras y ruge para parecer más grande. Al enfurecerse, sus músculos se hinchan hasta abrirle heridas en la piel, y entonces arranca grandes losas de roca del suelo para arrojarlas."
+   }
+  ],
+  "ficha": {
+   "clase": "Bestia con colmillos",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.237,51 cm",
+    "±1.807,61 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Ocupa un territorio muy amplio: recorre los Llanos Barlovento y el Bosque Escarlata, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "lakeRound",
+    "forest",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es agresivo, territorial y ataca a cualquier rival, sea cual sea su fuerza. Es el primer monstruo grande que vive en manadas, normalmente un alfa con dos subordinados; más que cooperar, parecen seguirse para aprovechar las presas que caza otro. Lleva las presas a su guarida, lo que a veces provoca peleas violentas. Caza Ceratonoth y Dalthydon y domina a los Balahara."
+ },
+ {
+  "nombre": "Hirabami",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Hirabami.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Hirabami_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Leviatán que habita en los Acantilados del Témpano. Las zarpas afiladas de su cola y la membrana de su cuello, capaz de atrapar el viento para mantenerlo a flote, hacen del Hirabami un enemigo inusualmente peligroso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán serpentino de cuerpo largo y plano, parecido al del Somnacanth, que mezcla rasgos de lagarto y de pez. Es de color violeta oscuro con tonos cian. Tiene la cabeza puntiaguda y acorazada, como la de un tiburón, con la mandíbula inferior bifurcada y ojos blancos sin pupila. Una gran membrana le recorre los lados de la cabeza y el cuello hasta los hombros. Cada brazo tiene una aleta y una garra en forma de hoz, y la cola acaba en once pares de pinzas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Flota en el aire sin alas gracias a la membrana del cuello, que atrapa los vientos helados, y se mueve con agilidad entre el suelo y el cielo. Ataca sobre todo con las pinzas de la cola y con barridos del cuerpo, y escupe proyectiles helados que congelan a sus víctimas y las inmovilizan. Si se le daña mientras flota, cae al suelo y queda torpe un tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±1.476,81 cm",
+    "±1.908,24 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los Acantilados del Témpano, sobre todo en sus cumbres heladas, donde aprovecha los vientos fríos para planear; también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains",
+    "tower"
+   ]
+  },
+  "comportamiento": "Vive en grupos que anidan en los acantilados y duermen colgados de paredes y techos, agarrados con las escamas, las garras delanteras o las pinzas de la cola. Usa su sustancia congelante para inmovilizar a las presas. Compite con el Blangonga, y en las cumbres heladas convive con el Jin Dahaad, que domina la zona."
+ },
+ {
+  "nombre": "Jin Dahaad",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Jin Dahaad.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Jin_Dahaad_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un leviatán que está en la cima del ecosistema de los Acantilados del Témpano. Mantiene su enorme cuerpo a baja temperatura gracias a las crestas refrigerantes que lo recorren. La escarcha de sus patas le sirve de arma poderosa y para desplazarse por muros y rocas flotantes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán colosal y serpentino de aspecto tétrico, uno de los más grandes de la saga. Su piel gris y correosa está protegida por placas cobrizas, que en el cuello y las patas recuerdan a costillas y vértebras, y por crestas en forma de varilla sobre hombros, caderas y cola. La cabeza es pequeña, con ojos casi ocultos bajo placas, la mandíbula bifurcada y una capucha de cuernos metálicos. El pecho tiene grandes púas y las garras son angulosas, con dos puntas opuestas."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Su cuerpo funciona como un disipador: lleva el calor a las crestas metálicas y enfría su interior y el entorno. Así congela sus garras para trepar por paredes y rocas flotantes, lanza un rayo helado que congela a los cazadores y aturde a otros monstruos, crea estallidos de hielo con patas y cola y se cubre de una armadura de hielo. Su ataque final encierra la zona en hielo, atrae a sus enemigos y estalla en una explosión de nieve y vapor."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Hielo"
+   ],
+   "envergadura": [
+    "±4.560,89 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive exclusivamente en los Acantilados del Témpano y suele residir en sus cumbres heladas más altas, de donde baja a los acantilados durante la inclemencia.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de los Acantilados del Témpano y está más activo durante los vientos helados de la inclemencia. Por su tamaño no tiene competidores ni depredadores naturales; solo el invasor Omega Planetes le hace frente. Es muy territorial y ataca a los cazadores y a los Hirabami que entran en su territorio, a veces con su aliento helado desde lo alto."
+ },
+ {
+  "nombre": "Lala Barina",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Lala Barina.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Lala_Barina_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Un temnoceran que habita el Bosque Escarlata. Su tórax, que puede abrir a voluntad, parece una rosa floreciente. Si se altera, abre sus cerdas como una flor letal y con ellas paraliza todo lo que toca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un temnoceran de tamaño parecido al Nerscylla, pero de aspecto mucho más elegante: exoesqueleto negro y un denso pelaje blanco en el cuerpo y las patas. Sus patas son finas y llenas de espinas, y el primer par se abre en tres garras afiladas. Tiene una cabeza de avispa con grandes ojos y quelíceros, y un aguijón retráctil en el abdomen. Al enfurecerse, este se abre y muestra un mechón de pelos rojos con forma de rosa."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Se mueve con rápidas piruetas, como una bailarina, y se detiene a menudo antes de atacar con garras, patas, mandíbulas y aguijón. Sus fluidos contienen un agente neurálgico que, mezclado con agua, forma los flósculos, cerdas en forma de pétalo que dispara para paralizar. Teje una seda roja y luminosa con la que ata a sus presas, se desplaza y se cuelga en su nido para balancearse y lanzarse sobre su víctima."
+   }
+  ],
+  "ficha": {
+   "clase": "Temnoceran",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±621,88 cm",
+    "±866,44 cm"
+   ],
+   "debilidades": [
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Bosque Escarlata, donde teje enormes nidos de seda roja, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "forest",
+    "thicket",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un depredador que construye grandes nidos rojos en el Bosque Escarlata y marca su territorio esparciendo flósculos paralizantes, cuya presencia delata que anda cerca. Atrapa a sus presas con la seda o las paraliza con sus cerdas. Compite con el Doshaguma por el territorio."
+ },
+ {
+  "nombre": "Nu Udra",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Nu Udra.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Nu_Udra_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Cefalópodo que ejerce su supremacía en el ecosistema de la Cuenca Oleosa. Suele estar recubierto de un fango oleoso al que prende fuego cuando se altera, transformándose en una bestia flamígera. El pueblo de Azuz lo conoce como la «Llama Negra».",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un enorme cefalópodo muy parecido a un pulpo. Seis de sus ocho tentáculos sirven para desplazarse y atacar; los otros dos, más cortos, protegen la boca, un pico óseo. Su piel verde oscura con rayas está siempre cubierta de un fango oleoso negro, y el manto y los tentáculos tienen espinas. En la cabeza tiene unos ojos con cuernos que solo se iluminan al enfurecerse; en realidad es casi ciego y percibe el entorno con los órganos azules luminosos de la punta de sus tentáculos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus tentáculos detectan a los enemigos por separado, de modo que golpea, azota y agarra desde cualquier ángulo, incluso por detrás. Su cuerpo sin huesos le permite enterrarse para emboscar y escurrirse por grietas. Al enfurecerse prende fuego a su capa de aceite: lanza bolas de brea ardiente, expulsa llamaradas por el sifón y desata una lluvia de aceite en llamas que lo deja agotado y apagado. No le afectan los destellos."
+   }
+  ],
+  "ficha": {
+   "clase": "Cefalópodo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.884,32 cm",
+    "±2.386,81 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Solo se ha visto en la Cuenca Oleosa, cerca de las zonas más profundas, donde arden la lava y las llamas. Sale a la superficie durante la fuente ígnea, cuando toda la región se calienta.",
+   "iconos": [
+    "volcano",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de la Cuenca Oleosa. Fuera de la fuente ígnea permanece aletargado en su nido del fondo; cuando llega, sale a cazar, sobre todo Ajarakan, y es capaz de sujetar a tres a la vez. Prefiere acechar oculto y suele ignorar a quien no se acerca, pero lucha con ferocidad si se le provoca. Pone una gran cantidad de huevos de los que nacen sus crías, los Nu Yaya."
+ },
+ {
+  "nombre": "Quematrice",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Quematrice.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Quematrice_Icon.png",
+  "estrellas": 2.5,
+  "banda_especial": null,
+  "intro": "Wyvern bruto con una cola desproporcionadamente larga. Lanza una sustancia inflamable que luego prende arrastrando la cola por el suelo. Suele verse luchando contra otros carnívoros de menor tamaño por la carroña.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto de cuerpo rechoncho que combina rasgos de reptil y de ave, inspirado en la cocatriz. Está cubierto de escamas verdes con rayas rojas y azules, y, como otros wyverns brutos, tiene brazos cortos y grandes patas traseras. Alrededor de los ojos tiene crestas anaranjadas que parecen una máscara, y en la cabeza y la garganta lleva una cresta y una barba carnosas como las de un gallo. Su cola, enorme, está envuelta en capas de piel suelta que segregan un aceite muy inflamable."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha sobre todo con la cola: golpea el suelo, da coletazos laterales o en círculo y suelta un fluido combustible que se vaporiza enseguida y arde al rozar el suelo, creando oleadas de fuego e incendiando la hierba. Así amplía mucho su alcance. También da picotazos y embiste a quien se pone delante."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.107,3 cm",
+    "±1.542,76 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en las praderas y zonas secas de los Llanos Barlovento, y también se ha visto en las Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "lakeRound",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es un monstruo agresivo pero relativamente débil, que rara vez caza: se alimenta sobre todo de los cadáveres de herbívoros que dejan otros depredadores. Por eso suele enfrentarse a carnívoros más pequeños, a los que ahuyenta de la carroña con las llamas de su cola. A veces cae en las trampas de arena de los Balahara."
+ },
+ {
+  "nombre": "Rey Dau",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rey Dau.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rey_Dau_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un wyvern volador que domina los Llanos Barlovento como depredador alfa. Se ha adaptado a los relámpagos que acompañan a la marea de arena, y su capacidad para descargar electricidad con poderosos ataques supone una amenaza incluso para los cazadores más veteranos.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un gran wyvern volador bípedo protegido por una coraza de escamas óseas doradas, con escamas negras en el vientre, las articulaciones y las alas, y espinas en el lomo, la cola y las patas. Sus alas son una sola membrana, como las de los pterosaurios, y llevan una garra en forma de cuchilla. Su cabeza es corta, con dos filas de dientes, y tiene dos pares de grandes cuernos móviles. En el cuello tiene dos ranuras de las que salen aletas azules luminosas cuando concentra electricidad."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Almacena, amplifica y descarga los rayos de la tormenta. Al recibirlos, la arena de sus alas y su cola se cristaliza en fulgorita azul, que electrifica sus ataques y amplía su alcance. Corta con las garras de las alas en ágiles ataques aéreos y ensarta con los cuernos cargados. Al plegar los cuernos, dispara un potente rayo como si fuera un cañón; su ataque final es una gran descarga explosiva sobre su objetivo."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern volador",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.851,37 cm",
+    "±2.571,35 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en los Llanos Barlovento y tiene su guarida en una zona rica en fulgorita que amplifica la electricidad. Durante la marea de arena sobrevuela la región y se posa en cañones y praderas.",
+   "iconos": [
+    "desertRound",
+    "canyon1",
+    "lakeRound"
+   ]
+  },
+  "comportamiento": "Es el superdepredador de los Llanos y está más activo durante la marea de arena. Es muy territorial y ataca a cualquier intruso que vea. Caza herbívoros, como los Ceratonoth, y monstruos menores; solo el Arkveld y el Seregios le plantan cara. El tintineo de la fulgorita de sus alas pone en guardia a toda la región: en Kunafa lo llaman «Heraldo de la Destrucción» y cuelgan carillones de fulgorita para ahuyentar a los monstruos."
+ },
+ {
+  "nombre": "Rompopolo",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Rompopolo.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Rompopolo_Icon.png",
+  "estrellas": 3.0,
+  "banda_especial": null,
+  "intro": "Wyverns brutos moteados oriundos de la Cuenca Oleosa. Con la cola inyectan gas en la tierra y provocan explosiones para alimentarse de las pequeñas criaturas que salen a la superficie. El gas tóxico de su lengua debilita a sus presas, a las que rematan con más explosiones.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto de aspecto extraño, más delgado que sus parientes, con brazos cortos, patas traseras grandes y una cola poderosa. Su piel es morada y azul oscuro. Tiene un pico largo y afilado, como el de un colibrí o la trompa de un mosquito, con una lengua larga que se bifurca, ojos rojizos sin párpados, garras delanteras largas como las de una mantis y almohadillas de geco en los pies. Cabeza, lomo y cola llevan sacos de gas elásticos con espiráculos, y la cola acaba en un aguijón."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Produce dos tipos de gas que almacena en sus sacos: el de la cabeza es venenoso y lo rocía con la lengua en barridos o chorros a distancia; el de la cola es explosivo y lo inyecta en el barro y el aceite con el aguijón, provocando estallidos de brea bajo los pies de sus víctimas. También azota con la lengua, corta con las garras y golpea con la cola. Si se le dañan los sacos, se desinflan y pierde estos poderes."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.066,05 cm",
+    "±1.497,27 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "En las Tierras Prohibidas prefiere las pozas de fango oleoso de la Cuenca Oleosa, donde se oculta para emboscar; en el Viejo Mundo se sabe que habita en zonas pantanosas.",
+   "iconos": [
+    "volcano",
+    "forest"
+   ]
+  },
+  "comportamiento": "Es muy territorial y no duda en pelear con otros de su especie. Se oculta en el fango para emboscar a sus presas y aprovecha sus explosiones para sacar a la superficie a pequeñas criaturas con las que alimentarse. Se disputa el territorio con el Ajarakan, contra el que suele perder. Es uno de los pocos monstruos a los que los habitantes de las Tierras Prohibidas llaman por su nombre."
+ },
+ {
+  "nombre": "Uth Duna",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Uth Duna.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Uth_Duna_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Un leviatán que domina el Bosque Escarlata como depredador alfa. Se ha adaptado a los entornos con abundante agua y suele verse con más frecuencia durante el aguacero. Aprovecha la humedad y sus propios fluidos corporales para crear un velo protector a su alrededor.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un leviatán gigantesco y robusto, de cuatro patas y aspecto de varano o de foca. Sus escamas son rojas, anaranjadas y moradas, con un patrón a rayas como el del pez arapaima, y tiene marcas amarillas tras los ojos. La cabeza es estrecha, de pez, con branquias y mandíbulas extensibles de dientes pequeños. De la cabeza, el lomo, las patas y la cola le salen tentáculos con finos cilios que sostienen unas grandes aletas de agua translúcidas e iridiscentes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Los cilios segregan una mucosidad que, mezclada con agua, forma un velo que absorbe los golpes y le añade peso. Con él aplasta a sus enemigos con barrigazos y golpes de cuerpo que levantan olas capaces de barrer la zona. Muerde, da zarpazos y coletazos, y en el agua es rápido y ágil. Si pierde el velo, se vuelve más ligero y agresivo, aunque menos protegido, hasta que lo regenera."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [
+    "Agua"
+   ],
+   "envergadura": [
+    "±2.681,36 cm",
+    "±3.426,18 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Fuego"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en el Bosque Escarlata, siempre cerca de los ríos y de las aguas profundas del gran lago del norte; su nido está en lo alto de la presa del bosque.",
+   "iconos": [
+    "forest",
+    "lake",
+    "rain"
+   ]
+  },
+  "comportamiento": "Es el superdepredador del Bosque Escarlata y aparece sobre todo durante el aguacero, cuando sube el nivel de los ríos. Es agresivo y pelea con otros monstruos que comparten sus aguas, como el Mizutsune o el Lagiacrus; solo el Arkveld lo supera. En el lago caza grandes peces, como el atún gastrónomo."
+ },
+ {
+  "nombre": "Xu Wu",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Xu Wu.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Xu_Wu_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Depredadores cefalópodos entre cuyas presas se incluyen grandes Guardianes. La mucosidad de sus tentáculos se endurece muy rápido y se vuelve afilada como cuchillas, de ahí que lo llamen el «Asesino Perforador». Sus enormes fauces ocultas le permiten devorar presas muy grandes.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un cefalópodo de ocho tentáculos parecido a un pulpo, más esbelto que el Nu Udra: seis son largos y flexibles y dos, muy reducidos, están delante. Su piel es negra verdosa, nudosa, con venas doradas y turquesa y apéndices como raíces. La cabeza, en forma de bulbo o seta, lleva una «corona» que parece una boca y una placa que recuerda a una sonrisa macabra. La verdadera boca, enorme y azul brillante, está en la cara inferior, rodeada de anillos de dientes. Es ciego."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Segrega por los tentáculos una mucosidad dorada que se endurece en cuchillas y lanzas con las que apuñala, corta o barre, o que lanza como proyectiles. Estira mucho los tentáculos para atacar de lejos. Su cuerpo blando se cuela por grietas para atacar por sorpresa, y a veces se envuelve en una niebla blanca para despistar. Su ataque más potente es saltar girando con la boca abierta sobre su víctima, a la que intenta tragar."
+   }
+  ],
+  "ficha": {
+   "clase": "Cefalópodo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.242,7 cm",
+    "±1.745,37 cm"
+   ],
+   "debilidades": [
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Vive en la extensa red de cuevas bajo las Ruinas de Wyveria y solo de vez en cuando sube a la superficie. Allí tiene su guarida, donde pone los huevos.",
+   "iconos": [
+    "cave",
+    "tower"
+   ]
+  },
+  "comportamiento": "Es el único depredador natural de los Guardianes, al que se ha especializado, y está en la cima de la cadena alimentaria de Wyveria. Es agresivo, pero prefiere presas heridas o muertas; evita al Arkveld Guardián y al Zoh Shia. Arrastra a sus presas a su guarida para digerirlas. Allí eclosionan sus crías, los Xu Yo, durante la bonanza."
+ },
+ {
+  "nombre": "Omega Planetes",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Omega Planetes.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Omega_Planetes_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una unidad Omega que ha cruzado la grieta interdimensional y ha descendido sobre las Tierras Prohibidas en busca de formas de vida más poderosas y planetas que invadir. Planea estudiar a los monstruos de este mundo para evolucionar y someter todo lo que encuentre a su paso.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "No es un ser vivo, sino una máquina: un robot cuadrúpedo con forma de escarabajo, fabricado con un metal oscuro con detalles plateados. En lugar de ojo tiene un visor horizontal de color amarillo anaranjado, y está equipado con propulsores que brillan en blanco al encenderse. Su cuerpo metálico lo hace extraordinariamente resistente."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Con sus propulsores flota unos instantes o se desplaza a gran velocidad. Dispara misiles, bombas que dejan charcos de fuego y puños cohete, lanza un rayo de energía desde el visor y ráfagas de cañones desde los costados. Fabrica drones, los Omega Micros, que persiguen a sus objetivos, y crea un clon de Nerscylla para su devastador ataque Delta. Ante un rival digno entra en el modo Pantokrator y ataca con furia extrema."
+   }
+  ],
+  "ficha": {
+   "clase": "???",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.181,85 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Llegó de otra dimensión a las Tierras Prohibidas y se ha instalado en las cumbres heladas de los Acantilados del Témpano, en el territorio del Jin Dahaad.",
+   "iconos": [
+    "SnowMountainRedondo",
+    "mountains"
+   ]
+  },
+  "comportamiento": "Es consciente de sí mismo, inteligente y capaz de hablar, aunque no le interesa comunicarse con las que considera formas de vida inferiores. Está programado para buscar rivales fuertes, como el Jin Dahaad, y evolucionar estudiándolos; es el único que se enfrenta a este. Por eso se le considera una gran amenaza para las Tierras Prohibidas, y el Gremio envía cazadores para destruirlo."
+ },
+ {
+  "nombre": "Zoh Shia",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Zoh Shia.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Zoh_Shia_Icon.png",
+  "estrellas": 0.0,
+  "banda_especial": "mundo_ardiendo",
+  "intro": "Un Guardián colosal que ha estado alimentándose de la energía de la Tea Dracónida. Su cuerpo está revestido de leche de wyvern cristalizada, lo que le permite regenerarse. Bajo su manto blanco, su cuerpo palpita de energía oscura, que revela si despierta todo su poder ancestral.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es el más poderoso de los constructos de Wyveria. Al principio parece un dragón «angelical» envuelto en un caparazón blanco de cristal de wylact, con la cara lisa en forma de casco, una cola larguísima y alas sin membrana armadas con garras y cristales como plumas. Bajo esa coraza, su carne es negra, con venas azules luminosas. Cuando pierde el cristal, muta en una abominación negra como el carbón: la cabeza se alarga, se llena de dientes y le brotan cuernos retorcidos."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los Guardianes, golpea con alas y cuerpo y provoca explosiones de wylact que cristalizan la zona, y regenera su coraza cuando se daña. Tras mutar despierta poderes de fuego y rayo comparables a los de los Fatalis: llamaradas, explosiones y rayos rojos. Su ataque definitivo es un aliento de fuego amplificado por enormes cristales. Mientras quede un fragmento de su cuerpo cerca de una fuente de energía, puede volver a formarse."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego",
+    "Trueno"
+   ],
+   "envergadura": [
+    "±4.623,59 cm"
+   ],
+   "debilidades": [
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Permanece sellado en el Santuario de la Tea Dracónida, en el corazón de las Ruinas de Wyveria, donde renace cada vez que muere.",
+   "iconos": [
+    "tower",
+    "castle"
+   ]
+  },
+  "comportamiento": "Fue creado como arma definitiva de Wyveria, pero se volvió contra sus creadores y aniquiló su civilización. Los supervivientes solo lograron sellarlo, y durante milenios se ha alimentado de la Tea Dracónida; ese drenaje provoca las inclemencias de las Tierras Prohibidas. Al ser artificial, no forma parte de ningún ecosistema. El Gremio intenta contenerlo hasta hallar cómo destruirlo."
+ },
+ {
+  "nombre": "Anjanath Fulgúreo Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Anjanath Fulgúreo Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Fulgur_Anjanath_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral e imbuida con la energía del Anjanath Fulgúreo. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern. Usa los rayos de su cuerpo para atacar y para potenciarse e infligir mordiscos devastadores.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Anjanath Fulgúreo, por lo que conserva su silueta de wyvern bruto y sus grandes fauces. Se diferencia por las marcas blancas de la cabeza y el cuerpo, las venas azules luminosas que lo recorren y los ojos completamente negros, comunes a todos los Guardianes. Junto con el Odogaron Ébano Guardián, es el único constructo basado en una subespecie."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha como el Anjanath Fulgúreo: embiste con las mandíbulas cargadas de electricidad y escupe mucosidad electrificada. Como los demás Guardianes, se potencia con la leche de wyvern: sus mordiscos provocan explosiones de gran alcance y crean cristales de wylact que detona con sus rayos. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Trueno"
+   ],
+   "envergadura": [
+    "±1.465,34 cm",
+    "±2.058,07 cm"
+   ],
+   "debilidades": [
+    "Hielo",
+    "Agua",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Es extremadamente agresivo y ataca a cualquier cosa con la que se cruza; compite por el territorio con el Doshaguma Guardián y el Rathalos Guardián. Fue creado por la antigua civilización de Wyveria y ha despertado en los últimos años. Por su naturaleza artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza."
+ },
+ {
+  "nombre": "Arkveld Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Guardián Arkveld.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Arkveld_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una especie artificial creada por una civilización ancestral e imbuida con la energía de un monstruo llamado Arkveld, supuestamente extinto. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Arkveld, por lo que es casi idéntico a él. Se diferencia por su color más blanco, por las venas luminosas azules que le recorren la cabeza, el cuerpo, los brazos y los cadenáculos, y por los ojos completamente negros, comunes a todos los Guardianes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Como los demás Guardianes, absorbe y libera la energía de la leche de wyvern, pero además absorbe energía elemental de otros monstruos con los cadenáculos y la convierte en draco. Los usa como látigos a distancia o como espadas, y al enfurecerse se dividen en dos y provocan explosiones de draco. Estira la cola para golpear por detrás, y algunos golpes crean cristales de wylact que estallan con su energía."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.666,54 cm"
+   ],
+   "debilidades": [
+    "Dragón",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Nació en las Ruinas de Wyveria, donde despertó de su capullo, pero recorrió todas las Tierras Prohibidas en busca de los grandes depredadores de cada región.",
+   "iconos": [
+    "tower",
+    "desertRound",
+    "forest",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es mucho más agresivo que otros Guardianes. Tras despertar atacó la aldea de Nata y viajó por las Tierras Prohibidas para absorber la energía de superdepredadores como el Rey Dau, el Uth Duna o el Nu Udra, e incluso devoró Seikret Guardianes. Su sed insaciable lo volvió una amenaza para todo el ecosistema. Con la energía absorbida acabó recuperando la forma biológica original del Arkveld."
+ },
+ {
+  "nombre": "Doshaguma Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Doshaguma Guardian.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Doshaguma_Icon.png",
+  "estrellas": 4.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral con la energía de un Doshaguma. No se reproduce ni necesita alimento, y subsiste con leche de wyvern. No es nada ágil, pero sí lo bastante duro como para cargar a través de los ataques sin inmutarse.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Doshaguma, por lo que conserva su silueta de oso y su melena. Se diferencia por el pelaje blanco, las marcas y venas azules luminosas de la cabeza y los antebrazos y los ojos completamente negros, comunes a todos los Guardianes. Su saliva, a diferencia de la del Doshaguma común, es un ácido corrosivo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Aprovecha la energía de la leche de wyvern para potenciarse: sus zarpazos provocan grandes explosiones y crean cristales de wylact en los charcos de leche. A diferencia del Doshaguma común, lucha casi siempre erguido sobre las patas traseras. Escupe un ácido que reduce la defensa y regenera sus heridas si no se destruyen pronto. Es lento, pero tan resistente que embiste sin detenerse por los golpes."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±1.251,42 cm",
+    "±1.724,18 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Trueno"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo tras milenios de letargo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Es agresivo con todo lo que se cruza en su camino e intenta destruirlo; ataca incluso a otros de su especie y a Doshaguma comunes, pero no para establecer una jerarquía. Por su origen artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza. Es el primer Guardián que encuentran los cazadores y compite por el territorio con el Anjanath Fulgúreo Guardián."
+ },
+ {
+  "nombre": "Odogaron Ébano Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Odogaron Ébano Guardián.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Ebony_Odogaron_Icon.png",
+  "estrellas": 4.5,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral e imbuida con la energía del Odogaron Ébano. Ni se reproduce ni necesita alimento, y subsiste con leche de wyvern. Trata de arrinconar a sus objetivos con ráfagas de ataques de su cola y sus garras.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Odogaron Ébano, por lo que conserva su silueta y sus garras desarrolladas. Se diferencia por las marcas blancas del cuerpo y las patas delanteras, las venas azules luminosas que lo recorren y los ojos completamente negros, comunes a todos los Guardianes. Junto con el Anjanath Fulgúreo Guardián, es el único constructo basado en una subespecie."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Lucha como el Odogaron Ébano: lanza rápidas ráfagas de zarpazos que causan sangrado, coletazos, mordiscos y aliento de draco. Como los demás Guardianes, se potencia con la leche de wyvern: sus garras y su cola provocan explosiones y crean cristales de wylact que detona con su energía de draco. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Dragón"
+   ],
+   "envergadura": [
+    "±1.222,1 cm",
+    "±1.722,05 cm"
+   ],
+   "debilidades": [
+    "Agua"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Fue creado como centinela por la antigua civilización de Wyveria y, tras milenios de letargo, ha despertado en los últimos años. Es agresivo con los intrusos. Por su origen artificial no forma parte real del ecosistema, aunque el Xu Wu lo caza; es el único Guardián que se le enfrenta en una auténtica disputa territorial, aunque suele salir perdiendo."
+ },
+ {
+  "nombre": "Rathalos Guardián",
+  "titulo_png": "Monster Hunter/Frames/Titulo_RathalosGuardian.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Guardian_Rathalos_Icon.png",
+  "estrellas": 5.0,
+  "banda_especial": null,
+  "intro": "Una especie de monstruos artificiales creada por una civilización ancestral con la energía de un Rathalos. No se reproduce ni necesita alimento, y subsiste con leche de wyvern. Como el Rathalos original, es un volador nato y ataca con más violencia con sus garras desde el aire.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un constructo creado a imagen del Rathalos, por lo que conserva su silueta de wyvern volador. Se diferencia por sus escamas de un rojo pálido, las marcas blancas de las alas, las venas azules luminosas que le recorren la cabeza, el cuerpo, las alas y las patas, y los ojos completamente negros, comunes a todos los Guardianes."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "A diferencia del Rathalos común, centra sus ataques en las garras, que golpean con una energía de Guardián muy explosiva, y en levantar fuertes vientos con las alas para desequilibrar a sus objetivos. También lanza llamaradas y bolas de fuego, y conserva el veneno de sus garras. Sus zarpazos crean cristales de wylact que estallan con el fuego. Regenera las heridas si no se destruyen a tiempo."
+   }
+  ],
+  "ficha": {
+   "clase": "Constructo",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.533,79 cm",
+    "±2.130,27 cm"
+   ],
+   "debilidades": [
+    "Trueno",
+    "Dragón"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Merodea por las Ruinas de Wyveria, donde despertó de su capullo y se alimenta de la leche de wyvern que brota de la Tea Dracónida.",
+   "iconos": [
+    "tower"
+   ]
+  },
+  "comportamiento": "Fue creado con los demás Guardianes por la antigua civilización de Wyveria hace miles de años y ha despertado en los últimos años. Por su naturaleza artificial no forma parte real del ecosistema, aunque el Xu Wu intenta cazarlo. Compite por el territorio con el Anjanath Fulgúreo Guardián y con el Quematrice."
+ },
+ {
+  "nombre": "Seikret",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "Montura animal cuya agilidad excepcional proporciona al cazador un apoyo esencial cuando sale de caza. Gracias a su desarrollado sentido del olfato, lo guía por sí solo hasta su objetivo o hasta cualquier lugar que elija del mapa.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un pequeño wyvern ave bípedo, parecido a un dromeosáurido emplumado y con rasgos del pájaro secretario, que recuerda a los chocobos de Final Fantasy. Tiene pico, patas fuertes, cola larga y brazos cortos que se despliegan como alas. Su plumaje suele ser verde con bordes morados, pero el color y el dibujo cambian según su dieta. Las hembras tienen cuernos más pequeños y colores más apagados. Los pollos son rechonchos, de plumón blanco y con un pequeño mechón en la cabeza."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Corre a gran velocidad sobre dos patas o a cuatro patas, según el terreno, y planea con las alas de los brazos. Su fino olfato le permite guiar a su jinete hasta el objetivo. No ataca, pero acompaña al cazador en combate: le permite usar la eslinga y las armas a distancia sobre la marcha, saltar desde su lomo para atacar y lo rescata rápidamente de situaciones peligrosas. Además, lleva un arma de repuesto en su funda."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern ave",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Se cría en la aldea de Kunafa y acompaña a los cazadores por todas las regiones de las Tierras Prohibidas, de los Llanos Barlovento a las Ruinas de Wyveria.",
+   "iconos": [
+    "desertRound",
+    "forest",
+    "volcano",
+    "SnowMountainRedondo"
+   ]
+  },
+  "comportamiento": "Es dócil y, como los Canyne de Kamura, parece trabajar solo con los cazadores, a los que sirve de montura y compañero. El pueblo de la arena de Kunafa lleva generaciones criándolos y conviviendo con ellos. Sus parientes artificiales, los Seikret Guardianes, son en cambio muy agresivos."
+ },
+ {
+  "nombre": "Wudwud",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Agnaktor.png",
+  "icono": "Monster Hunter/Monstruos/MH4U-Icono_Interrogante.webp",
+  "estrellas": 0.5,
+  "banda_especial": null,
+  "intro": "«Bosque nuestro. ¡Vosotros respetáis!». Así recibe el jefe Wudwud a los forasteros. Estos pequeños lynians son el pueblo nativo del Bosque Escarlata, lo conocen como nadie y exigen a sus visitantes que respeten su hogar.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son pequeños lynians peludos, de un metro de alto, que parecen tejones antropomórficos con rasgos de nutria o de oso pequeño. Tienen una boca ancha con dos colmillos que sobresalen de la mandíbula superior, una nariz pequeña y manos como las de un oso, aptas para manejar herramientas. Visten ropas hechas con materiales del bosque, como setas, plantas carnívoras y restos de monstruos; el sombrero de seta hueca es su prenda más típica."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son inteligentes e ingeniosos: fabrican herramientas complejas para sobrevivir en el bosque, como bastones con vainas de semillas afiladas, vasijas de barro para recoger miel, cañas de pescar y ropas de camuflaje. Lo que no pueden fabricar lo consiguen comerciando con otros pueblos de las Tierras Prohibidas."
+   }
+  ],
+  "ficha": {
+   "clase": "Lynian",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [
+    "±103,37 cm"
+   ],
+   "debilidades": [
+    "Fuego",
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven desde hace generaciones en el Bosque Escarlata; su asentamiento principal es el Escondite Wudwud.",
+   "iconos": [
+    "forest",
+    "thicket"
+   ]
+  },
+  "comportamiento": "Son una tribu pacífica pero desconfiada que protege su bosque, y ofrecen paso seguro a los forasteros a cambio de tributos. Son audaces, a veces en exceso: su jefa estuvo dispuesta a arrancarle las cejas a un Congalala dormido por lo mucho que le gustaba su pelo rosa. Parecen llevarse bien con los Yian Kut-Ku del bosque. Se dice que sus antepasados fueron esclavizados por Wyveria para purificar el agua."
+ }
+]

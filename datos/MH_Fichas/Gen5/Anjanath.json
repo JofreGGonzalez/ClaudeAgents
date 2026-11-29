@@ -1,0 +1,47 @@
+[
+ {
+  "nombre": "Anjanath",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Anjanath.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHW-Anjanath_Icon.png",
+  "estrellas": 3.5,
+  "banda_especial": null,
+  "intro": "Los Anjanath patrullan el Bosque Primigenio en busca de su comida preferida, los Aptonoth. Este monstruo beligerante ataca a cualquiera sin titubear, y la membrana de su lomo se despliega en abanico cuando se le provoca.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Es un wyvern bruto con la silueta de un tiranosaurio: patas traseras poderosas, brazos diminutos y unas fauces enormes con grandes colmillos que asoman de la mandíbula inferior. Su piel es rosada y un pelaje oscuro le cubre el lomo hasta formar una gorguera en el cuello, lo que le da un aire de buitre. Bajo ese pelaje oculta dos velas dorsales, tiene una cresta nasal que puede desplegar y en la garganta guarda un saco de fuego que brilla al rojo."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Sus mandíbulas le permiten levantar y lanzar a grandes criaturas o despedazarlas; también embiste y da coletazos con su gruesa cola. Cuando se enfurece, el saco de su garganta se calienta, sus colmillos se encienden y lanza llamaradas o mordiscos de fuego. Despliega las velas del lomo para parecer más grande y, según se cree, para liberar calor. Tiene un olfato y un oído agudísimos, pero mala vista."
+   }
+  ],
+  "ficha": {
+   "clase": "Wyvern bruto",
+   "clase_icono": null,
+   "elementos": [
+    "Fuego"
+   ],
+   "envergadura": [
+    "±1.448,88 cm",
+    "±2.008,68 cm"
+   ],
+   "debilidades": [
+    "Agua",
+    "Trueno",
+    "Hielo"
+   ]
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Es uno de los depredadores dominantes del Bosque Primigenio y del Yermo de Agujas; en Kamura y Elgado habita desde el Templo Olvidado hasta las Grutas de Lava.",
+   "iconos": [
+    "lakeRound",
+    "desertRound",
+    "thicket",
+    "volcanic"
+   ]
+  },
+  "comportamiento": "Es un depredador implacable que persigue a cualquier rival que se atreva a atacarlo y no lo deja escapar fácilmente. Caza sobre todo Aptonoth, a los que localiza con su olfato, y marca su territorio con una saliva pegajosa sobre árboles y rocas. Ocupa una posición intermedia en la cadena alimentaria del Bosque Primigenio: vence al Gran Jagras, pero pierde ante el Rathalos."
+ }
+]

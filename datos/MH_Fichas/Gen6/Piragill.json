@@ -1,0 +1,36 @@
+[
+ {
+  "nombre": "Piragill",
+  "titulo_png": "Monster Hunter/Frames/Titulo_Piragill.png",
+  "icono": "Monster Hunter/Monstruos/monster-hunter-DB-master/icons/MHWilds-Piragill_Icon.png",
+  "estrellas": 1.0,
+  "banda_especial": null,
+  "intro": "Leviatanes recubiertos de escamas preciosas y apéndices como cuchillas. Rodean a sus presas en grupo, pero la mayoría son demasiado tímidos para dar el golpe de gracia y esperan la ocasión para lanzarse todos a la vez. En el agua no hay criatura más rápida.",
+  "secciones": [
+   {
+    "titulo": "Fisiología",
+    "texto": "Son leviatanes pequeños, esbeltos y de cuello largo, con un cuerpo sinuoso de lagarto cubierto de escamas azules. Una franja azul más oscura les recorre la cabeza y el cuerpo hasta la cola, azul marino, que termina en una pequeña aleta vertical. Su cabeza es pequeña, con un hocico corto y ganchudo parecido al pico de un loro. Desde la nariz hasta casi la punta de la cola tienen una hilera de púas rojas y afiladas unidas por membranas, y sus patas cortas acaban en pies palmeados."
+   },
+   {
+    "titulo": "Talento",
+    "texto": "Son nadadores velocísimos que impulsan su cuerpo sinuoso con los pies palmeados y la aleta de la cola. Sus aletas dorsales afiladas como cuchillas pueden despedazar a quien se acerque demasiado. Cazan en grupo: rodean a la presa y esperan un descuido para atacar todos a la vez."
+   }
+  ],
+  "ficha": {
+   "clase": "Leviatán",
+   "clase_icono": null,
+   "elementos": [],
+   "envergadura": [],
+   "debilidades": []
+  },
+  "partes_rompibles": null,
+  "habitat": {
+   "texto": "Viven en las aguas del Bosque Escarlata, que es su hábitat principal.",
+   "iconos": [
+    "forest",
+    "lake"
+   ]
+  },
+  "comportamiento": "Forman grupos de cuatro o cinco ejemplares y siempre atacan en conjunto, tanto a monstruos pequeños como grandes. A pesar de ello son tímidos: casi ninguno se atreve a rematar a la presa, y si muere un miembro del grupo, los demás huyen nadando a gran velocidad."
+ }
+]
