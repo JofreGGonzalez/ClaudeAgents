@@ -22,9 +22,23 @@ Copiar "$Datos\sla" "$HOME\Desktop"
 $Proy = ($HOME -replace '[:\\/]', '-')
 $MemDir = Join-Path $ClaudeHome "projects\$Proy\memory"
 Copiar "$Datos\memoria-usuario" $MemDir
+# 5) Recursos pesados (imagenes ~1 GB y copia de la wiki EN) desde la Release privada.
+#    Requiere GitHub CLI con sesion iniciada (gh auth login).
+$gh = (Get-Command gh -ErrorAction SilentlyContinue).Source
+if (-not $gh -and (Test-Path "C:\Program Files\GitHub CLI\gh.exe")) { $gh = "C:\Program Files\GitHub CLI\gh.exe" }
+if (-not $gh) {
+  Write-Host "  ! gh no esta instalado: winget install GitHub.cli ; luego gh auth login y vuelve a ejecutar."
+} else {
+  $tmp = Join-Path $env:TEMP "mh-recursos"
+  New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+  & $gh release download v1 --repo JofreGGonzalez/MH-Recursos --dir $tmp --clobber
+  if ($LASTEXITCODE -eq 0) {
+    Expand-Archive "$tmp\Monster_Hunter_Desktop.zip" "$HOME\Desktop\Monster Hunter" -Force
+    Expand-Archive "$tmp\MH_Fichas_fandom.zip" "$HOME\Documents\MH_Fichas\fandom" -Force
+    Write-Host "  OK imagenes y wiki instaladas"
+    Remove-Item $tmp -Recurse -Force
+  } else { Write-Host "  ! No se pudo descargar la Release (revisa gh auth login)." }
+}
 Write-Host ""
-Write-Host "Faltan por copiar a mano (no estan en GitHub por tamano/derechos):"
-Write-Host "  - Desktop\Monster Hunter\  (Frames, Iconos, Monstruos... ~1 GB de imagenes)"
-Write-Host "  - Documents\MH_Fichas\fandom\en\  (copia local de la wiki EN, ~180 MB)"
 Write-Host "Ademas: Scribus y Python instalados, y la extension Claude in Chrome."
 Write-Host "Reinicia Claude Code."

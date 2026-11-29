@@ -88,6 +88,4 @@ además de su definición y memoria. Tras `install.ps1`, ejecuta:
 | `datos/sla/` | `~/Desktop/` (documentos Scribus de referencia) |
 | `datos/memoria-usuario/` | memoria personal de Claude (reglas Monster Hunter) |
 
-No incluye las imágenes (`Desktop\Monster Hunter`, ~1 GB) ni la copia local de la wiki
-(`MH_Fichas\fandom`, ~180 MB): hay que copiarlas a mano. Los agentes usan rutas
-`C:\Users\jofre\...`; con otro nombre de usuario habrá que ajustarlas.
+Las imágenes (Desktop\Monster Hunter, ~1 GB) y la copia de la wiki (MH_Fichas\fandom) están en la Release 1 del repo **privado** JofreGGonzalez/MH-Recursos; el instalador las descarga con gh (hay que hacer antes gh auth login). Los agentes usan rutas C:\Users\jofre\...; con otro nombre de usuario habrá que ajustarlas.
