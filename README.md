@@ -61,6 +61,7 @@ El instalador:
 |---|---|
 | `QlikSenseAgent` | Diseña dashboards de Qlik Sense: mockups/prototipos, sistema de diseño con la paleta corporativa del cliente y especificación para Qlik Sense |
 | `cardmarket-onepiece` | Extrae datos de cartas de One Piece de URLs de Cardmarket y los acumula en un Excel (modelo `sonnet`) |
+| `marfil-imagenes` | Devuelve las imágenes con el efecto marfil (base marfil difuminada y borde fino) para que contrasten con fondos claros |
 | `mh-content-creator` | Investigador de Monster Hunter: fichas enciclopédicas en español con fuentes contrastadas (modelo `opus`) |
 | `scribus-expert` | Experto en Scribus y maquetación: crea y modifica documentos .sla y PDFs de impresión (modelo `opus`) |
 
@@ -69,7 +70,8 @@ El instalador:
 | Skill | Descripción | Agentes que la usan |
 |---|---|---|
 | `crear-agente` | Crea un agente nuevo con la plantilla y lo sube al repo | _(ninguno; la usa Claude directamente)_ |
-| `guardar-skill` | Guarda lo aprendido como skill (nueva o ampliada) y lo sube al repo | `QlikSenseAgent`, `cardmarket-onepiece` |
+| `efecto-marfil` | Receta y script del efecto marfil para iconos PNG | `marfil-imagenes` |
+| `guardar-skill` | Guarda lo aprendido como skill (nueva o ampliada) y lo sube al repo | `QlikSenseAgent`, `cardmarket-onepiece`, `marfil-imagenes` |
 | `qlik-dashboards-preferencias` | Preferencias del usuario en dashboards Qlik Sense (KPIs arriba, filtros en panel lateral, paleta corporativa, idioma) | `QlikSenseAgent` |
 
 ## Datos de apoyo (Monster Hunter)
